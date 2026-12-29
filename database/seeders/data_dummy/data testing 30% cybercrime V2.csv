@@ -1,0 +1,4033 @@
+Tahun,Bulan,Minggu_Ke,Platform,Jenis_Kejahatan,Jenis_Kelamin_Korban,Total_Kasus,Jumlah_Kerugian_Rp
+2023,1,1,Aplikasi Mobile,Pencurian Data,P,3,26890000
+2023,1,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,217940000
+2023,1,1,Email,Penipuan Online,L,0,0
+2023,1,1,Email,Phishing,P,2,4700000
+2023,1,1,Email,Phishing,Tidak_Berlaku,2,16870000
+2023,1,1,Facebook,Lainnya,L,3,15120000
+2023,1,1,Facebook,Peretasan Akun,L,7,28550000
+2023,1,1,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,1,1,Instagram,Penipuan Online,P,8,61460000
+2023,1,1,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2023,1,1,Marketplace,Penipuan Online,L,11,144470000
+2023,1,1,Marketplace,Phishing,P,0,0
+2023,1,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,1,1,Telegram,Pencurian Data,L,3,97880000
+2023,1,1,Telegram,Pencurian Data,P,0,0
+2023,1,1,Telegram,Pencurian Data,Tidak_Berlaku,3,82480000
+2023,1,1,Telegram,Penipuan Online,L,8,77840000
+2023,1,1,Telegram,Phishing,P,0,0
+2023,1,1,Website,Pencurian Data,P,1,27260000
+2023,1,1,Website,Peretasan Akun,L,1,820000
+2023,1,1,WhatsApp,Lainnya,P,0,0
+2023,1,1,WhatsApp,Penipuan Online,L,12,74760000
+2023,1,1,WhatsApp,Penipuan Online,P,11,160470000
+2023,1,1,WhatsApp,Peretasan Akun,L,3,10920000
+2023,1,1,WhatsApp,Peretasan Akun,P,2,2330000
+2023,1,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,29720000
+2023,1,1,WhatsApp,Phishing,P,6,23040000
+2023,1,1,X (Twitter),Lainnya,P,1,2090000
+2023,1,2,Aplikasi Mobile,Pencurian Data,L,0,0
+2023,1,2,Aplikasi Pinjaman,Penipuan Online,L,8,46230000
+2023,1,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,5870000
+2023,1,2,E-Wallet,Pencurian Data,Tidak_Berlaku,1,303890000
+2023,1,2,E-Wallet,Peretasan Akun,P,6,15790000
+2023,1,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,1140000
+2023,1,2,Email,Ransomware,Tidak_Berlaku,9,1303980000
+2023,1,2,Facebook,Penipuan Online,P,14,139510000
+2023,1,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,1,2,Instagram,Lainnya,L,1,16770000
+2023,1,2,Instagram,Lainnya,P,1,12640000
+2023,1,2,Instagram,Penipuan Online,L,12,75300000
+2023,1,2,Instagram,Peretasan Akun,P,2,1300000
+2023,1,2,Jaringan Internal,Pencurian Data,L,6,165930000
+2023,1,2,Jaringan Internal,Ransomware,Tidak_Berlaku,5,2042340000
+2023,1,2,Marketplace,Pencurian Data,L,0,0
+2023,1,2,Telegram,Penipuan Online,P,7,106990000
+2023,1,2,Telegram,Penipuan Online,Tidak_Berlaku,1,30410000
+2023,1,2,TikTok,Lainnya,L,4,13040000
+2023,1,2,Website,Pencurian Data,P,4,158550000
+2023,1,2,Website,Pencurian Data,Tidak_Berlaku,2,117140000
+2023,1,2,WhatsApp,Pencurian Data,L,1,24260000
+2023,1,2,WhatsApp,Penipuan Online,P,5,82170000
+2023,1,2,WhatsApp,Penipuan Online,Tidak_Berlaku,2,9310000
+2023,1,2,WhatsApp,Peretasan Akun,L,5,12130000
+2023,1,2,WhatsApp,Phishing,L,6,46390000
+2023,1,2,X (Twitter),Lainnya,L,2,780000
+2023,1,2,X (Twitter),Lainnya,Tidak_Berlaku,1,2010000
+2023,1,3,Aplikasi Mobile,Pencurian Data,L,1,30130000
+2023,1,3,Aplikasi Mobile,Pencurian Data,P,3,48430000
+2023,1,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,1,0
+2023,1,3,E-Wallet,Peretasan Akun,P,2,4230000
+2023,1,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,2,3510000
+2023,1,3,Email,Penipuan Online,P,0,0
+2023,1,3,Email,Peretasan Akun,L,5,13840000
+2023,1,3,Email,Peretasan Akun,Tidak_Berlaku,1,2600000
+2023,1,3,Facebook,Lainnya,L,1,14430000
+2023,1,3,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,1,3,Instagram,Penipuan Online,P,5,56950000
+2023,1,3,Instagram,Penipuan Online,Tidak_Berlaku,3,31260000
+2023,1,3,Jaringan Internal,Pencurian Data,L,1,9970000
+2023,1,3,Marketplace,Phishing,P,0,0
+2023,1,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,1,3,SMS,Lainnya,L,0,0
+2023,1,3,SMS,Phishing,L,3,10020000
+2023,1,3,SMS,Phishing,P,9,66470000
+2023,1,3,Telegram,Pencurian Data,L,1,0
+2023,1,3,Telegram,Pencurian Data,P,1,4820000
+2023,1,3,Website,Lainnya,L,3,18200000
+2023,1,3,Website,Lainnya,Tidak_Berlaku,0,0
+2023,1,3,Website,Peretasan Akun,P,1,9420000
+2023,1,3,WhatsApp,Pencurian Data,L,0,0
+2023,1,3,WhatsApp,Penipuan Online,P,12,4415780000
+2023,1,3,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2023,1,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,1,3,WhatsApp,Phishing,P,8,150640000
+2023,1,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,4,28910000
+2023,1,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,1,4,Email,Pencurian Data,L,0,0
+2023,1,4,Email,Peretasan Akun,L,5,18700000
+2023,1,4,Email,Phishing,L,13,143510000
+2023,1,4,Email,Phishing,P,7,52010000
+2023,1,4,Email,Phishing,Tidak_Berlaku,2,2150000
+2023,1,4,Facebook,Penipuan Online,L,17,152920000
+2023,1,4,Facebook,Peretasan Akun,L,8,16380000
+2023,1,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,1,4,Instagram,Lainnya,P,2,5450000
+2023,1,4,Instagram,Penipuan Online,P,9,127420000
+2023,1,4,Instagram,Peretasan Akun,P,7,35360000
+2023,1,4,Marketplace,Pencurian Data,L,0,0
+2023,1,4,Marketplace,Penipuan Online,Tidak_Berlaku,2,19340000
+2023,1,4,SMS,Lainnya,L,1,2790000
+2023,1,4,Telegram,Pencurian Data,P,3,174760000
+2023,1,4,Telegram,Penipuan Online,L,9,79180000
+2023,1,4,TikTok,Lainnya,P,7,35160000
+2023,1,4,TikTok,Lainnya,Tidak_Berlaku,0,0
+2023,1,4,Website,Lainnya,L,2,12430000
+2023,1,4,Website,Phishing,P,15,68860000
+2023,1,4,WhatsApp,Lainnya,P,0,0
+2023,1,4,WhatsApp,Penipuan Online,L,15,162860000
+2023,1,4,WhatsApp,Peretasan Akun,L,0,0
+2023,1,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,4090000
+2023,1,4,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2023,1,4,X (Twitter),Lainnya,P,2,3660000
+2023,2,1,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,2,1,Email,Pencurian Data,L,1,35220000
+2023,2,1,Email,Penipuan Online,L,1,14370000
+2023,2,1,Email,Penipuan Online,P,0,0
+2023,2,1,Email,Phishing,L,5,57800000
+2023,2,1,Email,Phishing,Tidak_Berlaku,1,1800000
+2023,2,1,Facebook,Lainnya,P,1,22080000
+2023,2,1,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,2,1,Instagram,Lainnya,Tidak_Berlaku,3,15170000
+2023,2,1,Instagram,Peretasan Akun,Tidak_Berlaku,1,3080000
+2023,2,1,Jaringan Internal,Pencurian Data,P,2,128270000
+2023,2,1,Marketplace,Penipuan Online,L,7,133310000
+2023,2,1,Marketplace,Penipuan Online,Tidak_Berlaku,1,7950000
+2023,2,1,Marketplace,Phishing,P,1,4620000
+2023,2,1,SMS,Lainnya,L,1,520000
+2023,2,1,Telegram,Pencurian Data,L,1,0
+2023,2,1,Telegram,Pencurian Data,Tidak_Berlaku,5,93690000
+2023,2,1,Telegram,Penipuan Online,P,6,48740000
+2023,2,1,Telegram,Penipuan Online,Tidak_Berlaku,1,10530000
+2023,2,1,TikTok,Lainnya,L,2,12680000
+2023,2,1,TikTok,Lainnya,P,6,27540000
+2023,2,1,Website,Lainnya,Tidak_Berlaku,1,4870000
+2023,2,1,Website,Peretasan Akun,L,0,0
+2023,2,1,Website,Peretasan Akun,P,0,0
+2023,2,1,Website,Phishing,Tidak_Berlaku,0,0
+2023,2,1,WhatsApp,Penipuan Online,L,10,53270000
+2023,2,1,WhatsApp,Peretasan Akun,L,4,16350000
+2023,2,1,WhatsApp,Phishing,P,3,9500000
+2023,2,2,Aplikasi Mobile,Pencurian Data,L,2,82730000
+2023,2,2,Aplikasi Mobile,Pencurian Data,P,0,0
+2023,2,2,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,2,2,E-Wallet,Peretasan Akun,L,3,6590000
+2023,2,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2023,2,2,Email,Penipuan Online,P,0,0
+2023,2,2,Email,Peretasan Akun,Tidak_Berlaku,1,9420000
+2023,2,2,Facebook,Lainnya,L,4,12190000
+2023,2,2,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,2,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,2,2,Instagram,Lainnya,L,4,19590000
+2023,2,2,Instagram,Lainnya,P,0,0
+2023,2,2,Instagram,Peretasan Akun,L,8,11790000
+2023,2,2,Instagram,Phishing,L,0,0
+2023,2,2,Marketplace,Penipuan Online,P,7,42520000
+2023,2,2,Marketplace,Penipuan Online,Tidak_Berlaku,1,3660000
+2023,2,2,Marketplace,Phishing,P,0,0
+2023,2,2,Telegram,Pencurian Data,L,0,0
+2023,2,2,Telegram,Penipuan Online,L,4,56650000
+2023,2,2,TikTok,Lainnya,L,1,8320000
+2023,2,2,TikTok,Lainnya,Tidak_Berlaku,0,0
+2023,2,2,Website,Lainnya,P,3,15540000
+2023,2,2,Website,Penipuan Online,L,0,0
+2023,2,2,Website,Peretasan Akun,L,0,0
+2023,2,2,Website,Phishing,P,5,31920000
+2023,2,2,WhatsApp,Lainnya,P,0,0
+2023,2,2,WhatsApp,Penipuan Online,P,8,65850000
+2023,2,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,2,3,Aplikasi Pinjaman,Penipuan Online,L,10,68330000
+2023,2,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,3,76540000
+2023,2,3,E-Wallet,Penipuan Online,L,0,0
+2023,2,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2023,2,3,E-Wallet,Phishing,L,0,0
+2023,2,3,Email,Pencurian Data,L,0,0
+2023,2,3,Email,Penipuan Online,P,0,0
+2023,2,3,Email,Peretasan Akun,L,4,17720000
+2023,2,3,Email,Peretasan Akun,P,3,6710000
+2023,2,3,Email,Ransomware,Tidak_Berlaku,8,2571990000
+2023,2,3,Facebook,Lainnya,P,2,380000
+2023,2,3,Instagram,Lainnya,P,6,20590000
+2023,2,3,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2023,2,3,Instagram,Peretasan Akun,L,2,2050000
+2023,2,3,Instagram,Peretasan Akun,Tidak_Berlaku,1,2350000
+2023,2,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,3,76260000
+2023,2,3,Marketplace,Phishing,P,0,0
+2023,2,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,2,3,SMS,Phishing,Tidak_Berlaku,1,2850000
+2023,2,3,Telegram,Pencurian Data,L,2,116000000
+2023,2,3,Website,Lainnya,P,1,3670000
+2023,2,3,Website,Peretasan Akun,L,0,0
+2023,2,3,WhatsApp,Lainnya,P,0,0
+2023,2,3,WhatsApp,Pencurian Data,L,0,0
+2023,2,3,WhatsApp,Penipuan Online,P,6,69000000
+2023,2,3,WhatsApp,Peretasan Akun,L,2,1820000
+2023,2,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,2,2680000
+2023,2,3,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,2,4,Aplikasi Mobile,Pencurian Data,L,4,81790000
+2023,2,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,3,130980000
+2023,2,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,2,4,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,5610000
+2023,2,4,Email,Pencurian Data,L,0,0
+2023,2,4,Email,Penipuan Online,L,0,0
+2023,2,4,Email,Penipuan Online,P,0,0
+2023,2,4,Facebook,Lainnya,L,3,16400000
+2023,2,4,Facebook,Penipuan Online,L,7,48660000
+2023,2,4,Facebook,Penipuan Online,P,8,112720000
+2023,2,4,Facebook,Peretasan Akun,P,4,11300000
+2023,2,4,Instagram,Lainnya,Tidak_Berlaku,0,0
+2023,2,4,Instagram,Peretasan Akun,P,5,5800000
+2023,2,4,Marketplace,Penipuan Online,L,9,191670000
+2023,2,4,Marketplace,Penipuan Online,P,6,58430000
+2023,2,4,SMS,Lainnya,L,0,0
+2023,2,4,SMS,Phishing,Tidak_Berlaku,0,0
+2023,2,4,Telegram,Pencurian Data,L,0,0
+2023,2,4,Telegram,Pencurian Data,Tidak_Berlaku,4,168100000
+2023,2,4,Telegram,Penipuan Online,Tidak_Berlaku,1,15360000
+2023,2,4,Telegram,Phishing,P,0,0
+2023,2,4,Website,Pencurian Data,P,0,0
+2023,2,4,Website,Penipuan Online,L,0,0
+2023,2,4,Website,Peretasan Akun,L,0,0
+2023,2,4,Website,Peretasan Akun,P,0,0
+2023,2,4,Website,Phishing,L,8,62690000
+2023,2,4,Website,Phishing,Tidak_Berlaku,0,0
+2023,2,4,WhatsApp,Peretasan Akun,P,2,6130000
+2023,3,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,198550000
+2023,3,1,Aplikasi Pinjaman,Penipuan Online,L,12,63520000
+2023,3,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2023,3,1,Email,Pencurian Data,L,0,0
+2023,3,1,Email,Peretasan Akun,L,6,12250000
+2023,3,1,Email,Ransomware,Tidak_Berlaku,4,416980000
+2023,3,1,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,3,1,Facebook,Peretasan Akun,L,2,2530000
+2023,3,1,Instagram,Lainnya,L,3,12440000
+2023,3,1,Instagram,Penipuan Online,P,12,116350000
+2023,3,1,Instagram,Penipuan Online,Tidak_Berlaku,2,8520000
+2023,3,1,Jaringan Internal,Ransomware,Tidak_Berlaku,3,344540000
+2023,3,1,Marketplace,Penipuan Online,P,7,73600000
+2023,3,1,Marketplace,Penipuan Online,Tidak_Berlaku,3,48950000
+2023,3,1,Marketplace,Phishing,P,0,0
+2023,3,1,SMS,Lainnya,L,0,0
+2023,3,1,SMS,Phishing,Tidak_Berlaku,0,0
+2023,3,1,Telegram,Penipuan Online,Tidak_Berlaku,5,47500000
+2023,3,1,Telegram,Phishing,P,0,0
+2023,3,1,TikTok,Lainnya,L,1,4700000
+2023,3,1,TikTok,Lainnya,P,3,15020000
+2023,3,1,Website,Pencurian Data,P,2,102820000
+2023,3,1,Website,Penipuan Online,L,0,0
+2023,3,1,Website,Peretasan Akun,L,0,0
+2023,3,1,Website,Peretasan Akun,P,0,0
+2023,3,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,2570000
+2023,3,1,WhatsApp,Phishing,P,13,42140000
+2023,3,1,X (Twitter),Lainnya,Tidak_Berlaku,1,1230000
+2023,3,2,Aplikasi Mobile,Pencurian Data,L,3,107590000
+2023,3,2,Aplikasi Mobile,Pencurian Data,P,2,60710000
+2023,3,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,159980000
+2023,3,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,0,0
+2023,3,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,3,2,Email,Pencurian Data,L,0,0
+2023,3,2,Email,Penipuan Online,L,0,0
+2023,3,2,Email,Peretasan Akun,L,6,9660000
+2023,3,2,Email,Peretasan Akun,P,6,14100000
+2023,3,2,Email,Ransomware,Tidak_Berlaku,7,1910440000
+2023,3,2,Facebook,Lainnya,Tidak_Berlaku,1,1100000
+2023,3,2,Facebook,Penipuan Online,P,11,108490000
+2023,3,2,Instagram,Lainnya,Tidak_Berlaku,0,0
+2023,3,2,Instagram,Penipuan Online,P,5,63630000
+2023,3,2,Instagram,Penipuan Online,Tidak_Berlaku,2,31870000
+2023,3,2,Jaringan Internal,Pencurian Data,L,3,39720000
+2023,3,2,Jaringan Internal,Ransomware,Tidak_Berlaku,5,1089950000
+2023,3,2,Marketplace,Phishing,P,0,0
+2023,3,2,SMS,Phishing,P,10,6600640000
+2023,3,2,SMS,Phishing,Tidak_Berlaku,1,5480000
+2023,3,2,Telegram,Pencurian Data,P,1,19470000
+2023,3,2,Telegram,Phishing,P,0,0
+2023,3,2,Website,Phishing,P,5,38610000
+2023,3,2,Website,Phishing,Tidak_Berlaku,4,30990000
+2023,3,2,WhatsApp,Penipuan Online,Tidak_Berlaku,5,53580000
+2023,3,2,WhatsApp,Peretasan Akun,L,3,7590000
+2023,3,2,WhatsApp,Peretasan Akun,P,3,9750000
+2023,3,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,3,3,Aplikasi Mobile,Pencurian Data,L,2,120940000
+2023,3,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,64310000
+2023,3,3,Aplikasi Pinjaman,Penipuan Online,L,9,72020000
+2023,3,3,Aplikasi Pinjaman,Penipuan Online,P,6,56160000
+2023,3,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,3,3,E-Wallet,Peretasan Akun,L,7,14980000
+2023,3,3,E-Wallet,Peretasan Akun,P,1,2550000
+2023,3,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2023,3,3,Email,Pencurian Data,L,0,0
+2023,3,3,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2023,3,3,Email,Phishing,L,9,64560000
+2023,3,3,Email,Ransomware,Tidak_Berlaku,4,1770360000
+2023,3,3,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,3,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,3,3,Instagram,Penipuan Online,L,10,194730000
+2023,3,3,Instagram,Penipuan Online,P,5,67050000
+2023,3,3,Jaringan Internal,Pencurian Data,L,3,131510000
+2023,3,3,Jaringan Internal,Pencurian Data,P,1,19610000
+2023,3,3,Jaringan Internal,Ransomware,Tidak_Berlaku,7,2012320000
+2023,3,3,Marketplace,Penipuan Online,P,7,110560000
+2023,3,3,Marketplace,Penipuan Online,Tidak_Berlaku,3,35580000
+2023,3,3,Telegram,Phishing,P,0,0
+2023,3,3,Website,Lainnya,L,6,24880000
+2023,3,3,Website,Lainnya,Tidak_Berlaku,1,1700000
+2023,3,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,2,0
+2023,3,3,WhatsApp,Phishing,L,5,12020000
+2023,3,3,WhatsApp,Phishing,P,6,20180000
+2023,3,3,X (Twitter),Lainnya,P,2,3620000
+2023,3,4,Aplikasi Pinjaman,Penipuan Online,L,26,298020000
+2023,3,4,Aplikasi Pinjaman,Penipuan Online,P,12,292940000
+2023,3,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,7970000
+2023,3,4,E-Wallet,Peretasan Akun,L,6,22100000
+2023,3,4,E-Wallet,Phishing,L,0,0
+2023,3,4,Email,Penipuan Online,L,0,0
+2023,3,4,Facebook,Penipuan Online,L,20,254760000
+2023,3,4,Facebook,Penipuan Online,Tidak_Berlaku,1,9000000
+2023,3,4,Facebook,Peretasan Akun,P,7,34550000
+2023,3,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,3,4,Instagram,Lainnya,Tidak_Berlaku,2,18930000
+2023,3,4,Instagram,Penipuan Online,P,13,93300000
+2023,3,4,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2023,3,4,Jaringan Internal,Ransomware,Tidak_Berlaku,2,247780000
+2023,3,4,Marketplace,Penipuan Online,Tidak_Berlaku,1,10940000
+2023,3,4,SMS,Phishing,L,15,78340000
+2023,3,4,SMS,Phishing,Tidak_Berlaku,4,12110000
+2023,3,4,Telegram,Phishing,P,0,0
+2023,3,4,TikTok,Lainnya,P,3,18820000
+2023,3,4,TikTok,Lainnya,Tidak_Berlaku,1,7350000
+2023,3,4,Website,Lainnya,L,3,22890000
+2023,3,4,Website,Lainnya,Tidak_Berlaku,0,0
+2023,3,4,Website,Pencurian Data,P,3,239710000
+2023,3,4,Website,Phishing,P,10,57950000
+2023,3,4,WhatsApp,Pencurian Data,L,0,0
+2023,3,4,WhatsApp,Penipuan Online,L,13,143160000
+2023,3,4,WhatsApp,Penipuan Online,P,14,102820000
+2023,3,4,X (Twitter),Lainnya,Tidak_Berlaku,1,1940000
+2023,4,1,Aplikasi Mobile,Pencurian Data,L,0,0
+2023,4,1,Aplikasi Mobile,Pencurian Data,P,1,0
+2023,4,1,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,0
+2023,4,1,E-Wallet,Penipuan Online,L,0,0
+2023,4,1,Email,Penipuan Online,L,0,0
+2023,4,1,Email,Phishing,P,8,63730000
+2023,4,1,Facebook,Lainnya,P,4,11840000
+2023,4,1,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,4,1,Instagram,Lainnya,P,4,31720000
+2023,4,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2023,4,1,Instagram,Penipuan Online,P,8,132840000
+2023,4,1,Instagram,Peretasan Akun,L,2,3460000
+2023,4,1,Instagram,Peretasan Akun,P,8,26280000
+2023,4,1,Jaringan Internal,Ransomware,Tidak_Berlaku,7,621868050000
+2023,4,1,Marketplace,Phishing,P,0,0
+2023,4,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,4,1,SMS,Lainnya,L,0,0
+2023,4,1,SMS,Phishing,L,7,69330000
+2023,4,1,SMS,Phishing,Tidak_Berlaku,2,7790000
+2023,4,1,Telegram,Penipuan Online,Tidak_Berlaku,3,27050000
+2023,4,1,Website,Pencurian Data,Tidak_Berlaku,2,67430000
+2023,4,1,Website,Penipuan Online,L,0,0
+2023,4,1,WhatsApp,Peretasan Akun,P,6,14850000
+2023,4,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,1660000
+2023,4,1,WhatsApp,Phishing,L,8,52150000
+2023,4,1,WhatsApp,Phishing,Tidak_Berlaku,1,5350000
+2023,4,1,X (Twitter),Lainnya,P,5,4444960000
+2023,4,1,X (Twitter),Lainnya,Tidak_Berlaku,1,1800000
+2023,4,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,3520000
+2023,4,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,4,2,Email,Pencurian Data,L,0,0
+2023,4,2,Email,Penipuan Online,P,0,0
+2023,4,2,Facebook,Peretasan Akun,Tidak_Berlaku,1,10790000
+2023,4,2,Instagram,Lainnya,L,2,39580000
+2023,4,2,Instagram,Lainnya,P,0,0
+2023,4,2,Instagram,Penipuan Online,L,9,117400000
+2023,4,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,3,72740000
+2023,4,2,Marketplace,Pencurian Data,L,0,0
+2023,4,2,Marketplace,Penipuan Online,P,4,32890000
+2023,4,2,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2023,4,2,SMS,Lainnya,L,0,0
+2023,4,2,SMS,Phishing,L,10,73390000
+2023,4,2,SMS,Phishing,Tidak_Berlaku,1,4500000
+2023,4,2,Telegram,Pencurian Data,P,3,55030000
+2023,4,2,TikTok,Lainnya,L,2,5850000
+2023,4,2,TikTok,Lainnya,Tidak_Berlaku,0,0
+2023,4,2,Website,Lainnya,L,2,8400000
+2023,4,2,Website,Pencurian Data,P,7,239140000
+2023,4,2,WhatsApp,Pencurian Data,L,0,0
+2023,4,2,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2023,4,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,4,2,WhatsApp,Phishing,L,15,73350000
+2023,4,2,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2023,4,2,X (Twitter),Lainnya,L,3,10550000
+2023,4,2,X (Twitter),Lainnya,P,1,3670000
+2023,4,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,4,3,Aplikasi Mobile,Pencurian Data,P,3,90250000
+2023,4,3,Aplikasi Pinjaman,Penipuan Online,P,11,102550000
+2023,4,3,E-Wallet,Peretasan Akun,L,7,11420000
+2023,4,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,2,1780000
+2023,4,3,Email,Peretasan Akun,L,6,6600000
+2023,4,3,Facebook,Lainnya,P,5,20710000
+2023,4,3,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,4,3,Facebook,Penipuan Online,L,10,123610000
+2023,4,3,Facebook,Peretasan Akun,P,7,12020000
+2023,4,3,Instagram,Lainnya,L,5,25160000
+2023,4,3,Instagram,Penipuan Online,L,11,99570000
+2023,4,3,Instagram,Penipuan Online,P,13,166530000
+2023,4,3,Instagram,Peretasan Akun,L,8,47700000
+2023,4,3,Instagram,Peretasan Akun,P,7,14330000
+2023,4,3,Jaringan Internal,Pencurian Data,P,2,45490000
+2023,4,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,147340000
+2023,4,3,Marketplace,Penipuan Online,Tidak_Berlaku,1,8960000
+2023,4,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,4,3,SMS,Lainnya,L,0,0
+2023,4,3,SMS,Phishing,Tidak_Berlaku,0,0
+2023,4,3,Telegram,Penipuan Online,P,12,148130000
+2023,4,3,Telegram,Phishing,P,0,0
+2023,4,3,TikTok,Lainnya,L,4,8180000
+2023,4,3,Website,Pencurian Data,L,6,96720000
+2023,4,3,Website,Peretasan Akun,P,0,0
+2023,4,3,WhatsApp,Peretasan Akun,L,8,14570000
+2023,4,3,WhatsApp,Peretasan Akun,P,6,43970000
+2023,4,3,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2023,4,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,0,0
+2023,4,4,E-Wallet,Penipuan Online,L,0,0
+2023,4,4,E-Wallet,Peretasan Akun,L,6,12510000
+2023,4,4,E-Wallet,Peretasan Akun,Tidak_Berlaku,2,7250000
+2023,4,4,Email,Pencurian Data,L,0,0
+2023,4,4,Email,Penipuan Online,L,0,0
+2023,4,4,Email,Penipuan Online,P,0,0
+2023,4,4,Email,Peretasan Akun,L,8,23620000
+2023,4,4,Email,Phishing,P,7,34900000
+2023,4,4,Email,Ransomware,Tidak_Berlaku,9,1966230000
+2023,4,4,Facebook,Lainnya,P,2,5670000
+2023,4,4,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,4,4,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,4,4,Instagram,Penipuan Online,Tidak_Berlaku,3,20560000
+2023,4,4,Jaringan Internal,Ransomware,Tidak_Berlaku,7,1187880000
+2023,4,4,Marketplace,Pencurian Data,L,0,0
+2023,4,4,Telegram,Pencurian Data,P,4,106080000
+2023,4,4,Website,Lainnya,Tidak_Berlaku,0,0
+2023,4,4,Website,Pencurian Data,L,6,261220000
+2023,4,4,Website,Pencurian Data,P,3,73550000
+2023,4,4,WhatsApp,Lainnya,P,0,0
+2023,4,4,WhatsApp,Pencurian Data,L,0,0
+2023,4,4,WhatsApp,Penipuan Online,L,15,147630000
+2023,4,4,WhatsApp,Penipuan Online,P,12,224320000
+2023,4,4,WhatsApp,Peretasan Akun,P,10,29110000
+2023,4,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,4,4,WhatsApp,Phishing,L,7,80960000
+2023,4,4,X (Twitter),Lainnya,P,5,9990000
+2023,5,1,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,5,1,E-Wallet,Peretasan Akun,P,4,10560000
+2023,5,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,3,6450000
+2023,5,1,Email,Penipuan Online,L,0,0
+2023,5,1,Email,Phishing,L,17,70230000
+2023,5,1,Facebook,Lainnya,P,1,1760000
+2023,5,1,Instagram,Penipuan Online,L,8,68860000
+2023,5,1,Instagram,Penipuan Online,Tidak_Berlaku,6,47230000
+2023,5,1,Instagram,Phishing,L,0,0
+2023,5,1,Jaringan Internal,Pencurian Data,Tidak_Berlaku,5,142780000
+2023,5,1,Marketplace,Pencurian Data,L,0,0
+2023,5,1,Marketplace,Penipuan Online,L,9,161470000
+2023,5,1,Marketplace,Phishing,P,0,0
+2023,5,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,5,1,SMS,Phishing,P,20,107370000
+2023,5,1,Telegram,Pencurian Data,P,4,72620000
+2023,5,1,Telegram,Penipuan Online,L,10,109160000
+2023,5,1,Telegram,Penipuan Online,P,8,92020000
+2023,5,1,Telegram,Penipuan Online,Tidak_Berlaku,0,0
+2023,5,1,TikTok,Lainnya,L,3,11340000
+2023,5,1,Website,Lainnya,L,4,23590000
+2023,5,1,Website,Lainnya,Tidak_Berlaku,0,0
+2023,5,1,Website,Pencurian Data,Tidak_Berlaku,7,152980000
+2023,5,1,Website,Peretasan Akun,L,0,0
+2023,5,1,Website,Phishing,Tidak_Berlaku,0,0
+2023,5,1,WhatsApp,Penipuan Online,L,7,66040000
+2023,5,1,X (Twitter),Lainnya,P,3,6470000
+2023,5,1,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,5,2,Aplikasi Pinjaman,Penipuan Online,P,6,67950000
+2023,5,2,E-Wallet,Phishing,L,0,0
+2023,5,2,Email,Peretasan Akun,Tidak_Berlaku,1,3870000
+2023,5,2,Facebook,Penipuan Online,L,8,68680000
+2023,5,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,5,2,Instagram,Penipuan Online,P,7,169570000
+2023,5,2,Instagram,Peretasan Akun,L,4,7720000
+2023,5,2,Instagram,Peretasan Akun,P,1,0
+2023,5,2,Instagram,Peretasan Akun,Tidak_Berlaku,1,1790000
+2023,5,2,Jaringan Internal,Pencurian Data,P,3,109700000
+2023,5,2,Marketplace,Pencurian Data,L,0,0
+2023,5,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,5,2,SMS,Phishing,P,10,46180000
+2023,5,2,Telegram,Pencurian Data,L,3,118610000
+2023,5,2,Telegram,Pencurian Data,P,0,0
+2023,5,2,Telegram,Pencurian Data,Tidak_Berlaku,4,115920000
+2023,5,2,Telegram,Penipuan Online,P,11,136420000
+2023,5,2,Telegram,Penipuan Online,Tidak_Berlaku,1,10630000
+2023,5,2,TikTok,Lainnya,Tidak_Berlaku,1,7930000
+2023,5,2,Website,Lainnya,P,4,8120000
+2023,5,2,Website,Phishing,L,6,21580000
+2023,5,2,WhatsApp,Pencurian Data,L,0,0
+2023,5,2,WhatsApp,Penipuan Online,L,3,34170000
+2023,5,2,WhatsApp,Penipuan Online,P,8,74650000
+2023,5,2,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2023,5,2,WhatsApp,Phishing,P,8,38220000
+2023,5,2,WhatsApp,Phishing,Tidak_Berlaku,1,2710000
+2023,5,2,X (Twitter),Lainnya,P,5,3451100000
+2023,5,3,Aplikasi Mobile,Pencurian Data,P,1,52200000
+2023,5,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,5,3,Aplikasi Pinjaman,Penipuan Online,P,10,129760000
+2023,5,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,23100000
+2023,5,3,E-Wallet,Peretasan Akun,P,3,1390000
+2023,5,3,E-Wallet,Phishing,L,0,0
+2023,5,3,Email,Penipuan Online,L,0,0
+2023,5,3,Email,Phishing,Tidak_Berlaku,1,2370000
+2023,5,3,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,5,3,Facebook,Penipuan Online,L,6,57890000
+2023,5,3,Facebook,Penipuan Online,Tidak_Berlaku,1,3180000
+2023,5,3,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,5,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,5,3,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2023,5,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,5,213300000
+2023,5,3,Jaringan Internal,Ransomware,Tidak_Berlaku,8,2691860000
+2023,5,3,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2023,5,3,Marketplace,Phishing,P,0,0
+2023,5,3,SMS,Phishing,P,1,2870000
+2023,5,3,Telegram,Pencurian Data,L,2,70700000
+2023,5,3,TikTok,Lainnya,Tidak_Berlaku,1,3540000
+2023,5,3,Website,Penipuan Online,L,0,0
+2023,5,3,Website,Peretasan Akun,L,0,0
+2023,5,3,Website,Peretasan Akun,P,0,0
+2023,5,3,Website,Phishing,Tidak_Berlaku,0,0
+2023,5,3,WhatsApp,Peretasan Akun,L,6,7850000
+2023,5,3,WhatsApp,Peretasan Akun,P,6,22780000
+2023,5,3,WhatsApp,Phishing,Tidak_Berlaku,4,72670000
+2023,5,4,Aplikasi Mobile,Pencurian Data,P,6,156490000
+2023,5,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,5,4,E-Wallet,Peretasan Akun,P,3,8220000
+2023,5,4,Email,Peretasan Akun,L,4,6660000
+2023,5,4,Email,Phishing,L,14,84520000
+2023,5,4,Email,Phishing,Tidak_Berlaku,3,8970000
+2023,5,4,Facebook,Lainnya,Tidak_Berlaku,1,4360000
+2023,5,4,Facebook,Peretasan Akun,L,4,7940000
+2023,5,4,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,5,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,5,4,Instagram,Penipuan Online,P,14,191510000
+2023,5,4,Instagram,Peretasan Akun,L,7,21380000
+2023,5,4,Instagram,Peretasan Akun,P,6,24130000
+2023,5,4,Jaringan Internal,Pencurian Data,P,2,25320000
+2023,5,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,175970000
+2023,5,4,Marketplace,Penipuan Online,Tidak_Berlaku,1,1530000
+2023,5,4,SMS,Lainnya,L,0,0
+2023,5,4,Telegram,Phishing,P,0,0
+2023,5,4,Website,Lainnya,Tidak_Berlaku,0,0
+2023,5,4,Website,Penipuan Online,L,0,0
+2023,5,4,Website,Peretasan Akun,L,0,0
+2023,5,4,Website,Peretasan Akun,P,0,0
+2023,5,4,Website,Phishing,P,9,41380000
+2023,5,4,WhatsApp,Penipuan Online,L,10,95850000
+2023,5,4,WhatsApp,Peretasan Akun,P,4,9080000
+2023,5,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,5,4,WhatsApp,Phishing,P,7,30270000
+2023,5,4,WhatsApp,Phishing,Tidak_Berlaku,2,18190000
+2023,6,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,81630000
+2023,6,1,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,6,1,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,0,0
+2023,6,1,Email,Phishing,L,9,45440000
+2023,6,1,Facebook,Lainnya,L,3,57750000
+2023,6,1,Facebook,Penipuan Online,P,12,120460000
+2023,6,1,Facebook,Peretasan Akun,P,2,3020000
+2023,6,1,Instagram,Lainnya,P,6,22450000
+2023,6,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2023,6,1,Instagram,Penipuan Online,L,8,76000000
+2023,6,1,Marketplace,Penipuan Online,L,6,52030000
+2023,6,1,Marketplace,Penipuan Online,P,7,78630000
+2023,6,1,Marketplace,Penipuan Online,Tidak_Berlaku,1,9000000
+2023,6,1,SMS,Lainnya,L,0,0
+2023,6,1,SMS,Phishing,P,9,47720000
+2023,6,1,Telegram,Pencurian Data,L,5,85740000
+2023,6,1,Telegram,Pencurian Data,P,6,168710000
+2023,6,1,Telegram,Pencurian Data,Tidak_Berlaku,4,118370000
+2023,6,1,Telegram,Penipuan Online,L,12,2901090000
+2023,6,1,Telegram,Penipuan Online,Tidak_Berlaku,2,15170000
+2023,6,1,TikTok,Lainnya,P,1,3760000
+2023,6,1,Website,Penipuan Online,L,0,0
+2023,6,1,Website,Peretasan Akun,P,0,0
+2023,6,1,Website,Phishing,L,12,112840000
+2023,6,1,Website,Phishing,Tidak_Berlaku,2,7080000
+2023,6,1,WhatsApp,Pencurian Data,L,0,0
+2023,6,1,WhatsApp,Penipuan Online,L,5,17280000
+2023,6,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,6,2,Aplikasi Mobile,Pencurian Data,L,0,0
+2023,6,2,Aplikasi Mobile,Pencurian Data,P,5,195080000
+2023,6,2,Aplikasi Pinjaman,Penipuan Online,P,7,117020000
+2023,6,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2023,6,2,Email,Phishing,L,5,59890000
+2023,6,2,Facebook,Lainnya,Tidak_Berlaku,1,4310000
+2023,6,2,Facebook,Penipuan Online,P,7,54660000
+2023,6,2,Facebook,Penipuan Online,Tidak_Berlaku,2,28540000
+2023,6,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,6,2,Instagram,Lainnya,P,2,3140000
+2023,6,2,Instagram,Penipuan Online,L,11,153030000
+2023,6,2,Jaringan Internal,Pencurian Data,L,0,0
+2023,6,2,Jaringan Internal,Ransomware,Tidak_Berlaku,5,1693340000
+2023,6,2,Marketplace,Penipuan Online,L,7,60530000
+2023,6,2,Marketplace,Penipuan Online,Tidak_Berlaku,1,2810000
+2023,6,2,SMS,Phishing,P,11,98740000
+2023,6,2,Telegram,Pencurian Data,P,1,15630000
+2023,6,2,Telegram,Penipuan Online,L,7,69770000
+2023,6,2,Telegram,Phishing,P,0,0
+2023,6,2,Website,Pencurian Data,Tidak_Berlaku,3,122560000
+2023,6,2,Website,Peretasan Akun,P,0,0
+2023,6,2,Website,Phishing,P,6,34260000
+2023,6,2,Website,Phishing,Tidak_Berlaku,1,4730000
+2023,6,2,WhatsApp,Penipuan Online,L,10,121890000
+2023,6,2,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2023,6,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,6,2,WhatsApp,Phishing,Tidak_Berlaku,1,2500000
+2023,6,2,X (Twitter),Lainnya,L,3,15910000
+2023,6,3,Aplikasi Mobile,Pencurian Data,L,3,58070000
+2023,6,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,6,3,E-Wallet,Peretasan Akun,P,3,3110000
+2023,6,3,E-Wallet,Phishing,L,0,0
+2023,6,3,Email,Penipuan Online,L,0,0
+2023,6,3,Email,Peretasan Akun,Tidak_Berlaku,4,4650000
+2023,6,3,Email,Phishing,P,6,7630000
+2023,6,3,Email,Ransomware,Tidak_Berlaku,8,1788140000
+2023,6,3,Facebook,Peretasan Akun,P,4,6600000
+2023,6,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,6,3,Instagram,Lainnya,P,1,3000000
+2023,6,3,Jaringan Internal,Pencurian Data,L,3,109280000
+2023,6,3,Marketplace,Penipuan Online,L,10,110940000
+2023,6,3,SMS,Lainnya,L,0,0
+2023,6,3,Telegram,Pencurian Data,Tidak_Berlaku,4,117340000
+2023,6,3,TikTok,Lainnya,L,3,11440000
+2023,6,3,Website,Lainnya,L,4,15190000
+2023,6,3,Website,Lainnya,Tidak_Berlaku,0,0
+2023,6,3,Website,Pencurian Data,L,1,26830000
+2023,6,3,Website,Pencurian Data,Tidak_Berlaku,2,250510000
+2023,6,3,Website,Peretasan Akun,L,0,0
+2023,6,3,Website,Phishing,L,4,16830000
+2023,6,3,Website,Phishing,P,10,34020000
+2023,6,3,WhatsApp,Penipuan Online,L,15,124720000
+2023,6,3,WhatsApp,Peretasan Akun,P,8,32000000
+2023,6,3,WhatsApp,Phishing,P,5,42320000
+2023,6,3,X (Twitter),Lainnya,L,1,1540000
+2023,6,3,X (Twitter),Lainnya,Tidak_Berlaku,3,15520000
+2023,6,4,Aplikasi Mobile,Pencurian Data,L,2,106840000
+2023,6,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,1460000
+2023,6,4,E-Wallet,Penipuan Online,L,0,0
+2023,6,4,E-Wallet,Peretasan Akun,L,8,25060000
+2023,6,4,E-Wallet,Phishing,L,0,0
+2023,6,4,Email,Penipuan Online,L,0,0
+2023,6,4,Email,Phishing,P,10,34090000
+2023,6,4,Email,Phishing,Tidak_Berlaku,1,3040000
+2023,6,4,Facebook,Lainnya,L,1,17280000
+2023,6,4,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,6,4,Instagram,Lainnya,Tidak_Berlaku,1,10230000
+2023,6,4,Instagram,Peretasan Akun,Tidak_Berlaku,1,8460000
+2023,6,4,Jaringan Internal,Pencurian Data,L,2,154000000
+2023,6,4,Jaringan Internal,Pencurian Data,P,2,48610000
+2023,6,4,Jaringan Internal,Ransomware,Tidak_Berlaku,8,1935680000
+2023,6,4,Marketplace,Penipuan Online,L,19,269070000
+2023,6,4,SMS,Lainnya,L,0,0
+2023,6,4,SMS,Phishing,P,8,45470000
+2023,6,4,Telegram,Penipuan Online,L,15,151620000
+2023,6,4,Telegram,Penipuan Online,Tidak_Berlaku,1,10670000
+2023,6,4,Website,Lainnya,L,1,800000
+2023,6,4,Website,Pencurian Data,L,4,190510000
+2023,6,4,Website,Pencurian Data,Tidak_Berlaku,7,315400000
+2023,6,4,Website,Penipuan Online,L,0,0
+2023,6,4,WhatsApp,Penipuan Online,Tidak_Berlaku,2,24180000
+2023,6,4,WhatsApp,Phishing,L,8,40590000
+2023,6,4,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2023,6,4,X (Twitter),Lainnya,L,3,6500000
+2023,7,1,Aplikasi Mobile,Pencurian Data,P,3,302140000
+2023,7,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,71120000
+2023,7,1,Aplikasi Pinjaman,Penipuan Online,L,10,129020000
+2023,7,1,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,7,1,E-Wallet,Phishing,L,0,0
+2023,7,1,Email,Phishing,P,7,28360000
+2023,7,1,Facebook,Penipuan Online,L,10,119060000
+2023,7,1,Facebook,Peretasan Akun,L,4,13500000
+2023,7,1,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,7,1,Instagram,Lainnya,P,0,0
+2023,7,1,Instagram,Peretasan Akun,P,2,3300000
+2023,7,1,Jaringan Internal,Pencurian Data,L,0,0
+2023,7,1,Marketplace,Penipuan Online,L,7,61990000
+2023,7,1,Marketplace,Penipuan Online,P,9,136020000
+2023,7,1,Telegram,Pencurian Data,L,1,65460000
+2023,7,1,Telegram,Pencurian Data,Tidak_Berlaku,6,344440000
+2023,7,1,TikTok,Lainnya,Tidak_Berlaku,1,3640000
+2023,7,1,Website,Lainnya,L,4,14560000
+2023,7,1,Website,Lainnya,Tidak_Berlaku,0,0
+2023,7,1,Website,Pencurian Data,L,1,42100000
+2023,7,1,Website,Pencurian Data,P,6,164270000
+2023,7,1,Website,Peretasan Akun,L,0,0
+2023,7,1,Website,Phishing,Tidak_Berlaku,0,0
+2023,7,1,WhatsApp,Penipuan Online,P,6,64730000
+2023,7,1,WhatsApp,Peretasan Akun,P,3,6590000
+2023,7,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,2170000
+2023,7,1,X (Twitter),Lainnya,P,2,12650000
+2023,7,1,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,7,2,Aplikasi Mobile,Pencurian Data,P,0,0
+2023,7,2,Aplikasi Pinjaman,Penipuan Online,P,10,145760000
+2023,7,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,20450000
+2023,7,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,3000000
+2023,7,2,Email,Pencurian Data,L,0,0
+2023,7,2,Email,Penipuan Online,L,0,0
+2023,7,2,Email,Phishing,L,5,24640000
+2023,7,2,Email,Phishing,P,9,44100000
+2023,7,2,Email,Phishing,Tidak_Berlaku,0,0
+2023,7,2,Facebook,Peretasan Akun,L,7,24000000
+2023,7,2,Instagram,Lainnya,P,3,10920000
+2023,7,2,Instagram,Penipuan Online,P,7,84030000
+2023,7,2,Instagram,Peretasan Akun,Tidak_Berlaku,2,3620000
+2023,7,2,Instagram,Phishing,L,0,0
+2023,7,2,Jaringan Internal,Pencurian Data,P,1,26810000
+2023,7,2,Marketplace,Penipuan Online,L,9,111100000
+2023,7,2,Marketplace,Phishing,P,0,0
+2023,7,2,Telegram,Pencurian Data,Tidak_Berlaku,3,171750000
+2023,7,2,TikTok,Lainnya,P,2,7120000
+2023,7,2,TikTok,Lainnya,Tidak_Berlaku,0,0
+2023,7,2,Website,Lainnya,Tidak_Berlaku,1,8040000
+2023,7,2,Website,Phishing,Tidak_Berlaku,1,0
+2023,7,2,WhatsApp,Lainnya,P,0,0
+2023,7,2,WhatsApp,Penipuan Online,L,19,170990000
+2023,7,2,WhatsApp,Peretasan Akun,P,7,16880000
+2023,7,2,WhatsApp,Phishing,P,10,69080000
+2023,7,2,X (Twitter),Lainnya,P,4,16000000
+2023,7,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,7,3,Aplikasi Mobile,Pencurian Data,P,1,0
+2023,7,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,7,3,Aplikasi Pinjaman,Penipuan Online,L,14,189130000
+2023,7,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,1360000
+2023,7,3,E-Wallet,Peretasan Akun,L,4,14120000
+2023,7,3,Email,Pencurian Data,L,0,0
+2023,7,3,Email,Penipuan Online,P,0,0
+2023,7,3,Email,Peretasan Akun,L,6,21480000
+2023,7,3,Email,Phishing,P,10,32300000
+2023,7,3,Facebook,Penipuan Online,L,7,67190000
+2023,7,3,Instagram,Lainnya,Tidak_Berlaku,1,0
+2023,7,3,Instagram,Penipuan Online,P,12,141720000
+2023,7,3,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2023,7,3,Instagram,Peretasan Akun,L,4,24480000
+2023,7,3,Marketplace,Penipuan Online,P,6,62800000
+2023,7,3,Marketplace,Phishing,P,0,0
+2023,7,3,SMS,Phishing,L,7,60310000
+2023,7,3,Telegram,Pencurian Data,L,1,17850000
+2023,7,3,Telegram,Penipuan Online,P,9,145930000
+2023,7,3,Telegram,Penipuan Online,Tidak_Berlaku,2,19330000
+2023,7,3,Website,Lainnya,Tidak_Berlaku,0,0
+2023,7,3,Website,Pencurian Data,L,2,43360000
+2023,7,3,Website,Phishing,Tidak_Berlaku,2,6850000
+2023,7,3,WhatsApp,Lainnya,P,0,0
+2023,7,3,WhatsApp,Pencurian Data,L,0,0
+2023,7,3,WhatsApp,Peretasan Akun,P,3,8410000
+2023,7,3,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2023,7,3,X (Twitter),Lainnya,Tidak_Berlaku,1,5220000
+2023,7,4,Aplikasi Pinjaman,Penipuan Online,L,11,133270000
+2023,7,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,4,79630000
+2023,7,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,7,4,E-Wallet,Peretasan Akun,L,8,21960000
+2023,7,4,E-Wallet,Peretasan Akun,P,6,6710000
+2023,7,4,Email,Penipuan Online,L,0,0
+2023,7,4,Email,Peretasan Akun,L,4,10230000
+2023,7,4,Email,Phishing,L,9,82810000
+2023,7,4,Email,Phishing,P,12,38920000
+2023,7,4,Facebook,Lainnya,L,9,35980000
+2023,7,4,Facebook,Lainnya,P,8,41790000
+2023,7,4,Facebook,Penipuan Online,P,11,96290000
+2023,7,4,Facebook,Peretasan Akun,P,5,10750000
+2023,7,4,Instagram,Lainnya,Tidak_Berlaku,0,0
+2023,7,4,Instagram,Penipuan Online,P,17,245430000
+2023,7,4,Marketplace,Penipuan Online,L,11,102880000
+2023,7,4,Marketplace,Penipuan Online,P,9,70860000
+2023,7,4,Marketplace,Penipuan Online,Tidak_Berlaku,3,21210000
+2023,7,4,Marketplace,Phishing,P,0,0
+2023,7,4,Telegram,Pencurian Data,L,1,30810000
+2023,7,4,Telegram,Phishing,P,0,0
+2023,7,4,TikTok,Lainnya,P,3,5750000
+2023,7,4,TikTok,Lainnya,Tidak_Berlaku,1,1070000
+2023,7,4,Website,Peretasan Akun,P,0,0
+2023,7,4,Website,Phishing,P,14,62400000
+2023,7,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,7,4,WhatsApp,Phishing,Tidak_Berlaku,1,2590000
+2023,7,4,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,8,1,Aplikasi Mobile,Pencurian Data,L,2,38650000
+2023,8,1,Aplikasi Mobile,Pencurian Data,P,2,151570000
+2023,8,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,213040000
+2023,8,1,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,8,1,Email,Penipuan Online,P,0,0
+2023,8,1,Email,Peretasan Akun,Tidak_Berlaku,3,3600000
+2023,8,1,Email,Phishing,Tidak_Berlaku,5,60210000
+2023,8,1,Email,Ransomware,Tidak_Berlaku,3,949570000
+2023,8,1,Facebook,Lainnya,P,3,9320000
+2023,8,1,Facebook,Penipuan Online,L,11,108010000
+2023,8,1,Facebook,Penipuan Online,Tidak_Berlaku,2,12710000
+2023,8,1,Facebook,Peretasan Akun,L,8,30610000
+2023,8,1,Instagram,Penipuan Online,L,6,27470000
+2023,8,1,Instagram,Penipuan Online,Tidak_Berlaku,1,16590000
+2023,8,1,Instagram,Phishing,L,0,0
+2023,8,1,Jaringan Internal,Pencurian Data,L,4,85230000
+2023,8,1,Marketplace,Penipuan Online,P,9,98870000
+2023,8,1,Marketplace,Phishing,P,0,0
+2023,8,1,SMS,Phishing,P,8,35790000
+2023,8,1,Telegram,Pencurian Data,L,1,54420000
+2023,8,1,Telegram,Penipuan Online,L,9,71030000
+2023,8,1,Telegram,Penipuan Online,Tidak_Berlaku,1,4380000
+2023,8,1,Website,Phishing,L,14,75780000
+2023,8,1,Website,Phishing,Tidak_Berlaku,1,18910000
+2023,8,1,WhatsApp,Peretasan Akun,L,4,5000000
+2023,8,1,WhatsApp,Phishing,Tidak_Berlaku,1,4470000
+2023,8,1,X (Twitter),Lainnya,L,3,29860000
+2023,8,1,X (Twitter),Lainnya,P,3,15200000
+2023,8,2,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,8,2,Email,Peretasan Akun,P,4,8110000
+2023,8,2,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2023,8,2,Email,Phishing,Tidak_Berlaku,0,0
+2023,8,2,Facebook,Lainnya,L,3,12780000
+2023,8,2,Facebook,Peretasan Akun,L,4,9530000
+2023,8,2,Facebook,Peretasan Akun,P,2,6460000
+2023,8,2,Instagram,Lainnya,L,4,21820000
+2023,8,2,Jaringan Internal,Pencurian Data,P,1,12230000
+2023,8,2,Marketplace,Pencurian Data,L,0,0
+2023,8,2,Marketplace,Penipuan Online,L,15,110200000
+2023,8,2,SMS,Phishing,L,9,56580000
+2023,8,2,Telegram,Pencurian Data,L,1,12320000
+2023,8,2,Telegram,Pencurian Data,Tidak_Berlaku,2,39480000
+2023,8,2,Telegram,Penipuan Online,Tidak_Berlaku,2,14866640000
+2023,8,2,Telegram,Phishing,P,0,0
+2023,8,2,Website,Lainnya,L,1,3150000
+2023,8,2,Website,Peretasan Akun,P,0,0
+2023,8,2,WhatsApp,Lainnya,P,0,0
+2023,8,2,WhatsApp,Pencurian Data,L,0,0
+2023,8,2,WhatsApp,Penipuan Online,L,11,89480000
+2023,8,2,WhatsApp,Penipuan Online,P,8,75710000
+2023,8,2,WhatsApp,Penipuan Online,Tidak_Berlaku,2,3210000
+2023,8,2,WhatsApp,Peretasan Akun,L,7,12380000
+2023,8,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,8,2,WhatsApp,Phishing,P,10,60880000
+2023,8,2,X (Twitter),Lainnya,L,3,9270000
+2023,8,2,X (Twitter),Lainnya,P,2,26450000
+2023,8,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,0,0
+2023,8,3,E-Wallet,Peretasan Akun,L,5,15130000
+2023,8,3,Email,Pencurian Data,L,0,0
+2023,8,3,Email,Penipuan Online,P,0,0
+2023,8,3,Email,Phishing,P,11,49130000
+2023,8,3,Facebook,Lainnya,L,6,31070000
+2023,8,3,Facebook,Peretasan Akun,L,6,12150000
+2023,8,3,Facebook,Peretasan Akun,P,3,1670000
+2023,8,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,8,3,Instagram,Lainnya,P,1,3270000
+2023,8,3,Instagram,Lainnya,Tidak_Berlaku,1,3470000
+2023,8,3,Jaringan Internal,Pencurian Data,L,3,240320000
+2023,8,3,Jaringan Internal,Pencurian Data,P,1,62730000
+2023,8,3,Marketplace,Penipuan Online,P,11,115570000
+2023,8,3,SMS,Lainnya,L,0,0
+2023,8,3,SMS,Phishing,L,8,34930000
+2023,8,3,SMS,Phishing,P,13,51780000
+2023,8,3,SMS,Phishing,Tidak_Berlaku,0,0
+2023,8,3,Telegram,Pencurian Data,Tidak_Berlaku,3,131060000
+2023,8,3,Website,Lainnya,L,1,6190000
+2023,8,3,Website,Lainnya,Tidak_Berlaku,0,0
+2023,8,3,Website,Pencurian Data,Tidak_Berlaku,5,256920000
+2023,8,3,WhatsApp,Penipuan Online,P,9,94080000
+2023,8,3,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2023,8,3,WhatsApp,Peretasan Akun,L,4,5960000
+2023,8,3,WhatsApp,Peretasan Akun,P,3,7690000
+2023,8,3,WhatsApp,Phishing,P,6,28890000
+2023,8,3,X (Twitter),Lainnya,P,1,17420000
+2023,8,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,2,62650000
+2023,8,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,22250000
+2023,8,4,E-Wallet,Peretasan Akun,L,5,18300000
+2023,8,4,Email,Pencurian Data,L,0,0
+2023,8,4,Email,Penipuan Online,L,0,0
+2023,8,4,Email,Phishing,L,7,20090000
+2023,8,4,Email,Phishing,P,12,80820000
+2023,8,4,Facebook,Lainnya,P,8,56080000
+2023,8,4,Facebook,Lainnya,Tidak_Berlaku,1,12900000
+2023,8,4,Facebook,Penipuan Online,L,13,95330000
+2023,8,4,Facebook,Penipuan Online,P,11,130310000
+2023,8,4,Facebook,Peretasan Akun,Tidak_Berlaku,1,560000
+2023,8,4,Instagram,Penipuan Online,P,12,163060000
+2023,8,4,Instagram,Peretasan Akun,L,5,20090000
+2023,8,4,Marketplace,Penipuan Online,L,13,153840000
+2023,8,4,Telegram,Pencurian Data,L,0,0
+2023,8,4,Telegram,Pencurian Data,P,3,352170000
+2023,8,4,Telegram,Pencurian Data,Tidak_Berlaku,4,191470000
+2023,8,4,Telegram,Penipuan Online,Tidak_Berlaku,5,68250000
+2023,8,4,Telegram,Phishing,P,0,0
+2023,8,4,TikTok,Lainnya,P,2,1320000
+2023,8,4,Website,Lainnya,L,10,13133720000
+2023,8,4,Website,Peretasan Akun,P,0,0
+2023,8,4,Website,Phishing,P,18,118280000
+2023,8,4,WhatsApp,Peretasan Akun,L,6,18200000
+2023,8,4,WhatsApp,Peretasan Akun,P,13,27500000
+2023,8,4,WhatsApp,Phishing,L,16,132720000
+2023,8,4,X (Twitter),Lainnya,L,4,12180000
+2023,9,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,3,55890000
+2023,9,1,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,9,1,Aplikasi Pinjaman,Penipuan Online,L,4,62300000
+2023,9,1,Aplikasi Pinjaman,Penipuan Online,P,7,80310000
+2023,9,1,E-Wallet,Penipuan Online,L,0,0
+2023,9,1,E-Wallet,Peretasan Akun,P,3,3300000
+2023,9,1,Email,Phishing,L,2,28570000
+2023,9,1,Email,Phishing,P,5,3812570000
+2023,9,1,Facebook,Lainnya,P,2,2910000
+2023,9,1,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,9,1,Facebook,Penipuan Online,L,8,82710000
+2023,9,1,Facebook,Penipuan Online,P,12,159170000
+2023,9,1,Facebook,Peretasan Akun,L,5,13340000
+2023,9,1,Instagram,Lainnya,L,1,9730000
+2023,9,1,Jaringan Internal,Pencurian Data,L,3,96400000
+2023,9,1,Jaringan Internal,Ransomware,Tidak_Berlaku,3,536780000
+2023,9,1,Marketplace,Penipuan Online,P,8,55410000
+2023,9,1,Telegram,Pencurian Data,P,2,18660000
+2023,9,1,Telegram,Pencurian Data,Tidak_Berlaku,2,141210000
+2023,9,1,Telegram,Penipuan Online,L,8,127050000
+2023,9,1,Telegram,Penipuan Online,P,2,4090000
+2023,9,1,TikTok,Lainnya,P,0,0
+2023,9,1,Website,Lainnya,L,7,25720000
+2023,9,1,Website,Lainnya,P,3,17420000
+2023,9,1,WhatsApp,Peretasan Akun,P,6,14800000
+2023,9,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,9,1,X (Twitter),Lainnya,L,4,24000000
+2023,9,1,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,9,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,3,132670000
+2023,9,2,Email,Pencurian Data,L,0,0
+2023,9,2,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2023,9,2,Email,Phishing,Tidak_Berlaku,2,11590000
+2023,9,2,Facebook,Lainnya,P,2,6260000
+2023,9,2,Facebook,Lainnya,Tidak_Berlaku,1,3620000
+2023,9,2,Facebook,Penipuan Online,P,10,82800000
+2023,9,2,Facebook,Peretasan Akun,L,7,6700000
+2023,9,2,Instagram,Lainnya,P,4,22220000
+2023,9,2,Instagram,Penipuan Online,P,4,11170000
+2023,9,2,Instagram,Peretasan Akun,L,7,16050000
+2023,9,2,Instagram,Peretasan Akun,Tidak_Berlaku,1,2130000
+2023,9,2,Jaringan Internal,Pencurian Data,P,3,59020000
+2023,9,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,138500000
+2023,9,2,Jaringan Internal,Ransomware,Tidak_Berlaku,9,1874960000
+2023,9,2,Marketplace,Pencurian Data,L,0,0
+2023,9,2,Marketplace,Penipuan Online,Tidak_Berlaku,1,33350000
+2023,9,2,Telegram,Penipuan Online,P,14,199710000
+2023,9,2,Telegram,Penipuan Online,Tidak_Berlaku,0,0
+2023,9,2,Website,Pencurian Data,P,1,11880000
+2023,9,2,Website,Pencurian Data,Tidak_Berlaku,3,122080000
+2023,9,2,Website,Penipuan Online,L,0,0
+2023,9,2,Website,Phishing,P,11,53390000
+2023,9,2,WhatsApp,Pencurian Data,L,0,0
+2023,9,2,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2023,9,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,1210000
+2023,9,2,X (Twitter),Lainnya,L,6,18880000
+2023,9,2,X (Twitter),Lainnya,P,2,5500000
+2023,9,3,Aplikasi Mobile,Pencurian Data,L,4,113550000
+2023,9,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,9,3,Aplikasi Pinjaman,Penipuan Online,P,14,83680000
+2023,9,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,9,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,2,2180000
+2023,9,3,Email,Pencurian Data,L,0,0
+2023,9,3,Email,Peretasan Akun,L,4,8800000
+2023,9,3,Email,Phishing,Tidak_Berlaku,1,0
+2023,9,3,Facebook,Lainnya,P,4,13540000
+2023,9,3,Facebook,Penipuan Online,L,14,135660000
+2023,9,3,Facebook,Penipuan Online,P,13,130790000
+2023,9,3,Instagram,Lainnya,L,1,5280000
+2023,9,3,Instagram,Penipuan Online,P,10,122830000
+2023,9,3,Instagram,Peretasan Akun,L,5,19900000
+2023,9,3,Jaringan Internal,Pencurian Data,P,1,12950000
+2023,9,3,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2023,9,3,SMS,Phishing,L,4,12330000
+2023,9,3,SMS,Phishing,Tidak_Berlaku,2,18760000
+2023,9,3,Telegram,Penipuan Online,L,12,106930000
+2023,9,3,TikTok,Lainnya,L,3,12370000
+2023,9,3,TikTok,Lainnya,P,4,9940000
+2023,9,3,TikTok,Lainnya,Tidak_Berlaku,0,0
+2023,9,3,Website,Pencurian Data,L,3,220980000
+2023,9,3,Website,Pencurian Data,P,3,121580000
+2023,9,3,Website,Peretasan Akun,P,0,0
+2023,9,3,Website,Phishing,L,14,85410000
+2023,9,3,X (Twitter),Lainnya,L,2,18870000
+2023,9,3,X (Twitter),Lainnya,P,4,21540000
+2023,9,4,Aplikasi Mobile,Pencurian Data,P,3,98590000
+2023,9,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,210830000
+2023,9,4,E-Wallet,Peretasan Akun,L,9,24920000
+2023,9,4,Email,Pencurian Data,L,0,0
+2023,9,4,Email,Penipuan Online,L,0,0
+2023,9,4,Email,Peretasan Akun,Tidak_Berlaku,3,6370000
+2023,9,4,Facebook,Penipuan Online,L,14,195110000
+2023,9,4,Facebook,Penipuan Online,P,12,148910000
+2023,9,4,Facebook,Penipuan Online,Tidak_Berlaku,2,17860000
+2023,9,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,9,4,Instagram,Lainnya,Tidak_Berlaku,1,0
+2023,9,4,Instagram,Penipuan Online,P,12,108080000
+2023,9,4,Instagram,Penipuan Online,Tidak_Berlaku,3,18000000
+2023,9,4,Instagram,Peretasan Akun,L,2,3720000
+2023,9,4,Instagram,Peretasan Akun,P,7,12810000
+2023,9,4,Marketplace,Penipuan Online,Tidak_Berlaku,1,34720000
+2023,9,4,Telegram,Penipuan Online,Tidak_Berlaku,3,11290000
+2023,9,4,TikTok,Lainnya,P,4,11550000
+2023,9,4,Website,Lainnya,L,2,7600000
+2023,9,4,Website,Penipuan Online,L,0,0
+2023,9,4,Website,Peretasan Akun,L,0,0
+2023,9,4,Website,Peretasan Akun,P,0,0
+2023,9,4,WhatsApp,Pencurian Data,L,0,0
+2023,9,4,WhatsApp,Penipuan Online,L,14,122440000
+2023,9,4,WhatsApp,Penipuan Online,Tidak_Berlaku,2,66900000
+2023,9,4,WhatsApp,Peretasan Akun,L,3,11690000
+2023,9,4,WhatsApp,Phishing,L,13,73160000
+2023,9,4,WhatsApp,Phishing,Tidak_Berlaku,1,1990000
+2023,10,1,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,10,1,Aplikasi Pinjaman,Penipuan Online,P,7,77060000
+2023,10,1,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,10,1,Email,Penipuan Online,L,0,0
+2023,10,1,Facebook,Lainnya,Tidak_Berlaku,2,0
+2023,10,1,Facebook,Penipuan Online,L,8,82110000
+2023,10,1,Facebook,Peretasan Akun,L,9,22540000
+2023,10,1,Facebook,Peretasan Akun,P,4,19070000
+2023,10,1,Instagram,Lainnya,L,5,42090000
+2023,10,1,Instagram,Penipuan Online,P,12,140510000
+2023,10,1,Jaringan Internal,Pencurian Data,P,2,82430000
+2023,10,1,Jaringan Internal,Pencurian Data,Tidak_Berlaku,3,78190000
+2023,10,1,Marketplace,Pencurian Data,L,0,0
+2023,10,1,Marketplace,Penipuan Online,P,8,138470000
+2023,10,1,Marketplace,Penipuan Online,Tidak_Berlaku,4,15350000
+2023,10,1,SMS,Phishing,P,5,18580000
+2023,10,1,Telegram,Pencurian Data,P,0,0
+2023,10,1,Telegram,Phishing,P,0,0
+2023,10,1,TikTok,Lainnya,L,4,15050000
+2023,10,1,TikTok,Lainnya,Tidak_Berlaku,0,0
+2023,10,1,Website,Lainnya,P,6,18450000
+2023,10,1,Website,Peretasan Akun,L,0,0
+2023,10,1,Website,Peretasan Akun,P,0,0
+2023,10,1,Website,Phishing,Tidak_Berlaku,2,2590000
+2023,10,1,WhatsApp,Penipuan Online,L,11,71090000
+2023,10,1,WhatsApp,Penipuan Online,P,7,47130000
+2023,10,1,X (Twitter),Lainnya,L,4,17380000
+2023,10,1,X (Twitter),Lainnya,P,4,11300000
+2023,10,2,Aplikasi Pinjaman,Penipuan Online,L,14,134790000
+2023,10,2,E-Wallet,Peretasan Akun,P,8,26310000
+2023,10,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2023,10,2,Email,Peretasan Akun,L,5,15430000
+2023,10,2,Email,Peretasan Akun,Tidak_Berlaku,1,1580000
+2023,10,2,Email,Phishing,L,9,75870000
+2023,10,2,Email,Phishing,P,5,30610000
+2023,10,2,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,10,2,Facebook,Penipuan Online,P,11,155720000
+2023,10,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,10,2,Instagram,Lainnya,Tidak_Berlaku,1,6610000
+2023,10,2,Instagram,Peretasan Akun,P,6,25440000
+2023,10,2,Jaringan Internal,Pencurian Data,P,1,58110000
+2023,10,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,10,337640000
+2023,10,2,Jaringan Internal,Ransomware,Tidak_Berlaku,4,1351450000
+2023,10,2,Marketplace,Pencurian Data,L,0,0
+2023,10,2,Marketplace,Phishing,P,0,0
+2023,10,2,SMS,Lainnya,L,0,0
+2023,10,2,SMS,Phishing,L,7,31100000
+2023,10,2,SMS,Phishing,P,4,16690000
+2023,10,2,Telegram,Penipuan Online,P,15,208700000
+2023,10,2,Telegram,Phishing,P,0,0
+2023,10,2,Website,Lainnya,Tidak_Berlaku,0,0
+2023,10,2,WhatsApp,Penipuan Online,P,14,156050000
+2023,10,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,10,2,WhatsApp,Phishing,P,7,40900000
+2023,10,2,X (Twitter),Lainnya,L,0,0
+2023,10,2,X (Twitter),Lainnya,P,1,2260000
+2023,10,3,Aplikasi Mobile,Pencurian Data,L,3,76570000
+2023,10,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,1,0
+2023,10,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,10,3,Aplikasi Pinjaman,Penipuan Online,L,6,55990000
+2023,10,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,10,3,E-Wallet,Penipuan Online,L,0,0
+2023,10,3,E-Wallet,Phishing,L,0,0
+2023,10,3,Email,Pencurian Data,L,0,0
+2023,10,3,Email,Penipuan Online,L,0,0
+2023,10,3,Email,Penipuan Online,P,0,0
+2023,10,3,Email,Ransomware,Tidak_Berlaku,8,1473830000
+2023,10,3,Facebook,Peretasan Akun,L,7,30090000
+2023,10,3,Instagram,Lainnya,L,2,7560000
+2023,10,3,Instagram,Lainnya,P,4,30120000
+2023,10,3,Instagram,Lainnya,Tidak_Berlaku,0,0
+2023,10,3,Instagram,Penipuan Online,L,8,86090000
+2023,10,3,Jaringan Internal,Pencurian Data,P,2,58590000
+2023,10,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,174820000
+2023,10,3,Telegram,Pencurian Data,Tidak_Berlaku,3,70860000
+2023,10,3,Telegram,Penipuan Online,L,13,249240000
+2023,10,3,Telegram,Penipuan Online,Tidak_Berlaku,3,16440000
+2023,10,3,TikTok,Lainnya,P,2,4880000
+2023,10,3,Website,Lainnya,Tidak_Berlaku,1,3370000
+2023,10,3,Website,Pencurian Data,P,4,185090000
+2023,10,3,Website,Pencurian Data,Tidak_Berlaku,4,162090000
+2023,10,3,Website,Phishing,P,8,58470000
+2023,10,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,2,960000
+2023,10,3,X (Twitter),Lainnya,Tidak_Berlaku,1,4410000
+2023,10,4,Aplikasi Pinjaman,Penipuan Online,P,7,92800000
+2023,10,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,10,4,E-Wallet,Penipuan Online,L,0,0
+2023,10,4,E-Wallet,Peretasan Akun,P,5,8060000
+2023,10,4,Email,Penipuan Online,L,0,0
+2023,10,4,Email,Peretasan Akun,P,11,21480000
+2023,10,4,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2023,10,4,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,10,4,Facebook,Penipuan Online,L,16,182930000
+2023,10,4,Facebook,Penipuan Online,P,23,22256680000
+2023,10,4,Facebook,Penipuan Online,Tidak_Berlaku,4,45270000
+2023,10,4,Instagram,Lainnya,L,3,9520000
+2023,10,4,Instagram,Penipuan Online,P,17,170830000
+2023,10,4,Instagram,Peretasan Akun,P,6,10280000
+2023,10,4,Jaringan Internal,Pencurian Data,L,3,123320000
+2023,10,4,Marketplace,Penipuan Online,L,15,166470000
+2023,10,4,Marketplace,Penipuan Online,P,15,273720000
+2023,10,4,Marketplace,Penipuan Online,Tidak_Berlaku,2,30160000
+2023,10,4,SMS,Phishing,Tidak_Berlaku,1,980000
+2023,10,4,Telegram,Phishing,P,0,0
+2023,10,4,TikTok,Lainnya,L,3,10880000
+2023,10,4,Website,Lainnya,P,3,16030000
+2023,10,4,Website,Peretasan Akun,L,0,0
+2023,10,4,Website,Peretasan Akun,P,0,0
+2023,10,4,Website,Phishing,P,10,47050000
+2023,10,4,Website,Phishing,Tidak_Berlaku,2,9430000
+2023,10,4,WhatsApp,Pencurian Data,L,0,0
+2023,10,4,WhatsApp,Peretasan Akun,P,13,27130000
+2023,11,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,7,207120000
+2023,11,1,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,3,23800000
+2023,11,1,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,11,1,E-Wallet,Penipuan Online,L,0,0
+2023,11,1,E-Wallet,Peretasan Akun,L,6,26090000
+2023,11,1,E-Wallet,Phishing,L,0,0
+2023,11,1,Email,Peretasan Akun,P,3,6350000
+2023,11,1,Email,Phishing,P,12,49360000
+2023,11,1,Facebook,Penipuan Online,P,3,33730000
+2023,11,1,Instagram,Lainnya,L,4,24170000
+2023,11,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2023,11,1,Jaringan Internal,Pencurian Data,L,3,139950000
+2023,11,1,Jaringan Internal,Pencurian Data,P,2,8030000
+2023,11,1,Marketplace,Penipuan Online,L,12,25635740000
+2023,11,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,11,1,SMS,Lainnya,L,0,0
+2023,11,1,SMS,Phishing,P,7,40300000
+2023,11,1,SMS,Phishing,Tidak_Berlaku,2,44950000
+2023,11,1,TikTok,Lainnya,L,0,0
+2023,11,1,Website,Lainnya,Tidak_Berlaku,1,5660000
+2023,11,1,Website,Peretasan Akun,L,0,0
+2023,11,1,Website,Peretasan Akun,P,0,0
+2023,11,1,Website,Phishing,P,8,44340000
+2023,11,1,Website,Phishing,Tidak_Berlaku,1,2670000
+2023,11,1,WhatsApp,Pencurian Data,L,0,0
+2023,11,1,WhatsApp,Peretasan Akun,P,1,5400000
+2023,11,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,11,1,X (Twitter),Lainnya,Tidak_Berlaku,1,3160000
+2023,11,2,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,11,2,Aplikasi Pinjaman,Penipuan Online,L,9,75680000
+2023,11,2,E-Wallet,Penipuan Online,L,0,0
+2023,11,2,E-Wallet,Peretasan Akun,L,1,3770000
+2023,11,2,E-Wallet,Peretasan Akun,P,6,14710000
+2023,11,2,Email,Penipuan Online,L,0,0
+2023,11,2,Email,Peretasan Akun,L,8,20960000
+2023,11,2,Email,Phishing,Tidak_Berlaku,0,0
+2023,11,2,Facebook,Lainnya,P,4,5965280000
+2023,11,2,Facebook,Lainnya,Tidak_Berlaku,1,3620000
+2023,11,2,Facebook,Penipuan Online,P,6,22250000
+2023,11,2,Facebook,Penipuan Online,Tidak_Berlaku,2,31330000
+2023,11,2,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,11,2,Jaringan Internal,Pencurian Data,L,3,101320000
+2023,11,2,Jaringan Internal,Pencurian Data,P,5,257850000
+2023,11,2,Marketplace,Penipuan Online,P,12,166470000
+2023,11,2,SMS,Phishing,P,13,50140000
+2023,11,2,SMS,Phishing,Tidak_Berlaku,3,8640000
+2023,11,2,Telegram,Pencurian Data,P,1,19550000
+2023,11,2,TikTok,Lainnya,Tidak_Berlaku,1,3110000
+2023,11,2,Website,Pencurian Data,L,6,56080000
+2023,11,2,Website,Peretasan Akun,L,0,0
+2023,11,2,Website,Phishing,L,12,100220000
+2023,11,2,Website,Phishing,Tidak_Berlaku,2,7630000
+2023,11,2,WhatsApp,Phishing,L,5,16940000
+2023,11,2,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2023,11,2,X (Twitter),Lainnya,P,4,3450000
+2023,11,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2023,11,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,11,3,Aplikasi Pinjaman,Penipuan Online,P,16,136530000
+2023,11,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,11,3,E-Wallet,Penipuan Online,L,0,0
+2023,11,3,E-Wallet,Peretasan Akun,P,3,8720000
+2023,11,3,E-Wallet,Phishing,L,0,0
+2023,11,3,Email,Peretasan Akun,L,8,26490000
+2023,11,3,Email,Peretasan Akun,P,6,6430000
+2023,11,3,Email,Peretasan Akun,Tidak_Berlaku,3,9580000
+2023,11,3,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,11,3,Facebook,Penipuan Online,P,14,137620000
+2023,11,3,Facebook,Penipuan Online,Tidak_Berlaku,2,15030000
+2023,11,3,Instagram,Lainnya,L,3,30970000
+2023,11,3,Instagram,Lainnya,Tidak_Berlaku,1,6880000
+2023,11,3,Instagram,Penipuan Online,L,9,92220000
+2023,11,3,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2023,11,3,Instagram,Phishing,L,0,0
+2023,11,3,Jaringan Internal,Pencurian Data,L,3,81140000
+2023,11,3,SMS,Phishing,L,5,19130000
+2023,11,3,Telegram,Pencurian Data,P,2,59140000
+2023,11,3,TikTok,Lainnya,L,3,3520000
+2023,11,3,TikTok,Lainnya,P,2,25480000
+2023,11,3,Website,Phishing,L,10,45690000
+2023,11,3,WhatsApp,Lainnya,P,0,0
+2023,11,3,WhatsApp,Penipuan Online,L,10,89530000
+2023,11,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2023,11,3,WhatsApp,Phishing,P,9,60450000
+2023,11,3,X (Twitter),Lainnya,P,5,22630000
+2023,11,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2023,11,4,Aplikasi Pinjaman,Penipuan Online,L,12,231530000
+2023,11,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,11,4,E-Wallet,Peretasan Akun,P,6,18290000
+2023,11,4,Email,Penipuan Online,L,0,0
+2023,11,4,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2023,11,4,Email,Phishing,P,14,80960000
+2023,11,4,Email,Ransomware,Tidak_Berlaku,12,2304130000
+2023,11,4,Facebook,Lainnya,Tidak_Berlaku,0,0
+2023,11,4,Facebook,Penipuan Online,P,19,126040000
+2023,11,4,Instagram,Penipuan Online,L,18,340400000
+2023,11,4,Instagram,Peretasan Akun,L,6,10750000
+2023,11,4,Instagram,Peretasan Akun,P,6,10520000
+2023,11,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,3,36910000
+2023,11,4,Jaringan Internal,Ransomware,Tidak_Berlaku,5,351650000
+2023,11,4,Marketplace,Penipuan Online,Tidak_Berlaku,7,121070000
+2023,11,4,SMS,Phishing,P,13,77480000
+2023,11,4,Telegram,Pencurian Data,Tidak_Berlaku,8,279060000
+2023,11,4,Website,Lainnya,L,6,55200000
+2023,11,4,Website,Lainnya,P,5,10380000
+2023,11,4,Website,Pencurian Data,L,2,27550000
+2023,11,4,Website,Pencurian Data,Tidak_Berlaku,10,464330000
+2023,11,4,Website,Peretasan Akun,P,0,0
+2023,11,4,WhatsApp,Penipuan Online,L,14,111280000
+2023,11,4,WhatsApp,Penipuan Online,Tidak_Berlaku,1,10950000
+2023,11,4,WhatsApp,Peretasan Akun,L,3,11000000
+2023,11,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,870000
+2023,11,4,X (Twitter),Lainnya,Tidak_Berlaku,1,0
+2023,12,1,Aplikasi Mobile,Pencurian Data,L,5,250400000
+2023,12,1,E-Wallet,Penipuan Online,L,0,0
+2023,12,1,E-Wallet,Peretasan Akun,L,10,28850000
+2023,12,1,E-Wallet,Peretasan Akun,P,5,12790000
+2023,12,1,Email,Penipuan Online,L,0,0
+2023,12,1,Email,Peretasan Akun,L,4,6750000
+2023,12,1,Email,Phishing,P,6,27310000
+2023,12,1,Email,Ransomware,Tidak_Berlaku,12,1546380000
+2023,12,1,Facebook,Lainnya,P,4,14060000
+2023,12,1,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2023,12,1,Instagram,Lainnya,L,6,10550000
+2023,12,1,Instagram,Lainnya,Tidak_Berlaku,2,3460000
+2023,12,1,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2023,12,1,Instagram,Peretasan Akun,P,5,16710000
+2023,12,1,Marketplace,Pencurian Data,L,0,0
+2023,12,1,Marketplace,Penipuan Online,Tidak_Berlaku,2,12390000
+2023,12,1,Marketplace,Phishing,P,0,0
+2023,12,1,SMS,Phishing,Tidak_Berlaku,1,5350000
+2023,12,1,Telegram,Pencurian Data,P,2,89950000
+2023,12,1,Telegram,Penipuan Online,Tidak_Berlaku,3,29400000
+2023,12,1,TikTok,Lainnya,L,3,17500000
+2023,12,1,TikTok,Lainnya,P,3,12460000
+2023,12,1,Website,Lainnya,L,4,11830000
+2023,12,1,Website,Lainnya,Tidak_Berlaku,1,6020000
+2023,12,1,Website,Pencurian Data,Tidak_Berlaku,2,67790000
+2023,12,1,Website,Penipuan Online,L,0,0
+2023,12,1,WhatsApp,Pencurian Data,L,0,0
+2023,12,1,WhatsApp,Phishing,Tidak_Berlaku,1,5490000
+2023,12,2,Aplikasi Pinjaman,Penipuan Online,L,17,136050000
+2023,12,2,Aplikasi Pinjaman,Penipuan Online,P,15,106250000
+2023,12,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,0,0
+2023,12,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,2000000
+2023,12,2,Email,Penipuan Online,P,0,0
+2023,12,2,Email,Peretasan Akun,L,5,13440000
+2023,12,2,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2023,12,2,Facebook,Penipuan Online,L,17,193970000
+2023,12,2,Facebook,Penipuan Online,P,10,74270000
+2023,12,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2023,12,2,Marketplace,Penipuan Online,P,17,178630000
+2023,12,2,Marketplace,Penipuan Online,Tidak_Berlaku,3,20380000
+2023,12,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,12,2,SMS,Phishing,P,12,52270000
+2023,12,2,SMS,Phishing,Tidak_Berlaku,2,10400000
+2023,12,2,Telegram,Pencurian Data,P,3,73540000
+2023,12,2,Telegram,Penipuan Online,P,12,83950000
+2023,12,2,TikTok,Lainnya,P,4,12610000
+2023,12,2,TikTok,Lainnya,Tidak_Berlaku,0,0
+2023,12,2,Website,Lainnya,P,4,12130000
+2023,12,2,Website,Pencurian Data,P,1,168420000
+2023,12,2,Website,Peretasan Akun,L,0,0
+2023,12,2,Website,Phishing,P,13,77670000
+2023,12,2,WhatsApp,Lainnya,P,0,0
+2023,12,2,WhatsApp,Penipuan Online,L,16,141680000
+2023,12,2,WhatsApp,Penipuan Online,P,15,230840000
+2023,12,2,WhatsApp,Peretasan Akun,L,6,9310000
+2023,12,2,WhatsApp,Phishing,L,11,57450000
+2023,12,3,Aplikasi Mobile,Pencurian Data,P,4,189640000
+2023,12,3,Aplikasi Pinjaman,Penipuan Online,P,12,123190000
+2023,12,3,E-Wallet,Peretasan Akun,L,8,17360000
+2023,12,3,Email,Phishing,P,11,71310000
+2023,12,3,Email,Phishing,Tidak_Berlaku,1,9140000
+2023,12,3,Facebook,Lainnya,P,7,20670000
+2023,12,3,Facebook,Lainnya,Tidak_Berlaku,1,7040000
+2023,12,3,Facebook,Penipuan Online,L,14,97300000
+2023,12,3,Facebook,Penipuan Online,Tidak_Berlaku,2,41850000
+2023,12,3,Facebook,Peretasan Akun,L,8,12590000
+2023,12,3,Instagram,Lainnya,L,4,25210000
+2023,12,3,Marketplace,Pencurian Data,L,0,0
+2023,12,3,Marketplace,Penipuan Online,Tidak_Berlaku,3,22620000
+2023,12,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2023,12,3,Telegram,Pencurian Data,P,1,0
+2023,12,3,TikTok,Lainnya,L,1,3370000
+2023,12,3,TikTok,Lainnya,Tidak_Berlaku,1,0
+2023,12,3,Website,Lainnya,L,4,18870000
+2023,12,3,Website,Lainnya,Tidak_Berlaku,0,0
+2023,12,3,Website,Pencurian Data,P,2,21700000
+2023,12,3,Website,Pencurian Data,Tidak_Berlaku,10,495270000
+2023,12,3,Website,Phishing,Tidak_Berlaku,1,4050000
+2023,12,3,WhatsApp,Pencurian Data,L,0,0
+2023,12,3,WhatsApp,Penipuan Online,L,12,131300000
+2023,12,3,WhatsApp,Penipuan Online,Tidak_Berlaku,3,23110000
+2023,12,3,WhatsApp,Peretasan Akun,P,2,4260000
+2023,12,3,X (Twitter),Lainnya,L,4,10250000
+2023,12,3,X (Twitter),Lainnya,Tidak_Berlaku,1,930000
+2023,12,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,6,443230000
+2023,12,4,Aplikasi Pinjaman,Penipuan Online,P,15,171310000
+2023,12,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2023,12,4,E-Wallet,Penipuan Online,L,0,0
+2023,12,4,E-Wallet,Peretasan Akun,L,5,10970000
+2023,12,4,Email,Penipuan Online,P,0,0
+2023,12,4,Email,Peretasan Akun,Tidak_Berlaku,1,3620000
+2023,12,4,Facebook,Penipuan Online,P,13,130500000
+2023,12,4,Instagram,Lainnya,Tidak_Berlaku,2,8920000
+2023,12,4,Instagram,Penipuan Online,L,16,198320000
+2023,12,4,Instagram,Penipuan Online,P,17,144070000
+2023,12,4,Instagram,Penipuan Online,Tidak_Berlaku,5,31220000
+2023,12,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,7,212570000
+2023,12,4,Marketplace,Pencurian Data,L,0,0
+2023,12,4,Marketplace,Penipuan Online,Tidak_Berlaku,2,10550000
+2023,12,4,SMS,Lainnya,L,0,0
+2023,12,4,SMS,Phishing,P,10,77850000
+2023,12,4,Telegram,Pencurian Data,P,5,333760000
+2023,12,4,Telegram,Pencurian Data,Tidak_Berlaku,10,288490000
+2023,12,4,Telegram,Penipuan Online,Tidak_Berlaku,5,49420000
+2023,12,4,TikTok,Lainnya,L,6,15910000
+2023,12,4,Website,Pencurian Data,Tidak_Berlaku,9,445580000
+2023,12,4,Website,Penipuan Online,L,0,0
+2023,12,4,Website,Peretasan Akun,L,0,0
+2023,12,4,Website,Phishing,L,12,60740000
+2023,12,4,WhatsApp,Penipuan Online,L,6,43280000
+2023,12,4,WhatsApp,Penipuan Online,Tidak_Berlaku,4,71040000
+2023,12,4,X (Twitter),Lainnya,L,9,60810000
+2024,1,1,Aplikasi Pinjaman,Penipuan Online,L,15,152630000
+2024,1,1,Aplikasi Pinjaman,Penipuan Online,P,11,140190000
+2024,1,1,E-Wallet,Penipuan Online,L,0,0
+2024,1,1,E-Wallet,Phishing,L,0,0
+2024,1,1,Email,Phishing,Tidak_Berlaku,1,14360000
+2024,1,1,Email,Ransomware,Tidak_Berlaku,4,1538120000
+2024,1,1,Facebook,Penipuan Online,Tidak_Berlaku,4,32080000
+2024,1,1,Facebook,Peretasan Akun,L,6,15160000
+2024,1,1,Facebook,Peretasan Akun,Tidak_Berlaku,2,11630000
+2024,1,1,Instagram,Lainnya,P,2,20310000
+2024,1,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,1,1,Instagram,Penipuan Online,L,6,38830000
+2024,1,1,Instagram,Penipuan Online,Tidak_Berlaku,1,12620000
+2024,1,1,Instagram,Peretasan Akun,P,2,17520000
+2024,1,1,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,1,1,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,107960000
+2024,1,1,Marketplace,Penipuan Online,L,9,112680000
+2024,1,1,SMS,Phishing,L,7,30740000
+2024,1,1,SMS,Phishing,Tidak_Berlaku,3,9670000
+2024,1,1,Telegram,Pencurian Data,L,4,107210000
+2024,1,1,Telegram,Penipuan Online,L,18,259480000
+2024,1,1,TikTok,Lainnya,Tidak_Berlaku,1,1230000
+2024,1,1,WhatsApp,Lainnya,P,0,0
+2024,1,1,WhatsApp,Peretasan Akun,L,5,5300000
+2024,1,1,WhatsApp,Phishing,P,6,23630000
+2024,1,1,X (Twitter),Lainnya,L,4,38270000
+2024,1,1,X (Twitter),Lainnya,P,4,16500000
+2024,1,1,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2024,1,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,6,136020000
+2024,1,2,Email,Penipuan Online,P,0,0
+2024,1,2,Email,Peretasan Akun,L,7,17070000
+2024,1,2,Email,Peretasan Akun,Tidak_Berlaku,1,1070000
+2024,1,2,Facebook,Lainnya,P,3,4950000
+2024,1,2,Facebook,Lainnya,Tidak_Berlaku,1,9070000
+2024,1,2,Facebook,Penipuan Online,P,7,68670000
+2024,1,2,Facebook,Penipuan Online,Tidak_Berlaku,2,17320000
+2024,1,2,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2024,1,2,Instagram,Peretasan Akun,P,3,8800000
+2024,1,2,Instagram,Phishing,L,0,0
+2024,1,2,Jaringan Internal,Pencurian Data,P,2,55930000
+2024,1,2,Marketplace,Penipuan Online,L,11,168440000
+2024,1,2,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2024,1,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,1,2,SMS,Lainnya,L,0,0
+2024,1,2,SMS,Phishing,P,13,63210000
+2024,1,2,Telegram,Pencurian Data,L,2,46110000
+2024,1,2,Telegram,Penipuan Online,P,9,110770000
+2024,1,2,TikTok,Lainnya,L,4,30290000
+2024,1,2,TikTok,Lainnya,P,3,4950000
+2024,1,2,Website,Pencurian Data,L,4,471200000
+2024,1,2,Website,Pencurian Data,Tidak_Berlaku,4,289590000
+2024,1,2,Website,Peretasan Akun,P,0,0
+2024,1,2,Website,Phishing,Tidak_Berlaku,3,14070000
+2024,1,2,WhatsApp,Penipuan Online,P,8,97890000
+2024,1,2,WhatsApp,Peretasan Akun,P,4,10840000
+2024,1,2,WhatsApp,Phishing,Tidak_Berlaku,1,10620000
+2024,1,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,195990000
+2024,1,3,Aplikasi Pinjaman,Penipuan Online,P,12,85200000
+2024,1,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,1,3,E-Wallet,Penipuan Online,L,0,0
+2024,1,3,E-Wallet,Peretasan Akun,P,7,25390000
+2024,1,3,E-Wallet,Phishing,L,0,0
+2024,1,3,Email,Penipuan Online,P,0,0
+2024,1,3,Email,Peretasan Akun,L,5,15530000
+2024,1,3,Email,Phishing,P,13,65190000
+2024,1,3,Facebook,Penipuan Online,Tidak_Berlaku,0,0
+2024,1,3,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,1,3,Instagram,Peretasan Akun,L,6,10040000
+2024,1,3,Instagram,Peretasan Akun,Tidak_Berlaku,1,1180000
+2024,1,3,Jaringan Internal,Pencurian Data,L,3,267160000
+2024,1,3,SMS,Lainnya,L,0,0
+2024,1,3,SMS,Phishing,Tidak_Berlaku,1,2430000
+2024,1,3,Telegram,Pencurian Data,L,2,34580000
+2024,1,3,Telegram,Pencurian Data,P,2,97510000
+2024,1,3,Telegram,Penipuan Online,L,9,102290000
+2024,1,3,Telegram,Penipuan Online,P,12,166840000
+2024,1,3,Telegram,Phishing,P,0,0
+2024,1,3,Website,Pencurian Data,L,3,131290000
+2024,1,3,Website,Peretasan Akun,P,0,0
+2024,1,3,Website,Phishing,L,10,131130000
+2024,1,3,WhatsApp,Penipuan Online,P,11,168980000
+2024,1,3,WhatsApp,Phishing,Tidak_Berlaku,1,4500000
+2024,1,3,X (Twitter),Lainnya,L,3,4970000
+2024,1,3,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2024,1,4,Aplikasi Mobile,Pencurian Data,P,8,160960000
+2024,1,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,1,4,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,620000
+2024,1,4,E-Wallet,Phishing,L,0,0
+2024,1,4,Email,Penipuan Online,L,0,0
+2024,1,4,Email,Penipuan Online,P,0,0
+2024,1,4,Email,Peretasan Akun,P,12,34470000
+2024,1,4,Email,Phishing,L,14,92350000
+2024,1,4,Email,Phishing,P,12,55260000
+2024,1,4,Facebook,Penipuan Online,L,15,93010000
+2024,1,4,Facebook,Penipuan Online,Tidak_Berlaku,1,25600000
+2024,1,4,Facebook,Peretasan Akun,L,10,23490000
+2024,1,4,Facebook,Peretasan Akun,P,5,22690000
+2024,1,4,Instagram,Lainnya,P,6,25240000
+2024,1,4,Instagram,Penipuan Online,P,16,212480000
+2024,1,4,Instagram,Phishing,L,0,0
+2024,1,4,Marketplace,Pencurian Data,L,0,0
+2024,1,4,SMS,Lainnya,L,0,0
+2024,1,4,Telegram,Pencurian Data,P,3,40980000
+2024,1,4,Telegram,Penipuan Online,L,16,178730000
+2024,1,4,TikTok,Lainnya,Tidak_Berlaku,0,0
+2024,1,4,Website,Pencurian Data,L,5,214320000
+2024,1,4,Website,Penipuan Online,L,0,0
+2024,1,4,Website,Peretasan Akun,L,0,0
+2024,1,4,Website,Peretasan Akun,P,0,0
+2024,1,4,Website,Phishing,L,14,97890000
+2024,1,4,Website,Phishing,Tidak_Berlaku,1,6960000
+2024,1,4,WhatsApp,Peretasan Akun,P,5,9240000
+2024,2,1,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,2,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2024,2,1,Email,Pencurian Data,L,0,0
+2024,2,1,Email,Penipuan Online,L,0,0
+2024,2,1,Email,Phishing,L,13,77660000
+2024,2,1,Email,Phishing,Tidak_Berlaku,1,4080000
+2024,2,1,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,2,1,Instagram,Penipuan Online,P,6,70080000
+2024,2,1,Instagram,Peretasan Akun,L,3,5130000
+2024,2,1,Instagram,Peretasan Akun,P,6,11840000
+2024,2,1,Instagram,Phishing,L,0,0
+2024,2,1,Jaringan Internal,Pencurian Data,Tidak_Berlaku,5,101960000
+2024,2,1,Jaringan Internal,Ransomware,Tidak_Berlaku,2,656960000
+2024,2,1,Marketplace,Penipuan Online,P,3,51060000
+2024,2,1,SMS,Lainnya,L,0,0
+2024,2,1,Telegram,Pencurian Data,P,4,227390000
+2024,2,1,Telegram,Phishing,P,0,0
+2024,2,1,TikTok,Lainnya,L,2,1670000
+2024,2,1,Website,Pencurian Data,L,2,151420000
+2024,2,1,Website,Penipuan Online,L,0,0
+2024,2,1,Website,Peretasan Akun,L,0,0
+2024,2,1,Website,Peretasan Akun,P,0,0
+2024,2,1,WhatsApp,Penipuan Online,P,7,85720000
+2024,2,1,WhatsApp,Peretasan Akun,P,1,6680000
+2024,2,1,WhatsApp,Phishing,L,12,52800000
+2024,2,1,WhatsApp,Phishing,P,9,37450000
+2024,2,1,X (Twitter),Lainnya,L,2,7120000
+2024,2,1,X (Twitter),Lainnya,P,1,7660000
+2024,2,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,120930000
+2024,2,2,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,2,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,2,2,E-Wallet,Peretasan Akun,L,3,11240000
+2024,2,2,E-Wallet,Peretasan Akun,P,3,9110000
+2024,2,2,E-Wallet,Phishing,L,0,0
+2024,2,2,Email,Penipuan Online,L,0,0
+2024,2,2,Email,Ransomware,Tidak_Berlaku,12,2219570000
+2024,2,2,Facebook,Lainnya,Tidak_Berlaku,0,0
+2024,2,2,Facebook,Penipuan Online,P,5,94490000
+2024,2,2,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2024,2,2,Instagram,Lainnya,Tidak_Berlaku,1,740000
+2024,2,2,Instagram,Penipuan Online,L,18,234810000
+2024,2,2,Instagram,Penipuan Online,Tidak_Berlaku,4,58680000
+2024,2,2,Instagram,Peretasan Akun,L,5,23360000
+2024,2,2,Marketplace,Penipuan Online,L,10,76040000
+2024,2,2,Marketplace,Phishing,P,0,0
+2024,2,2,SMS,Phishing,P,11,59520000
+2024,2,2,Telegram,Pencurian Data,Tidak_Berlaku,6,208490000
+2024,2,2,Telegram,Phishing,P,0,0
+2024,2,2,Website,Pencurian Data,L,2,54290000
+2024,2,2,Website,Pencurian Data,P,4,249110000
+2024,2,2,Website,Phishing,Tidak_Berlaku,0,0
+2024,2,2,WhatsApp,Penipuan Online,L,14,141700000
+2024,2,2,WhatsApp,Penipuan Online,Tidak_Berlaku,5,51570000
+2024,2,2,WhatsApp,Peretasan Akun,L,6,9940000
+2024,2,2,WhatsApp,Phishing,L,9,53190000
+2024,2,2,X (Twitter),Lainnya,P,4,8950000
+2024,2,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,62850000
+2024,2,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,2,3,Aplikasi Pinjaman,Penipuan Online,P,11,282640000
+2024,2,3,E-Wallet,Peretasan Akun,L,8,26990000
+2024,2,3,E-Wallet,Phishing,L,0,0
+2024,2,3,Email,Pencurian Data,L,0,0
+2024,2,3,Email,Phishing,Tidak_Berlaku,0,0
+2024,2,3,Facebook,Lainnya,P,2,8790000
+2024,2,3,Facebook,Penipuan Online,P,10,106210000
+2024,2,3,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2024,2,3,Instagram,Penipuan Online,P,7,88660000
+2024,2,3,Instagram,Penipuan Online,Tidak_Berlaku,5,41100000
+2024,2,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,2,3,SMS,Lainnya,L,0,0
+2024,2,3,SMS,Phishing,Tidak_Berlaku,2,3790000
+2024,2,3,Telegram,Pencurian Data,P,1,6620000
+2024,2,3,Telegram,Pencurian Data,Tidak_Berlaku,4,96860000
+2024,2,3,Telegram,Penipuan Online,P,7,52160000
+2024,2,3,Telegram,Penipuan Online,Tidak_Berlaku,2,7110000
+2024,2,3,TikTok,Lainnya,Tidak_Berlaku,1,3620000
+2024,2,3,Website,Pencurian Data,P,1,30790000
+2024,2,3,Website,Phishing,L,9,75130000
+2024,2,3,WhatsApp,Lainnya,P,0,0
+2024,2,3,WhatsApp,Pencurian Data,L,0,0
+2024,2,3,WhatsApp,Penipuan Online,P,11,225010000
+2024,2,3,WhatsApp,Phishing,P,10,50260000
+2024,2,3,X (Twitter),Lainnya,L,4,15070000
+2024,2,3,X (Twitter),Lainnya,P,2,2530000
+2024,2,4,Aplikasi Mobile,Pencurian Data,L,2,68800000
+2024,2,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,2,4,E-Wallet,Penipuan Online,L,0,0
+2024,2,4,E-Wallet,Peretasan Akun,P,12,33180000
+2024,2,4,E-Wallet,Peretasan Akun,Tidak_Berlaku,2,8470000
+2024,2,4,Email,Penipuan Online,L,0,0
+2024,2,4,Facebook,Penipuan Online,L,11,85610000
+2024,2,4,Facebook,Peretasan Akun,L,4,10020000
+2024,2,4,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2024,2,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,2,4,Instagram,Peretasan Akun,Tidak_Berlaku,1,460000
+2024,2,4,Jaringan Internal,Pencurian Data,L,3,91370000
+2024,2,4,Marketplace,Phishing,P,0,0
+2024,2,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,2,4,SMS,Lainnya,L,0,0
+2024,2,4,SMS,Phishing,Tidak_Berlaku,2,6580000
+2024,2,4,Telegram,Penipuan Online,P,12,72610000
+2024,2,4,TikTok,Lainnya,L,2,10480000
+2024,2,4,Website,Pencurian Data,L,2,41670000
+2024,2,4,Website,Pencurian Data,P,1,21910000
+2024,2,4,Website,Penipuan Online,L,0,0
+2024,2,4,Website,Peretasan Akun,L,0,0
+2024,2,4,Website,Peretasan Akun,P,0,0
+2024,2,4,WhatsApp,Penipuan Online,Tidak_Berlaku,5,66640000
+2024,2,4,WhatsApp,Peretasan Akun,P,3,10960000
+2024,2,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2024,2,4,WhatsApp,Phishing,P,10,59760000
+2024,2,4,X (Twitter),Lainnya,Tidak_Berlaku,1,0
+2024,3,1,Aplikasi Pinjaman,Penipuan Online,L,20,285390000
+2024,3,1,E-Wallet,Penipuan Online,L,0,0
+2024,3,1,E-Wallet,Peretasan Akun,L,3,10840000
+2024,3,1,Email,Pencurian Data,L,0,0
+2024,3,1,Email,Penipuan Online,L,0,0
+2024,3,1,Email,Penipuan Online,P,0,0
+2024,3,1,Email,Phishing,L,10,25830000
+2024,3,1,Facebook,Lainnya,L,3,21380000
+2024,3,1,Facebook,Lainnya,P,5,11580000
+2024,3,1,Facebook,Lainnya,Tidak_Berlaku,0,0
+2024,3,1,Facebook,Penipuan Online,L,6,83750000
+2024,3,1,Facebook,Peretasan Akun,P,3,5150000
+2024,3,1,Instagram,Lainnya,L,3,17220000
+2024,3,1,Instagram,Lainnya,P,7,30120000
+2024,3,1,Jaringan Internal,Pencurian Data,L,3,354650000
+2024,3,1,Jaringan Internal,Ransomware,Tidak_Berlaku,7,1759090000
+2024,3,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,3,1,SMS,Phishing,P,9,23460000
+2024,3,1,Telegram,Pencurian Data,L,2,62710000
+2024,3,1,Telegram,Phishing,P,0,0
+2024,3,1,TikTok,Lainnya,Tidak_Berlaku,0,0
+2024,3,1,Website,Pencurian Data,Tidak_Berlaku,5,196460000
+2024,3,1,Website,Peretasan Akun,P,0,0
+2024,3,1,Website,Phishing,L,14,109360000
+2024,3,1,WhatsApp,Pencurian Data,L,0,0
+2024,3,1,WhatsApp,Penipuan Online,P,12,105180000
+2024,3,1,WhatsApp,Penipuan Online,Tidak_Berlaku,2,6210000
+2024,3,1,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2024,3,2,Aplikasi Mobile,Pencurian Data,L,3,144580000
+2024,3,2,Aplikasi Mobile,Pencurian Data,P,0,0
+2024,3,2,E-Wallet,Peretasan Akun,P,6,8360000
+2024,3,2,Email,Phishing,Tidak_Berlaku,2,1620000
+2024,3,2,Facebook,Peretasan Akun,L,9,25090000
+2024,3,2,Facebook,Peretasan Akun,P,3,4880000
+2024,3,2,Instagram,Lainnya,L,2,10340000
+2024,3,2,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2024,3,2,Instagram,Peretasan Akun,L,4,4090000
+2024,3,2,Marketplace,Penipuan Online,Tidak_Berlaku,2,9460000
+2024,3,2,Marketplace,Phishing,P,0,0
+2024,3,2,SMS,Lainnya,L,0,0
+2024,3,2,SMS,Phishing,L,12,64130000
+2024,3,2,SMS,Phishing,P,14,59330000
+2024,3,2,Telegram,Pencurian Data,L,4,283170000
+2024,3,2,Telegram,Pencurian Data,Tidak_Berlaku,3,130980000
+2024,3,2,Telegram,Penipuan Online,L,11,102310000
+2024,3,2,Telegram,Penipuan Online,Tidak_Berlaku,1,8530000
+2024,3,2,Telegram,Phishing,P,0,0
+2024,3,2,TikTok,Lainnya,L,3,10880000
+2024,3,2,Website,Pencurian Data,P,2,328630000
+2024,3,2,Website,Pencurian Data,Tidak_Berlaku,3,90800000
+2024,3,2,Website,Peretasan Akun,P,0,0
+2024,3,2,Website,Phishing,L,7,35650000
+2024,3,2,Website,Phishing,Tidak_Berlaku,2,16220000
+2024,3,2,WhatsApp,Lainnya,P,0,0
+2024,3,2,WhatsApp,Penipuan Online,P,8,63770000
+2024,3,2,X (Twitter),Lainnya,P,4,6150000
+2024,3,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,234000000
+2024,3,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,3,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,3,3,E-Wallet,Phishing,L,0,0
+2024,3,3,Email,Pencurian Data,L,0,0
+2024,3,3,Email,Penipuan Online,P,0,0
+2024,3,3,Email,Peretasan Akun,L,9,19190000
+2024,3,3,Facebook,Lainnya,L,5,9990000
+2024,3,3,Facebook,Penipuan Online,P,8,65550000
+2024,3,3,Facebook,Peretasan Akun,P,4,13180000
+2024,3,3,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2024,3,3,Instagram,Lainnya,Tidak_Berlaku,1,5780000
+2024,3,3,Instagram,Penipuan Online,L,14,148530000
+2024,3,3,Instagram,Peretasan Akun,L,4,9840000
+2024,3,3,Jaringan Internal,Pencurian Data,L,1,28550000
+2024,3,3,Jaringan Internal,Pencurian Data,P,4,190300000
+2024,3,3,Marketplace,Penipuan Online,P,8,60070000
+2024,3,3,Telegram,Pencurian Data,L,2,64080000
+2024,3,3,Telegram,Pencurian Data,P,3,128800000
+2024,3,3,Telegram,Penipuan Online,L,10,78080000
+2024,3,3,Telegram,Penipuan Online,P,11,147550000
+2024,3,3,TikTok,Lainnya,L,3,9260000
+2024,3,3,TikTok,Lainnya,P,2,3520000
+2024,3,3,Website,Lainnya,L,4,17830000
+2024,3,3,Website,Lainnya,Tidak_Berlaku,1,3430000
+2024,3,3,Website,Pencurian Data,L,2,78650000
+2024,3,3,Website,Phishing,Tidak_Berlaku,0,0
+2024,3,3,X (Twitter),Lainnya,P,3,13650000
+2024,3,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,6,157940000
+2024,3,4,E-Wallet,Penipuan Online,L,0,0
+2024,3,4,E-Wallet,Peretasan Akun,L,7,11380000
+2024,3,4,E-Wallet,Peretasan Akun,P,9,13540000
+2024,3,4,Email,Pencurian Data,L,0,0
+2024,3,4,Email,Peretasan Akun,P,5,14550000
+2024,3,4,Email,Phishing,P,13,55730000
+2024,3,4,Email,Ransomware,Tidak_Berlaku,9,2687880000
+2024,3,4,Facebook,Lainnya,P,4,24310000
+2024,3,4,Facebook,Penipuan Online,P,19,271470000
+2024,3,4,Facebook,Peretasan Akun,L,10,37770000
+2024,3,4,Instagram,Peretasan Akun,P,4,4590000
+2024,3,4,Jaringan Internal,Pencurian Data,P,1,35820000
+2024,3,4,Jaringan Internal,Ransomware,Tidak_Berlaku,9,1365470000
+2024,3,4,Marketplace,Pencurian Data,L,0,0
+2024,3,4,Telegram,Pencurian Data,L,2,55710000
+2024,3,4,Telegram,Pencurian Data,Tidak_Berlaku,5,299350000
+2024,3,4,Website,Lainnya,P,6,21030000
+2024,3,4,Website,Pencurian Data,Tidak_Berlaku,9,321620000
+2024,3,4,Website,Penipuan Online,L,0,0
+2024,3,4,Website,Peretasan Akun,L,0,0
+2024,3,4,Website,Peretasan Akun,P,0,0
+2024,3,4,Website,Phishing,L,7,55040000
+2024,3,4,WhatsApp,Pencurian Data,L,0,0
+2024,3,4,WhatsApp,Penipuan Online,L,12,102590000
+2024,3,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,2,7710000
+2024,3,4,X (Twitter),Lainnya,P,1,4190000
+2024,3,4,X (Twitter),Lainnya,Tidak_Berlaku,1,2010000
+2024,4,1,Aplikasi Mobile,Pencurian Data,P,3,99580000
+2024,4,1,E-Wallet,Phishing,L,0,0
+2024,4,1,Email,Penipuan Online,L,0,0
+2024,4,1,Email,Penipuan Online,P,0,0
+2024,4,1,Email,Peretasan Akun,P,8,28700000
+2024,4,1,Email,Peretasan Akun,Tidak_Berlaku,3,11280000
+2024,4,1,Email,Phishing,L,17,75250000
+2024,4,1,Email,Phishing,P,6,34510000
+2024,4,1,Email,Phishing,Tidak_Berlaku,1,4310000
+2024,4,1,Facebook,Lainnya,P,6,40190000
+2024,4,1,Facebook,Penipuan Online,L,11,104280000
+2024,4,1,Facebook,Penipuan Online,Tidak_Berlaku,1,1350000
+2024,4,1,Facebook,Peretasan Akun,L,9,28710000
+2024,4,1,Instagram,Lainnya,L,3,14520000
+2024,4,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,4,1,Instagram,Penipuan Online,L,6,93580000
+2024,4,1,Jaringan Internal,Pencurian Data,P,5,166340000
+2024,4,1,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,230240000
+2024,4,1,Jaringan Internal,Ransomware,Tidak_Berlaku,4,747590000
+2024,4,1,Marketplace,Phishing,P,0,0
+2024,4,1,SMS,Lainnya,L,0,0
+2024,4,1,SMS,Phishing,L,18,88040000
+2024,4,1,Telegram,Penipuan Online,Tidak_Berlaku,1,20460000
+2024,4,1,Telegram,Phishing,P,0,0
+2024,4,1,Website,Lainnya,P,2,20150000
+2024,4,1,Website,Lainnya,Tidak_Berlaku,1,1190000
+2024,4,1,Website,Phishing,L,13,59630000
+2024,4,1,WhatsApp,Phishing,P,8,23200000
+2024,4,2,Aplikasi Mobile,Pencurian Data,P,0,0
+2024,4,2,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,4,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2024,4,2,Email,Penipuan Online,P,0,0
+2024,4,2,Email,Peretasan Akun,Tidak_Berlaku,1,0
+2024,4,2,Facebook,Lainnya,L,3,8010000
+2024,4,2,Facebook,Lainnya,Tidak_Berlaku,1,1470000
+2024,4,2,Facebook,Penipuan Online,L,17,138010000
+2024,4,2,Instagram,Peretasan Akun,L,5,14010000
+2024,4,2,Instagram,Phishing,L,0,0
+2024,4,2,Jaringan Internal,Ransomware,Tidak_Berlaku,4,758490000
+2024,4,2,Marketplace,Penipuan Online,L,12,118650000
+2024,4,2,Marketplace,Penipuan Online,P,10,117070000
+2024,4,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,4,2,SMS,Lainnya,L,0,0
+2024,4,2,Telegram,Pencurian Data,Tidak_Berlaku,5,203610000
+2024,4,2,TikTok,Lainnya,L,5,15530000
+2024,4,2,TikTok,Lainnya,P,7,59610000
+2024,4,2,TikTok,Lainnya,Tidak_Berlaku,0,0
+2024,4,2,Website,Pencurian Data,L,4,96480000
+2024,4,2,Website,Peretasan Akun,L,0,0
+2024,4,2,Website,Peretasan Akun,P,0,0
+2024,4,2,WhatsApp,Lainnya,P,0,0
+2024,4,2,WhatsApp,Pencurian Data,L,0,0
+2024,4,2,WhatsApp,Peretasan Akun,L,3,8590000
+2024,4,2,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2024,4,2,X (Twitter),Lainnya,P,1,2310000
+2024,4,2,X (Twitter),Lainnya,Tidak_Berlaku,1,25770000
+2024,4,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,0
+2024,4,3,Email,Pencurian Data,L,0,0
+2024,4,3,Email,Penipuan Online,P,0,0
+2024,4,3,Email,Peretasan Akun,P,5,7860000
+2024,4,3,Email,Phishing,L,6,42650000
+2024,4,3,Email,Phishing,P,8,28570000
+2024,4,3,Email,Phishing,Tidak_Berlaku,1,5290000
+2024,4,3,Email,Ransomware,Tidak_Berlaku,11,2349100000
+2024,4,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,4,3,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,4,3,Instagram,Penipuan Online,P,19,214200000
+2024,4,3,Jaringan Internal,Pencurian Data,P,1,66550000
+2024,4,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,3,66450000
+2024,4,3,SMS,Phishing,P,6,31530000
+2024,4,3,Telegram,Pencurian Data,P,1,61990000
+2024,4,3,Telegram,Penipuan Online,L,15,117060000
+2024,4,3,TikTok,Lainnya,Tidak_Berlaku,1,2120000
+2024,4,3,Website,Lainnya,L,4,16460000
+2024,4,3,Website,Lainnya,P,1,1430000
+2024,4,3,Website,Lainnya,Tidak_Berlaku,1,3720000
+2024,4,3,Website,Peretasan Akun,P,0,0
+2024,4,3,Website,Phishing,P,6,39980000
+2024,4,3,WhatsApp,Lainnya,P,0,0
+2024,4,3,WhatsApp,Peretasan Akun,P,4,16520000
+2024,4,3,WhatsApp,Phishing,Tidak_Berlaku,1,1210000
+2024,4,3,X (Twitter),Lainnya,L,7,22120000
+2024,4,3,X (Twitter),Lainnya,P,5,28040000
+2024,4,3,X (Twitter),Lainnya,Tidak_Berlaku,1,5010000
+2024,4,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,1,18260000
+2024,4,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,4,4,E-Wallet,Phishing,L,0,0
+2024,4,4,Email,Peretasan Akun,Tidak_Berlaku,1,930000
+2024,4,4,Email,Phishing,L,20,67360000
+2024,4,4,Email,Ransomware,Tidak_Berlaku,9,3085710000
+2024,4,4,Facebook,Lainnya,Tidak_Berlaku,1,1590000
+2024,4,4,Facebook,Penipuan Online,P,13,112160000
+2024,4,4,Facebook,Penipuan Online,Tidak_Berlaku,1,4570000
+2024,4,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,4,4,Instagram,Lainnya,P,4,13590000
+2024,4,4,Instagram,Penipuan Online,Tidak_Berlaku,1,15820000
+2024,4,4,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,4,4,Instagram,Phishing,L,0,0
+2024,4,4,Jaringan Internal,Pencurian Data,P,1,8740000
+2024,4,4,Marketplace,Penipuan Online,Tidak_Berlaku,1,11970000
+2024,4,4,Marketplace,Phishing,P,0,0
+2024,4,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,4,4,SMS,Phishing,Tidak_Berlaku,2,11980000
+2024,4,4,Telegram,Pencurian Data,Tidak_Berlaku,6,376380000
+2024,4,4,Website,Lainnya,P,5,35820000
+2024,4,4,Website,Pencurian Data,L,2,34670000
+2024,4,4,Website,Pencurian Data,Tidak_Berlaku,7,372880000
+2024,4,4,Website,Peretasan Akun,P,0,0
+2024,4,4,Website,Phishing,L,13,68820000
+2024,4,4,Website,Phishing,P,13,64380000
+2024,4,4,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2024,4,4,WhatsApp,Phishing,P,10,59810000
+2024,5,1,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,6640000
+2024,5,1,E-Wallet,Peretasan Akun,L,4,8840000
+2024,5,1,Email,Pencurian Data,L,0,0
+2024,5,1,Email,Peretasan Akun,L,8,23200000
+2024,5,1,Email,Phishing,Tidak_Berlaku,1,8530000
+2024,5,1,Facebook,Lainnya,P,3,24470000
+2024,5,1,Facebook,Lainnya,Tidak_Berlaku,0,0
+2024,5,1,Facebook,Penipuan Online,Tidak_Berlaku,2,25550000
+2024,5,1,Facebook,Peretasan Akun,L,6,45530000
+2024,5,1,Instagram,Lainnya,P,4,8880000
+2024,5,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,5,1,Instagram,Penipuan Online,P,12,86220000
+2024,5,1,Instagram,Peretasan Akun,P,8,39370000
+2024,5,1,Jaringan Internal,Pencurian Data,P,1,57580000
+2024,5,1,Jaringan Internal,Ransomware,Tidak_Berlaku,4,471520000
+2024,5,1,Marketplace,Penipuan Online,P,18,267720000
+2024,5,1,Marketplace,Penipuan Online,Tidak_Berlaku,1,6570000
+2024,5,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,5,1,SMS,Lainnya,L,0,0
+2024,5,1,SMS,Phishing,Tidak_Berlaku,2,11190000
+2024,5,1,Telegram,Phishing,P,0,0
+2024,5,1,TikTok,Lainnya,Tidak_Berlaku,1,0
+2024,5,1,Website,Pencurian Data,P,3,160460000
+2024,5,1,Website,Peretasan Akun,L,0,0
+2024,5,1,Website,Phishing,P,9,40920000
+2024,5,1,WhatsApp,Lainnya,P,0,0
+2024,5,1,WhatsApp,Penipuan Online,P,10,76710000
+2024,5,1,WhatsApp,Penipuan Online,Tidak_Berlaku,4,23680000
+2024,5,2,Aplikasi Mobile,Pencurian Data,P,2,69860000
+2024,5,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,272980000
+2024,5,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,4,74940000
+2024,5,2,E-Wallet,Penipuan Online,L,0,0
+2024,5,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,2,5940000
+2024,5,2,Email,Penipuan Online,L,0,0
+2024,5,2,Email,Peretasan Akun,P,4,10160000
+2024,5,2,Email,Phishing,P,12,56240000
+2024,5,2,Facebook,Penipuan Online,L,17,131960000
+2024,5,2,Facebook,Penipuan Online,Tidak_Berlaku,2,16670000
+2024,5,2,Facebook,Peretasan Akun,L,7,29820000
+2024,5,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,5,2,Instagram,Penipuan Online,L,7,84040000
+2024,5,2,Instagram,Penipuan Online,P,10,137210000
+2024,5,2,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2024,5,2,Instagram,Peretasan Akun,Tidak_Berlaku,1,1340000
+2024,5,2,Instagram,Phishing,L,0,0
+2024,5,2,Jaringan Internal,Pencurian Data,L,0,0
+2024,5,2,Marketplace,Phishing,P,0,0
+2024,5,2,SMS,Lainnya,L,0,0
+2024,5,2,Telegram,Pencurian Data,L,1,13140000
+2024,5,2,Telegram,Pencurian Data,P,2,46540000
+2024,5,2,Telegram,Penipuan Online,P,8,105450000
+2024,5,2,Website,Penipuan Online,L,0,0
+2024,5,2,Website,Peretasan Akun,P,0,0
+2024,5,2,WhatsApp,Pencurian Data,L,0,0
+2024,5,2,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2024,5,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2024,5,3,Aplikasi Mobile,Pencurian Data,L,8,328000000
+2024,5,3,Aplikasi Pinjaman,Penipuan Online,P,7,97260000
+2024,5,3,E-Wallet,Peretasan Akun,L,11,26850000
+2024,5,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,2770000
+2024,5,3,Email,Penipuan Online,L,0,0
+2024,5,3,Email,Peretasan Akun,P,4,9330000
+2024,5,3,Email,Phishing,Tidak_Berlaku,0,0
+2024,5,3,Email,Ransomware,Tidak_Berlaku,10,2452690000
+2024,5,3,Facebook,Lainnya,L,5,14590000
+2024,5,3,Facebook,Lainnya,P,1,2260000
+2024,5,3,Facebook,Lainnya,Tidak_Berlaku,1,1800000
+2024,5,3,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,5,3,Instagram,Peretasan Akun,P,5,12310000
+2024,5,3,Instagram,Phishing,L,0,0
+2024,5,3,Jaringan Internal,Pencurian Data,L,0,0
+2024,5,3,Marketplace,Penipuan Online,P,8,59400000
+2024,5,3,SMS,Phishing,P,12,42880000
+2024,5,3,Telegram,Pencurian Data,Tidak_Berlaku,4,185060000
+2024,5,3,Telegram,Penipuan Online,P,13,92040000
+2024,5,3,Website,Lainnya,P,3,16210000
+2024,5,3,Website,Pencurian Data,L,3,188130000
+2024,5,3,Website,Pencurian Data,P,4,92200000
+2024,5,3,Website,Phishing,L,16,81370000
+2024,5,3,Website,Phishing,P,13,95170000
+2024,5,3,WhatsApp,Lainnya,P,0,0
+2024,5,3,WhatsApp,Pencurian Data,L,0,0
+2024,5,3,WhatsApp,Phishing,L,12,88290000
+2024,5,3,X (Twitter),Lainnya,L,4,13900000
+2024,5,4,Aplikasi Pinjaman,Penipuan Online,P,7,64680000
+2024,5,4,Email,Penipuan Online,P,0,0
+2024,5,4,Email,Peretasan Akun,Tidak_Berlaku,2,3400000
+2024,5,4,Email,Phishing,Tidak_Berlaku,2,720000
+2024,5,4,Email,Ransomware,Tidak_Berlaku,8,1361120000
+2024,5,4,Facebook,Lainnya,P,3,13990000
+2024,5,4,Facebook,Lainnya,Tidak_Berlaku,2,3490000
+2024,5,4,Facebook,Penipuan Online,P,7,98760000
+2024,5,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,5,4,Instagram,Lainnya,P,11,61710000
+2024,5,4,Instagram,Penipuan Online,L,15,161730000
+2024,5,4,Instagram,Penipuan Online,P,11,94570000
+2024,5,4,Instagram,Peretasan Akun,L,7,16960000
+2024,5,4,Jaringan Internal,Pencurian Data,P,4,166680000
+2024,5,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,6,146430000
+2024,5,4,Marketplace,Penipuan Online,L,14,197930000
+2024,5,4,Marketplace,Phishing,P,0,0
+2024,5,4,SMS,Lainnya,L,0,0
+2024,5,4,SMS,Phishing,L,6,11370000
+2024,5,4,Telegram,Pencurian Data,P,3,88330000
+2024,5,4,Telegram,Pencurian Data,Tidak_Berlaku,11,495540000
+2024,5,4,TikTok,Lainnya,L,7,15550000
+2024,5,4,Website,Phishing,L,15,57330000
+2024,5,4,WhatsApp,Lainnya,P,0,0
+2024,5,4,WhatsApp,Penipuan Online,Tidak_Berlaku,3,32180000
+2024,5,4,WhatsApp,Phishing,L,11,43520000
+2024,5,4,X (Twitter),Lainnya,P,7,25860000
+2024,5,4,X (Twitter),Lainnya,Tidak_Berlaku,1,3210000
+2024,6,1,Aplikasi Mobile,Pencurian Data,L,1,116530000
+2024,6,1,Aplikasi Pinjaman,Penipuan Online,P,10,109550000
+2024,6,1,E-Wallet,Peretasan Akun,L,2,2010000
+2024,6,1,Email,Penipuan Online,P,0,0
+2024,6,1,Email,Peretasan Akun,P,2,16930000
+2024,6,1,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2024,6,1,Email,Phishing,P,10,99100000
+2024,6,1,Email,Ransomware,Tidak_Berlaku,5,863360000
+2024,6,1,Facebook,Lainnya,P,4,14320000
+2024,6,1,Facebook,Peretasan Akun,P,8,10320000
+2024,6,1,Instagram,Lainnya,L,1,980000
+2024,6,1,Instagram,Lainnya,P,3,23770000
+2024,6,1,Instagram,Penipuan Online,Tidak_Berlaku,2,5680000
+2024,6,1,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,6,1,Jaringan Internal,Pencurian Data,P,0,0
+2024,6,1,Marketplace,Pencurian Data,L,0,0
+2024,6,1,Marketplace,Penipuan Online,L,15,121560000
+2024,6,1,SMS,Lainnya,L,0,0
+2024,6,1,SMS,Phishing,L,12,55190000
+2024,6,1,Telegram,Penipuan Online,P,4,47420000
+2024,6,1,Website,Pencurian Data,Tidak_Berlaku,2,74240000
+2024,6,1,Website,Peretasan Akun,P,0,0
+2024,6,1,WhatsApp,Penipuan Online,P,10,140820000
+2024,6,1,WhatsApp,Peretasan Akun,P,6,11400000
+2024,6,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2024,6,1,WhatsApp,Phishing,P,9,42740000
+2024,6,1,WhatsApp,Phishing,Tidak_Berlaku,3,18460000
+2024,6,1,X (Twitter),Lainnya,L,6,20820000
+2024,6,2,Aplikasi Mobile,Pencurian Data,P,2,45760000
+2024,6,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,8830000
+2024,6,2,E-Wallet,Phishing,L,0,0
+2024,6,2,Email,Pencurian Data,L,0,0
+2024,6,2,Email,Penipuan Online,L,0,0
+2024,6,2,Email,Penipuan Online,P,0,0
+2024,6,2,Email,Phishing,L,7,36710000
+2024,6,2,Facebook,Lainnya,P,3,13170000
+2024,6,2,Facebook,Peretasan Akun,P,4,28140000
+2024,6,2,Instagram,Lainnya,P,6,34440000
+2024,6,2,Marketplace,Penipuan Online,L,11,130020000
+2024,6,2,Marketplace,Penipuan Online,P,13,114760000
+2024,6,2,SMS,Phishing,L,5,29230000
+2024,6,2,Telegram,Pencurian Data,L,4,35680000
+2024,6,2,Telegram,Pencurian Data,P,4,87700000
+2024,6,2,Telegram,Pencurian Data,Tidak_Berlaku,3,158620000
+2024,6,2,Telegram,Penipuan Online,P,13,132410000
+2024,6,2,Telegram,Phishing,P,0,0
+2024,6,2,TikTok,Lainnya,Tidak_Berlaku,1,9430000
+2024,6,2,Website,Lainnya,L,4,17540000
+2024,6,2,Website,Lainnya,P,2,3990000
+2024,6,2,Website,Lainnya,Tidak_Berlaku,0,0
+2024,6,2,Website,Pencurian Data,L,5,216360000
+2024,6,2,Website,Peretasan Akun,L,0,0
+2024,6,2,WhatsApp,Pencurian Data,L,0,0
+2024,6,2,WhatsApp,Phishing,L,17,87070000
+2024,6,2,WhatsApp,Phishing,P,11,29700000
+2024,6,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2024,6,3,Aplikasi Mobile,Pencurian Data,L,5,206090000
+2024,6,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,6,747740000
+2024,6,3,Aplikasi Pinjaman,Penipuan Online,L,14,156820000
+2024,6,3,Email,Pencurian Data,L,0,0
+2024,6,3,Email,Peretasan Akun,L,3,6170000
+2024,6,3,Email,Ransomware,Tidak_Berlaku,7,1218750000
+2024,6,3,Facebook,Lainnya,L,3,29440000
+2024,6,3,Facebook,Peretasan Akun,P,2,6380000
+2024,6,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,6,3,Instagram,Penipuan Online,L,15,150510000
+2024,6,3,Instagram,Peretasan Akun,P,6,8720000
+2024,6,3,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,6,3,Jaringan Internal,Pencurian Data,L,4,106290000
+2024,6,3,Jaringan Internal,Ransomware,Tidak_Berlaku,5,1723710000
+2024,6,3,Marketplace,Pencurian Data,L,0,0
+2024,6,3,Marketplace,Penipuan Online,P,14,135260000
+2024,6,3,Telegram,Pencurian Data,P,4,117360000
+2024,6,3,Telegram,Penipuan Online,L,13,120010000
+2024,6,3,Telegram,Penipuan Online,P,12,86340000
+2024,6,3,Telegram,Penipuan Online,Tidak_Berlaku,1,6340000
+2024,6,3,Website,Pencurian Data,L,4,105080000
+2024,6,3,Website,Peretasan Akun,L,0,0
+2024,6,3,Website,Phishing,Tidak_Berlaku,1,2000000
+2024,6,3,WhatsApp,Lainnya,P,0,0
+2024,6,3,WhatsApp,Penipuan Online,L,14,122870000
+2024,6,3,WhatsApp,Penipuan Online,P,11,182080000
+2024,6,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,1200000
+2024,6,3,X (Twitter),Lainnya,L,2,16540000
+2024,6,4,Aplikasi Mobile,Pencurian Data,L,5,128180000
+2024,6,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,6,4,E-Wallet,Penipuan Online,L,0,0
+2024,6,4,Email,Penipuan Online,P,0,0
+2024,6,4,Email,Peretasan Akun,P,11,20280000
+2024,6,4,Email,Phishing,L,21,3791470000
+2024,6,4,Email,Phishing,Tidak_Berlaku,2,4480000
+2024,6,4,Facebook,Penipuan Online,L,17,227540000
+2024,6,4,Facebook,Penipuan Online,Tidak_Berlaku,3,28040000
+2024,6,4,Facebook,Peretasan Akun,Tidak_Berlaku,2,3620000
+2024,6,4,Instagram,Lainnya,L,6,33330000
+2024,6,4,Instagram,Penipuan Online,L,12,93650000
+2024,6,4,Instagram,Penipuan Online,P,7,97230000
+2024,6,4,Instagram,Peretasan Akun,Tidak_Berlaku,3,7380000
+2024,6,4,Instagram,Phishing,L,0,0
+2024,6,4,Marketplace,Penipuan Online,Tidak_Berlaku,1,15820000
+2024,6,4,SMS,Phishing,L,18,139880000
+2024,6,4,SMS,Phishing,Tidak_Berlaku,3,12300000
+2024,6,4,Telegram,Pencurian Data,P,3,185410000
+2024,6,4,Telegram,Phishing,P,0,0
+2024,6,4,TikTok,Lainnya,L,3,9050000
+2024,6,4,TikTok,Lainnya,P,6,22210000
+2024,6,4,Website,Lainnya,P,4,12920000
+2024,6,4,Website,Pencurian Data,L,2,27130000
+2024,6,4,Website,Pencurian Data,Tidak_Berlaku,4,185730000
+2024,6,4,Website,Penipuan Online,L,0,0
+2024,6,4,X (Twitter),Lainnya,L,4,22340000
+2024,6,4,X (Twitter),Lainnya,Tidak_Berlaku,1,30240000
+2024,7,1,Aplikasi Mobile,Pencurian Data,L,4,158570000
+2024,7,1,Email,Pencurian Data,L,0,0
+2024,7,1,Email,Peretasan Akun,L,9,25420000
+2024,7,1,Email,Peretasan Akun,P,4,15460000
+2024,7,1,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2024,7,1,Email,Phishing,Tidak_Berlaku,2,9650000
+2024,7,1,Facebook,Penipuan Online,Tidak_Berlaku,2,35980000
+2024,7,1,Facebook,Peretasan Akun,L,4,4410000
+2024,7,1,Facebook,Peretasan Akun,P,5,29010000
+2024,7,1,Instagram,Lainnya,P,3,8510000
+2024,7,1,Instagram,Penipuan Online,L,13,194680000
+2024,7,1,Instagram,Penipuan Online,P,12,143250000
+2024,7,1,Instagram,Peretasan Akun,P,6,12290000
+2024,7,1,Instagram,Peretasan Akun,Tidak_Berlaku,1,1620000
+2024,7,1,Jaringan Internal,Pencurian Data,L,5,207690000
+2024,7,1,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2024,7,1,Marketplace,Phishing,P,0,0
+2024,7,1,SMS,Phishing,P,12,60720000
+2024,7,1,SMS,Phishing,Tidak_Berlaku,2,4690000
+2024,7,1,TikTok,Lainnya,L,5,32260000
+2024,7,1,TikTok,Lainnya,Tidak_Berlaku,0,0
+2024,7,1,Website,Peretasan Akun,L,0,0
+2024,7,1,Website,Phishing,P,9,56810000
+2024,7,1,Website,Phishing,Tidak_Berlaku,1,19800000
+2024,7,1,WhatsApp,Penipuan Online,Tidak_Berlaku,2,27790000
+2024,7,1,WhatsApp,Peretasan Akun,P,9,28500000
+2024,7,1,X (Twitter),Lainnya,P,2,5600000
+2024,7,1,X (Twitter),Lainnya,Tidak_Berlaku,1,0
+2024,7,2,Aplikasi Mobile,Pencurian Data,L,4,121900000
+2024,7,2,Aplikasi Mobile,Pencurian Data,P,6,68990000
+2024,7,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,146200000
+2024,7,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,6170000
+2024,7,2,Email,Pencurian Data,L,0,0
+2024,7,2,Email,Ransomware,Tidak_Berlaku,8,2215760000
+2024,7,2,Facebook,Lainnya,Tidak_Berlaku,1,2800000
+2024,7,2,Facebook,Penipuan Online,Tidak_Berlaku,0,0
+2024,7,2,Facebook,Peretasan Akun,P,4,11210000
+2024,7,2,Facebook,Peretasan Akun,Tidak_Berlaku,3,7830000
+2024,7,2,Instagram,Lainnya,L,2,15180000
+2024,7,2,Instagram,Lainnya,P,2,3110000
+2024,7,2,Instagram,Penipuan Online,P,20,176760000
+2024,7,2,Instagram,Peretasan Akun,P,6,11680000
+2024,7,2,Instagram,Phishing,L,0,0
+2024,7,2,Marketplace,Phishing,P,0,0
+2024,7,2,SMS,Phishing,L,5,21150000
+2024,7,2,Telegram,Pencurian Data,L,4,159260000
+2024,7,2,Telegram,Penipuan Online,L,17,212680000
+2024,7,2,TikTok,Lainnya,Tidak_Berlaku,0,0
+2024,7,2,Website,Pencurian Data,L,2,15670000
+2024,7,2,Website,Phishing,P,4,18690000
+2024,7,2,Website,Phishing,Tidak_Berlaku,1,2490000
+2024,7,2,WhatsApp,Lainnya,P,0,0
+2024,7,2,WhatsApp,Penipuan Online,P,11,79620000
+2024,7,2,WhatsApp,Peretasan Akun,P,5,7440000
+2024,7,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2024,7,2,X (Twitter),Lainnya,L,3,11830000
+2024,7,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,7,3,E-Wallet,Penipuan Online,L,0,0
+2024,7,3,Email,Pencurian Data,L,0,0
+2024,7,3,Email,Penipuan Online,L,0,0
+2024,7,3,Email,Peretasan Akun,L,1,3000000
+2024,7,3,Email,Peretasan Akun,P,5,7950000
+2024,7,3,Email,Peretasan Akun,Tidak_Berlaku,1,2140000
+2024,7,3,Email,Phishing,L,15,77330000
+2024,7,3,Facebook,Lainnya,L,1,11600000
+2024,7,3,Facebook,Lainnya,Tidak_Berlaku,0,0
+2024,7,3,Facebook,Penipuan Online,L,19,231030000
+2024,7,3,Facebook,Penipuan Online,Tidak_Berlaku,3,27230000
+2024,7,3,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,7,3,Jaringan Internal,Pencurian Data,P,5,116690000
+2024,7,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,5,277330000
+2024,7,3,Jaringan Internal,Ransomware,Tidak_Berlaku,2,807910000
+2024,7,3,Marketplace,Penipuan Online,L,10,99610000
+2024,7,3,Marketplace,Phishing,P,0,0
+2024,7,3,SMS,Phishing,L,8,43250000
+2024,7,3,Website,Lainnya,L,2,3670000
+2024,7,3,Website,Lainnya,P,1,1420000
+2024,7,3,Website,Pencurian Data,Tidak_Berlaku,5,233380000
+2024,7,3,Website,Penipuan Online,L,0,0
+2024,7,3,WhatsApp,Penipuan Online,L,11,122370000
+2024,7,3,WhatsApp,Penipuan Online,Tidak_Berlaku,2,31800000
+2024,7,3,WhatsApp,Phishing,L,8,45070000
+2024,7,3,X (Twitter),Lainnya,L,2,14450000
+2024,7,3,X (Twitter),Lainnya,Tidak_Berlaku,1,2220000
+2024,7,4,Aplikasi Mobile,Pencurian Data,P,5,126880000
+2024,7,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,137590000
+2024,7,4,Aplikasi Pinjaman,Penipuan Online,P,22,237260000
+2024,7,4,E-Wallet,Peretasan Akun,Tidak_Berlaku,3,3960000
+2024,7,4,Email,Penipuan Online,P,0,0
+2024,7,4,Email,Peretasan Akun,P,7,24620000
+2024,7,4,Email,Phishing,L,18,82640000
+2024,7,4,Email,Phishing,Tidak_Berlaku,2,13330000
+2024,7,4,Email,Ransomware,Tidak_Berlaku,17,8878770000
+2024,7,4,Instagram,Lainnya,L,6,23800000
+2024,7,4,Instagram,Peretasan Akun,L,6,14650000
+2024,7,4,Jaringan Internal,Pencurian Data,L,3,104490000
+2024,7,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,7,165700000
+2024,7,4,Marketplace,Pencurian Data,L,0,0
+2024,7,4,Marketplace,Penipuan Online,Tidak_Berlaku,2,14540000
+2024,7,4,Marketplace,Phishing,P,0,0
+2024,7,4,SMS,Phishing,L,18,88880000
+2024,7,4,Telegram,Pencurian Data,P,2,62490000
+2024,7,4,Telegram,Phishing,P,0,0
+2024,7,4,TikTok,Lainnya,P,4,12310000
+2024,7,4,Website,Pencurian Data,Tidak_Berlaku,6,151780000
+2024,7,4,Website,Phishing,L,17,128640000
+2024,7,4,Website,Phishing,Tidak_Berlaku,6,28180000
+2024,7,4,WhatsApp,Pencurian Data,L,0,0
+2024,7,4,WhatsApp,Penipuan Online,Tidak_Berlaku,4,58970000
+2024,7,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,2,530000
+2024,7,4,X (Twitter),Lainnya,L,11,48810000
+2024,7,4,X (Twitter),Lainnya,P,4,18310000
+2024,8,1,Aplikasi Mobile,Pencurian Data,L,2,62960000
+2024,8,1,Aplikasi Mobile,Pencurian Data,P,0,0
+2024,8,1,Aplikasi Pinjaman,Penipuan Online,P,11,182390000
+2024,8,1,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,6990000
+2024,8,1,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,8,1,E-Wallet,Penipuan Online,L,0,0
+2024,8,1,E-Wallet,Peretasan Akun,L,6,8900000
+2024,8,1,E-Wallet,Peretasan Akun,P,4,3990000
+2024,8,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2024,8,1,Email,Pencurian Data,L,0,0
+2024,8,1,Email,Phishing,L,13,121040000
+2024,8,1,Email,Phishing,P,13,78410000
+2024,8,1,Facebook,Lainnya,Tidak_Berlaku,0,0
+2024,8,1,Instagram,Lainnya,Tidak_Berlaku,2,10750000
+2024,8,1,Instagram,Penipuan Online,P,15,130760000
+2024,8,1,Instagram,Penipuan Online,Tidak_Berlaku,4,60540000
+2024,8,1,Marketplace,Penipuan Online,P,12,153980000
+2024,8,1,Marketplace,Penipuan Online,Tidak_Berlaku,2,14250000
+2024,8,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,8,1,SMS,Lainnya,L,0,0
+2024,8,1,SMS,Phishing,Tidak_Berlaku,1,1950000
+2024,8,1,Telegram,Penipuan Online,Tidak_Berlaku,3,38750000
+2024,8,1,TikTok,Lainnya,Tidak_Berlaku,1,3620000
+2024,8,1,Website,Pencurian Data,Tidak_Berlaku,1,89670000
+2024,8,1,Website,Peretasan Akun,P,0,0
+2024,8,1,WhatsApp,Penipuan Online,Tidak_Berlaku,2,15020000
+2024,8,1,WhatsApp,Phishing,Tidak_Berlaku,1,6120000
+2024,8,1,X (Twitter),Lainnya,P,7,23210000
+2024,8,2,Aplikasi Pinjaman,Penipuan Online,L,3,19230000
+2024,8,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,8,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2024,8,2,E-Wallet,Phishing,L,0,0
+2024,8,2,Email,Peretasan Akun,P,5,17950000
+2024,8,2,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2024,8,2,Email,Ransomware,Tidak_Berlaku,4,620970000
+2024,8,2,Facebook,Lainnya,L,4,18740000
+2024,8,2,Facebook,Lainnya,Tidak_Berlaku,0,0
+2024,8,2,Facebook,Penipuan Online,Tidak_Berlaku,0,0
+2024,8,2,Facebook,Peretasan Akun,L,5,12540000
+2024,8,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,8,2,Instagram,Lainnya,L,1,0
+2024,8,2,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,8,2,Instagram,Peretasan Akun,L,4,6180000
+2024,8,2,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,8,2,Jaringan Internal,Ransomware,Tidak_Berlaku,0,0
+2024,8,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,8,2,SMS,Lainnya,L,0,0
+2024,8,2,SMS,Phishing,Tidak_Berlaku,1,3380000
+2024,8,2,Telegram,Pencurian Data,L,4,60930000
+2024,8,2,TikTok,Lainnya,L,3,11710000
+2024,8,2,Website,Lainnya,L,2,12730000
+2024,8,2,WhatsApp,Lainnya,P,0,0
+2024,8,2,WhatsApp,Penipuan Online,L,5,50200000
+2024,8,2,WhatsApp,Peretasan Akun,L,6,22060000
+2024,8,2,WhatsApp,Phishing,P,3,12930000
+2024,8,2,WhatsApp,Phishing,Tidak_Berlaku,1,2590000
+2024,8,3,E-Wallet,Penipuan Online,L,0,0
+2024,8,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2024,8,3,Email,Penipuan Online,P,0,0
+2024,8,3,Email,Ransomware,Tidak_Berlaku,5,1926120000
+2024,8,3,Facebook,Lainnya,P,0,0
+2024,8,3,Facebook,Penipuan Online,P,7,21220000
+2024,8,3,Facebook,Peretasan Akun,P,8,23010000
+2024,8,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,8,3,Instagram,Penipuan Online,P,9,123590000
+2024,8,3,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,8,3,Instagram,Phishing,L,0,0
+2024,8,3,Jaringan Internal,Pencurian Data,L,1,11840000
+2024,8,3,Marketplace,Penipuan Online,Tidak_Berlaku,1,1870000
+2024,8,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,8,3,SMS,Lainnya,L,0,0
+2024,8,3,SMS,Phishing,P,9,66530000
+2024,8,3,Telegram,Pencurian Data,L,2,66320000
+2024,8,3,Telegram,Penipuan Online,L,7,49570000
+2024,8,3,Website,Lainnya,L,2,6680000
+2024,8,3,Website,Lainnya,P,2,7420000
+2024,8,3,Website,Peretasan Akun,P,0,0
+2024,8,3,Website,Phishing,L,3,52300000
+2024,8,3,Website,Phishing,Tidak_Berlaku,2,12110000
+2024,8,3,WhatsApp,Lainnya,P,0,0
+2024,8,3,WhatsApp,Penipuan Online,P,7,68480000
+2024,8,3,WhatsApp,Peretasan Akun,P,5,2020000
+2024,8,3,WhatsApp,Phishing,L,3,10550000
+2024,8,3,WhatsApp,Phishing,P,5,30060000
+2024,8,4,Email,Penipuan Online,L,0,0
+2024,8,4,Email,Ransomware,Tidak_Berlaku,14,2544830000
+2024,8,4,Facebook,Penipuan Online,L,16,198520000
+2024,8,4,Facebook,Penipuan Online,P,12,125290000
+2024,8,4,Facebook,Peretasan Akun,L,11,24890000
+2024,8,4,Facebook,Peretasan Akun,P,6,12280000
+2024,8,4,Instagram,Lainnya,Tidak_Berlaku,1,6670000
+2024,8,4,Instagram,Peretasan Akun,L,11,32850000
+2024,8,4,Instagram,Phishing,L,0,0
+2024,8,4,Jaringan Internal,Pencurian Data,L,5,131170000
+2024,8,4,Marketplace,Pencurian Data,L,0,0
+2024,8,4,Marketplace,Penipuan Online,L,12,136840000
+2024,8,4,Marketplace,Penipuan Online,Tidak_Berlaku,1,26020000
+2024,8,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,8,4,SMS,Phishing,L,22,69130000
+2024,8,4,SMS,Phishing,P,18,80390000
+2024,8,4,SMS,Phishing,Tidak_Berlaku,0,0
+2024,8,4,Telegram,Pencurian Data,L,0,0
+2024,8,4,Telegram,Phishing,P,0,0
+2024,8,4,TikTok,Lainnya,Tidak_Berlaku,0,0
+2024,8,4,Website,Lainnya,L,6,15000000
+2024,8,4,Website,Phishing,L,19,117520000
+2024,8,4,WhatsApp,Lainnya,P,0,0
+2024,8,4,WhatsApp,Pencurian Data,L,0,0
+2024,8,4,WhatsApp,Peretasan Akun,P,4,11320000
+2024,8,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,1040000
+2024,8,4,WhatsApp,Phishing,L,22,142230000
+2024,8,4,X (Twitter),Lainnya,Tidak_Berlaku,2,4070000
+2024,9,1,Aplikasi Mobile,Pencurian Data,L,2,57550000
+2024,9,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,3,23990000
+2024,9,1,Aplikasi Pinjaman,Penipuan Online,L,9,94140000
+2024,9,1,Email,Peretasan Akun,P,7,19330000
+2024,9,1,Email,Peretasan Akun,Tidak_Berlaku,1,0
+2024,9,1,Email,Phishing,L,12,59610000
+2024,9,1,Email,Phishing,P,11,71420000
+2024,9,1,Facebook,Lainnya,P,5,25940000
+2024,9,1,Facebook,Penipuan Online,P,13,95490000
+2024,9,1,Instagram,Peretasan Akun,L,7,26360000
+2024,9,1,Instagram,Peretasan Akun,Tidak_Berlaku,1,920000
+2024,9,1,Jaringan Internal,Pencurian Data,L,1,94020000
+2024,9,1,Jaringan Internal,Ransomware,Tidak_Berlaku,7,1290610000
+2024,9,1,Marketplace,Phishing,P,0,0
+2024,9,1,SMS,Lainnya,L,0,0
+2024,9,1,SMS,Phishing,L,8,21180000
+2024,9,1,SMS,Phishing,P,13,65230000
+2024,9,1,SMS,Phishing,Tidak_Berlaku,1,4190000
+2024,9,1,Telegram,Pencurian Data,L,5,339920000
+2024,9,1,TikTok,Lainnya,L,2,23540000
+2024,9,1,TikTok,Lainnya,Tidak_Berlaku,1,1130000
+2024,9,1,Website,Lainnya,Tidak_Berlaku,0,0
+2024,9,1,Website,Pencurian Data,L,3,188390000
+2024,9,1,WhatsApp,Lainnya,P,0,0
+2024,9,1,WhatsApp,Pencurian Data,L,0,0
+2024,9,1,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2024,9,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,2610000
+2024,9,1,WhatsApp,Phishing,Tidak_Berlaku,2,10260000
+2024,9,2,Aplikasi Mobile,Pencurian Data,L,4,166070000
+2024,9,2,E-Wallet,Penipuan Online,L,0,0
+2024,9,2,E-Wallet,Peretasan Akun,L,6,29410000
+2024,9,2,Email,Peretasan Akun,P,3,15930000
+2024,9,2,Email,Phishing,L,14,63810000
+2024,9,2,Facebook,Penipuan Online,L,12,80840000
+2024,9,2,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2024,9,2,Instagram,Lainnya,L,7,26050000
+2024,9,2,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,9,2,Instagram,Penipuan Online,P,6,58640000
+2024,9,2,Instagram,Penipuan Online,Tidak_Berlaku,3,32560000
+2024,9,2,Jaringan Internal,Pencurian Data,L,2,117300000
+2024,9,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,1,30940000
+2024,9,2,Jaringan Internal,Ransomware,Tidak_Berlaku,14,1593690000
+2024,9,2,Marketplace,Penipuan Online,L,9,92030000
+2024,9,2,SMS,Lainnya,L,0,0
+2024,9,2,Telegram,Pencurian Data,P,4,108390000
+2024,9,2,Telegram,Penipuan Online,P,12,162780000
+2024,9,2,TikTok,Lainnya,L,5,38150000
+2024,9,2,Website,Pencurian Data,L,2,91300000
+2024,9,2,Website,Pencurian Data,P,5,100050000
+2024,9,2,Website,Peretasan Akun,P,0,0
+2024,9,2,Website,Phishing,P,12,60760000
+2024,9,2,WhatsApp,Penipuan Online,L,6,77880000
+2024,9,2,WhatsApp,Penipuan Online,P,9,63170000
+2024,9,2,WhatsApp,Penipuan Online,Tidak_Berlaku,1,0
+2024,9,2,WhatsApp,Peretasan Akun,L,11,28220000
+2024,9,2,WhatsApp,Phishing,L,16,125220000
+2024,9,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,6,262020000
+2024,9,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,9,3,Aplikasi Pinjaman,Penipuan Online,P,8,37120000
+2024,9,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,4900000
+2024,9,3,E-Wallet,Penipuan Online,L,0,0
+2024,9,3,E-Wallet,Peretasan Akun,L,6,29090000
+2024,9,3,E-Wallet,Phishing,L,0,0
+2024,9,3,Email,Peretasan Akun,L,9,17170000
+2024,9,3,Email,Phishing,P,11,45280000
+2024,9,3,Facebook,Lainnya,L,5,19430000
+2024,9,3,Instagram,Lainnya,P,3,11920000
+2024,9,3,Instagram,Peretasan Akun,L,4,11260000
+2024,9,3,Marketplace,Pencurian Data,L,0,0
+2024,9,3,Marketplace,Phishing,P,0,0
+2024,9,3,SMS,Lainnya,L,0,0
+2024,9,3,SMS,Phishing,P,11,68920000
+2024,9,3,Telegram,Pencurian Data,P,1,23720000
+2024,9,3,TikTok,Lainnya,P,2,7340000
+2024,9,3,Website,Lainnya,L,3,12930000
+2024,9,3,Website,Lainnya,P,6,41690000
+2024,9,3,Website,Pencurian Data,L,3,71360000
+2024,9,3,Website,Penipuan Online,L,0,0
+2024,9,3,Website,Peretasan Akun,P,0,0
+2024,9,3,Website,Phishing,L,10,57400000
+2024,9,3,Website,Phishing,Tidak_Berlaku,3,8840000
+2024,9,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,1010000
+2024,9,3,X (Twitter),Lainnya,L,3,13720000
+2024,9,3,X (Twitter),Lainnya,P,5,20630000
+2024,9,4,Aplikasi Mobile,Pencurian Data,P,1,95680000
+2024,9,4,Aplikasi Pinjaman,Penipuan Online,L,12,94360000
+2024,9,4,E-Wallet,Peretasan Akun,L,7,38340000
+2024,9,4,E-Wallet,Peretasan Akun,P,10,27610000
+2024,9,4,Email,Penipuan Online,P,0,0
+2024,9,4,Email,Peretasan Akun,L,7,19620000
+2024,9,4,Email,Peretasan Akun,P,6,20520000
+2024,9,4,Email,Phishing,Tidak_Berlaku,1,9720000
+2024,9,4,Email,Ransomware,Tidak_Berlaku,12,2261350000
+2024,9,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,9,4,Instagram,Lainnya,P,1,850000
+2024,9,4,Instagram,Penipuan Online,L,19,239590000
+2024,9,4,Instagram,Penipuan Online,P,18,185150000
+2024,9,4,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,9,4,Jaringan Internal,Pencurian Data,L,4,196970000
+2024,9,4,Jaringan Internal,Pencurian Data,P,4,71510000
+2024,9,4,Marketplace,Pencurian Data,L,0,0
+2024,9,4,Marketplace,Penipuan Online,L,14,8804280000
+2024,9,4,Marketplace,Phishing,P,0,0
+2024,9,4,SMS,Lainnya,L,0,0
+2024,9,4,Telegram,Phishing,P,0,0
+2024,9,4,Website,Lainnya,Tidak_Berlaku,2,500000
+2024,9,4,Website,Pencurian Data,P,1,0
+2024,9,4,Website,Phishing,Tidak_Berlaku,2,12220000
+2024,9,4,WhatsApp,Penipuan Online,L,15,220500000
+2024,9,4,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2024,9,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,2490000
+2024,9,4,WhatsApp,Phishing,Tidak_Berlaku,2,8180000
+2024,10,1,Aplikasi Mobile,Pencurian Data,P,5,170850000
+2024,10,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,207770000
+2024,10,1,Aplikasi Pinjaman,Penipuan Online,L,16,106740000
+2024,10,1,E-Wallet,Penipuan Online,L,0,0
+2024,10,1,E-Wallet,Peretasan Akun,L,4,3350000
+2024,10,1,Email,Penipuan Online,L,0,0
+2024,10,1,Facebook,Lainnya,Tidak_Berlaku,0,0
+2024,10,1,Facebook,Peretasan Akun,P,1,5260000
+2024,10,1,Instagram,Lainnya,L,4,23940000
+2024,10,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,10,1,Instagram,Phishing,L,0,0
+2024,10,1,Marketplace,Penipuan Online,L,10,122610000
+2024,10,1,Marketplace,Penipuan Online,Tidak_Berlaku,1,6740000
+2024,10,1,Telegram,Pencurian Data,Tidak_Berlaku,7,134630000
+2024,10,1,Telegram,Penipuan Online,L,6,17010000
+2024,10,1,Telegram,Penipuan Online,Tidak_Berlaku,3,50620000
+2024,10,1,Telegram,Phishing,P,0,0
+2024,10,1,TikTok,Lainnya,Tidak_Berlaku,0,0
+2024,10,1,Website,Lainnya,P,3,8170000
+2024,10,1,Website,Lainnya,Tidak_Berlaku,2,12100000
+2024,10,1,Website,Pencurian Data,Tidak_Berlaku,1,28880000
+2024,10,1,Website,Penipuan Online,L,0,0
+2024,10,1,Website,Peretasan Akun,P,0,0
+2024,10,1,Website,Phishing,Tidak_Berlaku,1,16570000
+2024,10,1,WhatsApp,Penipuan Online,L,14,151890000
+2024,10,1,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2024,10,1,WhatsApp,Peretasan Akun,L,6,28840000
+2024,10,1,WhatsApp,Phishing,L,7,40700000
+2024,10,2,Aplikasi Mobile,Pencurian Data,L,2,40540000
+2024,10,2,Aplikasi Pinjaman,Penipuan Online,L,7,102500000
+2024,10,2,Aplikasi Pinjaman,Penipuan Online,P,11,106460000
+2024,10,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,9530000
+2024,10,2,Facebook,Lainnya,P,3,19360000
+2024,10,2,Facebook,Penipuan Online,L,11,104020000
+2024,10,2,Instagram,Lainnya,Tidak_Berlaku,0,0
+2024,10,2,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,10,2,Instagram,Phishing,L,0,0
+2024,10,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,3,230930000
+2024,10,2,Marketplace,Phishing,P,0,0
+2024,10,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,10,2,SMS,Lainnya,L,0,0
+2024,10,2,Telegram,Pencurian Data,L,3,58430000
+2024,10,2,TikTok,Lainnya,P,3,16160000
+2024,10,2,TikTok,Lainnya,Tidak_Berlaku,0,0
+2024,10,2,Website,Lainnya,P,3,26360000
+2024,10,2,Website,Pencurian Data,P,6,112370000
+2024,10,2,Website,Pencurian Data,Tidak_Berlaku,3,65660000
+2024,10,2,Website,Penipuan Online,L,0,0
+2024,10,2,WhatsApp,Lainnya,P,0,0
+2024,10,2,WhatsApp,Pencurian Data,L,0,0
+2024,10,2,WhatsApp,Penipuan Online,P,3,23290000
+2024,10,2,WhatsApp,Penipuan Online,Tidak_Berlaku,2,23560000
+2024,10,2,WhatsApp,Peretasan Akun,P,6,11810000
+2024,10,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2024,10,2,WhatsApp,Phishing,L,9,55740000
+2024,10,2,X (Twitter),Lainnya,P,5,43210000
+2024,10,3,Aplikasi Mobile,Pencurian Data,L,3,141180000
+2024,10,3,Aplikasi Mobile,Pencurian Data,P,5,122040000
+2024,10,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,10,3,Email,Phishing,L,9,24980000
+2024,10,3,Email,Phishing,Tidak_Berlaku,2,4710000
+2024,10,3,Facebook,Lainnya,Tidak_Berlaku,1,41950000
+2024,10,3,Facebook,Penipuan Online,P,12,110670000
+2024,10,3,Facebook,Peretasan Akun,L,6,14670000
+2024,10,3,Facebook,Peretasan Akun,Tidak_Berlaku,1,7280000
+2024,10,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,10,3,Instagram,Lainnya,P,2,7590000
+2024,10,3,Instagram,Lainnya,Tidak_Berlaku,2,30810000
+2024,10,3,Marketplace,Pencurian Data,L,0,0
+2024,10,3,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2024,10,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,10,3,SMS,Lainnya,L,0,0
+2024,10,3,SMS,Phishing,L,4,23290000
+2024,10,3,SMS,Phishing,P,13,67770000
+2024,10,3,Telegram,Pencurian Data,L,4,118120000
+2024,10,3,Telegram,Pencurian Data,Tidak_Berlaku,2,42300000
+2024,10,3,TikTok,Lainnya,L,5,40730000
+2024,10,3,Website,Lainnya,P,5,14130000
+2024,10,3,Website,Pencurian Data,L,5,110550000
+2024,10,3,Website,Penipuan Online,L,0,0
+2024,10,3,Website,Phishing,L,10,45130000
+2024,10,3,Website,Phishing,Tidak_Berlaku,1,1520000
+2024,10,3,WhatsApp,Penipuan Online,Tidak_Berlaku,3,46890000
+2024,10,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2024,10,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,486540000
+2024,10,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,10,4,Aplikasi Pinjaman,Penipuan Online,P,16,261660000
+2024,10,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,10,4,Email,Pencurian Data,L,0,0
+2024,10,4,Email,Penipuan Online,L,0,0
+2024,10,4,Email,Phishing,L,22,134720000
+2024,10,4,Facebook,Lainnya,P,5,15680000
+2024,10,4,Facebook,Penipuan Online,Tidak_Berlaku,2,14710000
+2024,10,4,Instagram,Penipuan Online,L,22,315620000
+2024,10,4,Instagram,Peretasan Akun,Tidak_Berlaku,1,7890000
+2024,10,4,Jaringan Internal,Pencurian Data,L,6,205590000
+2024,10,4,Jaringan Internal,Pencurian Data,P,3,116200000
+2024,10,4,Marketplace,Penipuan Online,L,17,209370000
+2024,10,4,Marketplace,Phishing,P,0,0
+2024,10,4,SMS,Phishing,Tidak_Berlaku,3,15780000
+2024,10,4,Telegram,Pencurian Data,L,4,102560000
+2024,10,4,Telegram,Penipuan Online,P,12,119400000
+2024,10,4,Telegram,Phishing,P,0,0
+2024,10,4,Website,Lainnya,L,1,2170000
+2024,10,4,Website,Penipuan Online,L,0,0
+2024,10,4,Website,Peretasan Akun,L,0,0
+2024,10,4,Website,Phishing,P,15,54170000
+2024,10,4,Website,Phishing,Tidak_Berlaku,5,22660000
+2024,10,4,WhatsApp,Lainnya,P,0,0
+2024,10,4,WhatsApp,Penipuan Online,L,19,265170000
+2024,10,4,WhatsApp,Penipuan Online,Tidak_Berlaku,6,81410000
+2024,10,4,WhatsApp,Peretasan Akun,L,13,31850000
+2024,11,1,Aplikasi Pinjaman,Penipuan Online,L,8,101990000
+2024,11,1,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,11,1,Email,Peretasan Akun,P,8,22140000
+2024,11,1,Email,Peretasan Akun,Tidak_Berlaku,1,2100000
+2024,11,1,Email,Phishing,L,11,58740000
+2024,11,1,Email,Phishing,Tidak_Berlaku,1,1720000
+2024,11,1,Facebook,Lainnya,P,2,12670000
+2024,11,1,Facebook,Lainnya,Tidak_Berlaku,1,1130000
+2024,11,1,Facebook,Penipuan Online,L,15,89400000
+2024,11,1,Facebook,Penipuan Online,Tidak_Berlaku,3,27460000
+2024,11,1,Facebook,Peretasan Akun,L,5,7490000
+2024,11,1,Instagram,Penipuan Online,Tidak_Berlaku,2,4050000
+2024,11,1,Instagram,Peretasan Akun,L,8,20860000
+2024,11,1,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2024,11,1,Jaringan Internal,Pencurian Data,L,2,116940000
+2024,11,1,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,179990000
+2024,11,1,Marketplace,Penipuan Online,P,6,28850000
+2024,11,1,Marketplace,Phishing,P,0,0
+2024,11,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,11,1,SMS,Phishing,Tidak_Berlaku,0,0
+2024,11,1,Telegram,Pencurian Data,P,5,134520000
+2024,11,1,Telegram,Penipuan Online,P,11,119400000
+2024,11,1,Website,Pencurian Data,P,4,262100000
+2024,11,1,Website,Pencurian Data,Tidak_Berlaku,4,193120000
+2024,11,1,Website,Penipuan Online,L,0,0
+2024,11,1,Website,Peretasan Akun,L,0,0
+2024,11,1,WhatsApp,Peretasan Akun,L,6,14670000
+2024,11,1,WhatsApp,Phishing,Tidak_Berlaku,0,0
+2024,11,2,Aplikasi Mobile,Pencurian Data,P,2,35670000
+2024,11,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,3,301120000
+2024,11,2,Aplikasi Pinjaman,Penipuan Online,L,11,133910000
+2024,11,2,E-Wallet,Penipuan Online,L,0,0
+2024,11,2,E-Wallet,Peretasan Akun,L,6,12820000
+2024,11,2,E-Wallet,Peretasan Akun,P,4,12290000
+2024,11,2,E-Wallet,Phishing,L,0,0
+2024,11,2,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2024,11,2,Email,Ransomware,Tidak_Berlaku,5,218150000
+2024,11,2,Facebook,Lainnya,P,1,2890000
+2024,11,2,Instagram,Lainnya,L,3,20690000
+2024,11,2,Instagram,Lainnya,P,3,8980000
+2024,11,2,Marketplace,Pencurian Data,L,0,0
+2024,11,2,Marketplace,Penipuan Online,P,11,95780000
+2024,11,2,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2024,11,2,Marketplace,Phishing,P,0,0
+2024,11,2,SMS,Phishing,L,8,47440000
+2024,11,2,Telegram,Pencurian Data,L,3,62420000
+2024,11,2,Telegram,Pencurian Data,P,2,72810000
+2024,11,2,Telegram,Phishing,P,0,0
+2024,11,2,TikTok,Lainnya,Tidak_Berlaku,1,3350000
+2024,11,2,Website,Lainnya,Tidak_Berlaku,1,6650000
+2024,11,2,Website,Pencurian Data,L,5,186460000
+2024,11,2,Website,Phishing,Tidak_Berlaku,0,0
+2024,11,2,WhatsApp,Peretasan Akun,L,4,10420000
+2024,11,2,WhatsApp,Phishing,L,10,55530000
+2024,11,2,X (Twitter),Lainnya,L,4,12860000
+2024,11,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2024,11,3,Aplikasi Mobile,Pencurian Data,P,2,99350000
+2024,11,3,Aplikasi Pinjaman,Penipuan Online,L,14,117230000
+2024,11,3,E-Wallet,Penipuan Online,L,0,0
+2024,11,3,E-Wallet,Peretasan Akun,P,10,44530000
+2024,11,3,Email,Phishing,L,7,55960000
+2024,11,3,Email,Phishing,P,11,83400000
+2024,11,3,Facebook,Penipuan Online,L,12,124500000
+2024,11,3,Facebook,Peretasan Akun,L,9,22810000
+2024,11,3,Facebook,Peretasan Akun,P,10,21920000
+2024,11,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,11,3,Instagram,Penipuan Online,L,14,145720000
+2024,11,3,Instagram,Penipuan Online,Tidak_Berlaku,4,34790000
+2024,11,3,Jaringan Internal,Pencurian Data,P,2,107650000
+2024,11,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,5,74270000
+2024,11,3,Marketplace,Phishing,P,0,0
+2024,11,3,Telegram,Pencurian Data,L,3,42320000
+2024,11,3,Telegram,Pencurian Data,Tidak_Berlaku,6,297130000
+2024,11,3,TikTok,Lainnya,P,3,5540000
+2024,11,3,Website,Lainnya,P,2,1110000
+2024,11,3,Website,Penipuan Online,L,0,0
+2024,11,3,WhatsApp,Penipuan Online,L,18,152980000
+2024,11,3,WhatsApp,Peretasan Akun,L,11,45620000
+2024,11,3,WhatsApp,Peretasan Akun,P,5,15990000
+2024,11,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,3,6020000
+2024,11,3,WhatsApp,Phishing,L,7,63740000
+2024,11,3,X (Twitter),Lainnya,L,4,18460000
+2024,11,3,X (Twitter),Lainnya,P,8,42120000
+2024,11,3,X (Twitter),Lainnya,Tidak_Berlaku,1,0
+2024,11,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,11,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,6650000
+2024,11,4,Email,Pencurian Data,L,0,0
+2024,11,4,Email,Penipuan Online,P,0,0
+2024,11,4,Email,Peretasan Akun,L,4,10300000
+2024,11,4,Email,Peretasan Akun,P,6,15660000
+2024,11,4,Email,Phishing,P,11,65440000
+2024,11,4,Email,Ransomware,Tidak_Berlaku,9,1068270000
+2024,11,4,Facebook,Lainnya,L,10,55270000
+2024,11,4,Facebook,Lainnya,P,5,18020000
+2024,11,4,Facebook,Penipuan Online,Tidak_Berlaku,2,18250000
+2024,11,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2024,11,4,Instagram,Lainnya,Tidak_Berlaku,2,13180000
+2024,11,4,Instagram,Peretasan Akun,P,8,17780000
+2024,11,4,Marketplace,Penipuan Online,L,14,211610000
+2024,11,4,SMS,Phishing,L,16,87760000
+2024,11,4,SMS,Phishing,Tidak_Berlaku,3,23690000
+2024,11,4,Telegram,Pencurian Data,L,2,54500000
+2024,11,4,Telegram,Pencurian Data,Tidak_Berlaku,6,345070000
+2024,11,4,Telegram,Penipuan Online,Tidak_Berlaku,4,81900000
+2024,11,4,Website,Lainnya,P,9,63060000
+2024,11,4,Website,Penipuan Online,L,0,0
+2024,11,4,Website,Peretasan Akun,L,0,0
+2024,11,4,WhatsApp,Lainnya,P,0,0
+2024,11,4,WhatsApp,Penipuan Online,L,19,240790000
+2024,11,4,WhatsApp,Penipuan Online,Tidak_Berlaku,3,26820000
+2024,11,4,WhatsApp,Peretasan Akun,P,7,13530000
+2024,11,4,X (Twitter),Lainnya,L,4,10160000
+2024,12,1,Aplikasi Mobile,Pencurian Data,L,3,198710000
+2024,12,1,Email,Pencurian Data,L,0,0
+2024,12,1,Email,Peretasan Akun,L,7,28620000
+2024,12,1,Email,Peretasan Akun,P,10,17100000
+2024,12,1,Facebook,Lainnya,L,7,22430000
+2024,12,1,Facebook,Lainnya,P,11,34810000
+2024,12,1,Facebook,Lainnya,Tidak_Berlaku,2,3370000
+2024,12,1,Facebook,Penipuan Online,Tidak_Berlaku,4,34690000
+2024,12,1,Facebook,Peretasan Akun,P,5,8880000
+2024,12,1,Facebook,Peretasan Akun,Tidak_Berlaku,1,2350000
+2024,12,1,Instagram,Lainnya,Tidak_Berlaku,1,4040000
+2024,12,1,Instagram,Penipuan Online,L,16,129800000
+2024,12,1,Jaringan Internal,Pencurian Data,P,1,135150000
+2024,12,1,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,154840000
+2024,12,1,Jaringan Internal,Ransomware,Tidak_Berlaku,10,863840000
+2024,12,1,SMS,Lainnya,L,0,0
+2024,12,1,SMS,Phishing,L,12,125770000
+2024,12,1,Telegram,Pencurian Data,L,3,124770000
+2024,12,1,Telegram,Pencurian Data,P,3,262560000
+2024,12,1,Telegram,Penipuan Online,Tidak_Berlaku,2,23730000
+2024,12,1,Website,Lainnya,Tidak_Berlaku,2,18730000
+2024,12,1,Website,Pencurian Data,L,4,121100000
+2024,12,1,Website,Phishing,Tidak_Berlaku,2,8390000
+2024,12,1,WhatsApp,Penipuan Online,Tidak_Berlaku,2,21640000
+2024,12,1,WhatsApp,Peretasan Akun,L,9,28030000
+2024,12,1,WhatsApp,Peretasan Akun,P,7,21500000
+2024,12,1,X (Twitter),Lainnya,P,4,8660000
+2024,12,1,X (Twitter),Lainnya,Tidak_Berlaku,2,6080000
+2024,12,2,Aplikasi Mobile,Pencurian Data,P,2,35100000
+2024,12,2,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,12,2,Aplikasi Pinjaman,Penipuan Online,P,6,51850000
+2024,12,2,E-Wallet,Penipuan Online,L,0,0
+2024,12,2,E-Wallet,Peretasan Akun,L,9,29270000
+2024,12,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2024,12,2,E-Wallet,Phishing,L,0,0
+2024,12,2,Email,Penipuan Online,L,0,0
+2024,12,2,Email,Peretasan Akun,P,5,3680000
+2024,12,2,Email,Phishing,P,18,85900000
+2024,12,2,Email,Ransomware,Tidak_Berlaku,8,1115760000
+2024,12,2,Instagram,Lainnya,P,5,20720000
+2024,12,2,Instagram,Phishing,L,0,0
+2024,12,2,Marketplace,Pencurian Data,L,0,0
+2024,12,2,Marketplace,Penipuan Online,P,12,140450000
+2024,12,2,Telegram,Pencurian Data,L,2,51640000
+2024,12,2,Telegram,Pencurian Data,Tidak_Berlaku,7,438570000
+2024,12,2,TikTok,Lainnya,P,1,2820000
+2024,12,2,TikTok,Lainnya,Tidak_Berlaku,1,9500000
+2024,12,2,Website,Lainnya,P,4,16060000
+2024,12,2,Website,Pencurian Data,P,1,91210000
+2024,12,2,Website,Phishing,P,17,88930000
+2024,12,2,Website,Phishing,Tidak_Berlaku,1,4320000
+2024,12,2,WhatsApp,Penipuan Online,L,9,119770000
+2024,12,2,WhatsApp,Penipuan Online,P,12,125820000
+2024,12,2,WhatsApp,Peretasan Akun,P,4,6530000
+2024,12,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,2,17800000
+2024,12,2,X (Twitter),Lainnya,P,3,22580000
+2024,12,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2024,12,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,0,0
+2024,12,3,E-Wallet,Penipuan Online,L,0,0
+2024,12,3,E-Wallet,Peretasan Akun,P,6,23200000
+2024,12,3,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2024,12,3,Email,Phishing,L,14,59690000
+2024,12,3,Email,Ransomware,Tidak_Berlaku,11,1948280000
+2024,12,3,Facebook,Lainnya,P,9,70070000
+2024,12,3,Facebook,Penipuan Online,P,14,12298600000
+2024,12,3,Instagram,Lainnya,L,6,21350000
+2024,12,3,Instagram,Penipuan Online,Tidak_Berlaku,3,63960000
+2024,12,3,Instagram,Peretasan Akun,L,9,32530000
+2024,12,3,Instagram,Peretasan Akun,P,9,21430000
+2024,12,3,Jaringan Internal,Pencurian Data,P,3,175700000
+2024,12,3,Marketplace,Pencurian Data,L,0,0
+2024,12,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,12,3,Telegram,Pencurian Data,L,3,71880000
+2024,12,3,Telegram,Penipuan Online,L,11,133840000
+2024,12,3,Telegram,Penipuan Online,P,14,175930000
+2024,12,3,TikTok,Lainnya,Tidak_Berlaku,2,5270000
+2024,12,3,Website,Lainnya,P,8,57870000
+2024,12,3,Website,Pencurian Data,L,4,36620000
+2024,12,3,Website,Phishing,P,17,96950000
+2024,12,3,WhatsApp,Pencurian Data,L,0,0
+2024,12,3,WhatsApp,Penipuan Online,L,17,178510000
+2024,12,3,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2024,12,3,WhatsApp,Peretasan Akun,P,5,13450000
+2024,12,3,X (Twitter),Lainnya,Tidak_Berlaku,2,8760000
+2024,12,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2024,12,4,E-Wallet,Peretasan Akun,P,13,33180000
+2024,12,4,Email,Phishing,Tidak_Berlaku,2,13930000
+2024,12,4,Facebook,Lainnya,L,6,28480000
+2024,12,4,Facebook,Lainnya,P,2,12770000
+2024,12,4,Instagram,Lainnya,L,8,32680000
+2024,12,4,Instagram,Lainnya,P,5,25160000
+2024,12,4,Instagram,Penipuan Online,L,25,220360000
+2024,12,4,Instagram,Penipuan Online,P,13,131420000
+2024,12,4,Instagram,Penipuan Online,Tidak_Berlaku,4,37370000
+2024,12,4,Instagram,Peretasan Akun,L,9,13720000
+2024,12,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,14,364790000
+2024,12,4,Marketplace,Pencurian Data,L,0,0
+2024,12,4,Marketplace,Penipuan Online,L,21,186250000
+2024,12,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2024,12,4,SMS,Lainnya,L,0,0
+2024,12,4,SMS,Phishing,L,18,109880000
+2024,12,4,Telegram,Penipuan Online,P,14,111200000
+2024,12,4,TikTok,Lainnya,Tidak_Berlaku,1,2660000
+2024,12,4,Website,Pencurian Data,L,2,38840000
+2024,12,4,Website,Peretasan Akun,P,0,0
+2024,12,4,Website,Phishing,Tidak_Berlaku,1,0
+2024,12,4,WhatsApp,Lainnya,P,0,0
+2024,12,4,WhatsApp,Penipuan Online,L,13,143480000
+2024,12,4,WhatsApp,Penipuan Online,Tidak_Berlaku,1,9000000
+2024,12,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2024,12,4,WhatsApp,Phishing,L,16,90230000
+2024,12,4,X (Twitter),Lainnya,P,5,34750000
+2025,1,1,Aplikasi Mobile,Pencurian Data,P,2,171780000
+2025,1,1,Aplikasi Pinjaman,Penipuan Online,L,11,104670000
+2025,1,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,1,1,E-Wallet,Phishing,L,0,0
+2025,1,1,Email,Pencurian Data,L,0,0
+2025,1,1,Email,Penipuan Online,L,0,0
+2025,1,1,Email,Peretasan Akun,L,3,5900000
+2025,1,1,Email,Phishing,L,6,9190000
+2025,1,1,Email,Ransomware,Tidak_Berlaku,11,1911780000
+2025,1,1,Facebook,Lainnya,L,5,16420000
+2025,1,1,Facebook,Lainnya,P,0,0
+2025,1,1,Facebook,Penipuan Online,L,11,74340000
+2025,1,1,Facebook,Penipuan Online,P,13,139220000
+2025,1,1,Facebook,Peretasan Akun,P,5,25500000
+2025,1,1,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,1,1,Instagram,Lainnya,Tidak_Berlaku,1,6990000
+2025,1,1,Instagram,Peretasan Akun,Tidak_Berlaku,2,4090000
+2025,1,1,Jaringan Internal,Pencurian Data,L,1,10790000
+2025,1,1,SMS,Lainnya,L,0,0
+2025,1,1,SMS,Phishing,L,8,32910000
+2025,1,1,Telegram,Pencurian Data,Tidak_Berlaku,5,259050000
+2025,1,1,Website,Pencurian Data,P,4,167710000
+2025,1,1,Website,Pencurian Data,Tidak_Berlaku,4,119550000
+2025,1,1,Website,Phishing,L,6,20980000
+2025,1,1,WhatsApp,Penipuan Online,P,7,68970000
+2025,1,1,WhatsApp,Penipuan Online,Tidak_Berlaku,0,0
+2025,1,1,WhatsApp,Phishing,P,12,64820000
+2025,1,1,X (Twitter),Lainnya,Tidak_Berlaku,1,5780000
+2025,1,2,Aplikasi Pinjaman,Penipuan Online,L,9,107520000
+2025,1,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,1,2,E-Wallet,Penipuan Online,L,0,0
+2025,1,2,E-Wallet,Peretasan Akun,L,6,37370000
+2025,1,2,Email,Penipuan Online,P,0,0
+2025,1,2,Email,Phishing,L,8,49220000
+2025,1,2,Email,Phishing,Tidak_Berlaku,1,12070000
+2025,1,2,Email,Ransomware,Tidak_Berlaku,8,1607990000
+2025,1,2,Facebook,Peretasan Akun,P,6,8440000
+2025,1,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,1,2,Instagram,Lainnya,L,6,35510000
+2025,1,2,Instagram,Penipuan Online,L,11,104440000
+2025,1,2,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2025,1,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,3,113660000
+2025,1,2,Marketplace,Penipuan Online,P,10,74480000
+2025,1,2,Marketplace,Penipuan Online,Tidak_Berlaku,1,6380000
+2025,1,2,SMS,Lainnya,L,0,0
+2025,1,2,SMS,Phishing,P,11,73800000
+2025,1,2,Telegram,Pencurian Data,L,2,68520000
+2025,1,2,Telegram,Pencurian Data,P,3,305000000
+2025,1,2,Telegram,Phishing,P,0,0
+2025,1,2,Website,Lainnya,Tidak_Berlaku,0,0
+2025,1,2,Website,Peretasan Akun,P,0,0
+2025,1,2,WhatsApp,Penipuan Online,P,24,254090000
+2025,1,2,WhatsApp,Peretasan Akun,P,1,4230000
+2025,1,2,WhatsApp,Phishing,P,4,32310000
+2025,1,2,WhatsApp,Phishing,Tidak_Berlaku,1,9120000
+2025,1,2,X (Twitter),Lainnya,P,6,23460000
+2025,1,3,Aplikasi Mobile,Pencurian Data,P,3,47160000
+2025,1,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,3,62290000
+2025,1,3,E-Wallet,Peretasan Akun,P,5,11470000
+2025,1,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,0
+2025,1,3,E-Wallet,Phishing,L,0,0
+2025,1,3,Email,Penipuan Online,L,0,0
+2025,1,3,Email,Ransomware,Tidak_Berlaku,9,1747060000
+2025,1,3,Facebook,Lainnya,L,5,9840000
+2025,1,3,Facebook,Lainnya,P,3,20110000
+2025,1,3,Facebook,Peretasan Akun,P,4,36670000
+2025,1,3,Instagram,Lainnya,L,4,24380000
+2025,1,3,Instagram,Lainnya,P,3,32590000
+2025,1,3,Instagram,Penipuan Online,Tidak_Berlaku,1,4880000
+2025,1,3,SMS,Phishing,L,11,47630000
+2025,1,3,SMS,Phishing,Tidak_Berlaku,2,19890000
+2025,1,3,Telegram,Penipuan Online,P,10,102680000
+2025,1,3,Telegram,Penipuan Online,Tidak_Berlaku,1,5250000
+2025,1,3,Website,Lainnya,L,6,40610000
+2025,1,3,Website,Pencurian Data,L,5,188790000
+2025,1,3,Website,Pencurian Data,P,6,192940000
+2025,1,3,Website,Pencurian Data,Tidak_Berlaku,10,448190000
+2025,1,3,Website,Phishing,P,11,84900000
+2025,1,3,Website,Phishing,Tidak_Berlaku,0,0
+2025,1,3,WhatsApp,Pencurian Data,L,0,0
+2025,1,3,WhatsApp,Penipuan Online,P,9,97260000
+2025,1,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2025,1,3,WhatsApp,Phishing,L,14,51470000
+2025,1,3,X (Twitter),Lainnya,Tidak_Berlaku,1,4730000
+2025,1,4,Aplikasi Mobile,Pencurian Data,P,0,0
+2025,1,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,120400000
+2025,1,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,1,4,Aplikasi Pinjaman,Penipuan Online,L,25,308880000
+2025,1,4,Aplikasi Pinjaman,Penipuan Online,P,15,135820000
+2025,1,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,1,4,Email,Pencurian Data,L,0,0
+2025,1,4,Email,Penipuan Online,P,1,0
+2025,1,4,Email,Peretasan Akun,L,4,7440000
+2025,1,4,Email,Peretasan Akun,Tidak_Berlaku,1,3050000
+2025,1,4,Email,Phishing,P,11,63870000
+2025,1,4,Facebook,Lainnya,P,4,15690000
+2025,1,4,Facebook,Lainnya,Tidak_Berlaku,0,0
+2025,1,4,Facebook,Penipuan Online,Tidak_Berlaku,2,27250000
+2025,1,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,1,4,Instagram,Lainnya,Tidak_Berlaku,0,0
+2025,1,4,Instagram,Penipuan Online,Tidak_Berlaku,2,12400000
+2025,1,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,2,42630000
+2025,1,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,1,4,SMS,Phishing,L,17,90110000
+2025,1,4,SMS,Phishing,P,14,100740000
+2025,1,4,Website,Pencurian Data,L,4,63100000
+2025,1,4,Website,Phishing,L,23,111540000
+2025,1,4,WhatsApp,Pencurian Data,L,0,0
+2025,1,4,WhatsApp,Peretasan Akun,P,5,14730000
+2025,1,4,WhatsApp,Phishing,P,14,120990000
+2025,1,4,X (Twitter),Lainnya,P,8,32730000
+2025,1,4,X (Twitter),Lainnya,Tidak_Berlaku,2,5450000
+2025,2,1,Aplikasi Mobile,Pencurian Data,P,0,0
+2025,2,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,0,0
+2025,2,1,E-Wallet,Peretasan Akun,L,1,6120000
+2025,2,1,E-Wallet,Peretasan Akun,P,2,3590000
+2025,2,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,2,1,E-Wallet,Phishing,L,0,0
+2025,2,1,Email,Penipuan Online,L,0,0
+2025,2,1,Email,Peretasan Akun,P,1,0
+2025,2,1,Facebook,Lainnya,L,0,0
+2025,2,1,Facebook,Peretasan Akun,P,3,6910000
+2025,2,1,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,2,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2025,2,1,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2025,2,1,Instagram,Peretasan Akun,P,0,0
+2025,2,1,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2025,2,1,Instagram,Phishing,L,0,0
+2025,2,1,Marketplace,Phishing,P,0,0
+2025,2,1,SMS,Phishing,L,0,0
+2025,2,1,SMS,Phishing,P,2,25530000
+2025,2,1,Telegram,Pencurian Data,L,2,109560000
+2025,2,1,Telegram,Pencurian Data,Tidak_Berlaku,0,0
+2025,2,1,Telegram,Penipuan Online,Tidak_Berlaku,1,6050000
+2025,2,1,TikTok,Lainnya,Tidak_Berlaku,0,0
+2025,2,1,Website,Pencurian Data,L,1,28550000
+2025,2,1,Website,Pencurian Data,Tidak_Berlaku,1,20620000
+2025,2,1,Website,Phishing,L,1,2850000
+2025,2,1,WhatsApp,Lainnya,P,0,0
+2025,2,1,WhatsApp,Peretasan Akun,P,1,760000
+2025,2,2,Aplikasi Mobile,Pencurian Data,L,1,29960000
+2025,2,2,Aplikasi Mobile,Pencurian Data,P,5,171170000
+2025,2,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,246960000
+2025,2,2,E-Wallet,Peretasan Akun,L,4,15260000
+2025,2,2,Email,Pencurian Data,L,0,0
+2025,2,2,Facebook,Lainnya,Tidak_Berlaku,1,3260000
+2025,2,2,Facebook,Penipuan Online,P,4,27200000
+2025,2,2,Facebook,Penipuan Online,Tidak_Berlaku,1,910000
+2025,2,2,Facebook,Peretasan Akun,L,5,12460000
+2025,2,2,Facebook,Peretasan Akun,Tidak_Berlaku,1,1050000
+2025,2,2,Instagram,Lainnya,P,5,10620000
+2025,2,2,Instagram,Penipuan Online,L,7,82330000
+2025,2,2,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2025,2,2,Instagram,Peretasan Akun,Tidak_Berlaku,1,730000
+2025,2,2,Instagram,Phishing,L,0,0
+2025,2,2,Jaringan Internal,Ransomware,Tidak_Berlaku,5,1399320000
+2025,2,2,SMS,Lainnya,L,0,0
+2025,2,2,SMS,Phishing,P,11,48320000
+2025,2,2,Telegram,Pencurian Data,L,1,18600000
+2025,2,2,Telegram,Pencurian Data,P,1,14630000
+2025,2,2,Website,Pencurian Data,Tidak_Berlaku,5,208990000
+2025,2,2,Website,Penipuan Online,L,0,0
+2025,2,2,Website,Peretasan Akun,L,0,0
+2025,2,2,Website,Peretasan Akun,P,0,0
+2025,2,2,WhatsApp,Pencurian Data,L,0,0
+2025,2,2,WhatsApp,Peretasan Akun,L,7,10910000
+2025,2,2,X (Twitter),Lainnya,L,9,63990000
+2025,2,2,X (Twitter),Lainnya,P,7,33610000
+2025,2,3,Aplikasi Pinjaman,Penipuan Online,P,11,157510000
+2025,2,3,E-Wallet,Penipuan Online,L,0,0
+2025,2,3,E-Wallet,Peretasan Akun,L,5,13860000
+2025,2,3,Email,Penipuan Online,L,0,0
+2025,2,3,Email,Phishing,Tidak_Berlaku,0,0
+2025,2,3,Email,Ransomware,Tidak_Berlaku,6,2975400000
+2025,2,3,Facebook,Lainnya,P,5,30570000
+2025,2,3,Facebook,Peretasan Akun,P,7,15260000
+2025,2,3,Instagram,Lainnya,L,3,8690000
+2025,2,3,Instagram,Penipuan Online,L,7,106370000
+2025,2,3,Instagram,Peretasan Akun,P,9,33390000
+2025,2,3,Instagram,Peretasan Akun,Tidak_Berlaku,0,0
+2025,2,3,Marketplace,Penipuan Online,L,16,194710000
+2025,2,3,Marketplace,Penipuan Online,Tidak_Berlaku,2,11400000
+2025,2,3,SMS,Phishing,P,9,46760000
+2025,2,3,SMS,Phishing,Tidak_Berlaku,5,37030000
+2025,2,3,Telegram,Pencurian Data,Tidak_Berlaku,3,140630000
+2025,2,3,Telegram,Penipuan Online,P,16,240960000
+2025,2,3,Telegram,Penipuan Online,Tidak_Berlaku,0,0
+2025,2,3,Telegram,Phishing,P,0,0
+2025,2,3,TikTok,Lainnya,L,2,9910000
+2025,2,3,Website,Lainnya,P,1,2750000
+2025,2,3,Website,Pencurian Data,L,2,24260000
+2025,2,3,Website,Pencurian Data,Tidak_Berlaku,3,74920000
+2025,2,3,WhatsApp,Penipuan Online,L,16,132720000
+2025,2,3,WhatsApp,Peretasan Akun,L,4,6550000
+2025,2,3,WhatsApp,Phishing,L,15,78600000
+2025,2,3,WhatsApp,Phishing,P,12,2341040000
+2025,2,4,Aplikasi Mobile,Pencurian Data,L,3,124620000
+2025,2,4,Aplikasi Mobile,Pencurian Data,P,0,0
+2025,2,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,182230000
+2025,2,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,2,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,2,4,E-Wallet,Penipuan Online,L,0,0
+2025,2,4,E-Wallet,Peretasan Akun,L,6,19110000
+2025,2,4,Email,Peretasan Akun,L,9,12540000
+2025,2,4,Email,Phishing,L,5,22960000
+2025,2,4,Email,Phishing,P,9,66310000
+2025,2,4,Facebook,Lainnya,P,2,6700000
+2025,2,4,Facebook,Peretasan Akun,L,8,33610000
+2025,2,4,Facebook,Peretasan Akun,P,9,11840000
+2025,2,4,Instagram,Lainnya,L,6,28810000
+2025,2,4,Instagram,Penipuan Online,L,11,205260000
+2025,2,4,Marketplace,Pencurian Data,L,0,0
+2025,2,4,Marketplace,Penipuan Online,P,6,68310000
+2025,2,4,SMS,Lainnya,L,0,0
+2025,2,4,Telegram,Pencurian Data,P,4,92470000
+2025,2,4,Telegram,Penipuan Online,L,17,136850000
+2025,2,4,Telegram,Phishing,P,0,0
+2025,2,4,Website,Lainnya,P,3,10140000
+2025,2,4,Website,Lainnya,Tidak_Berlaku,0,0
+2025,2,4,Website,Pencurian Data,Tidak_Berlaku,8,301750000
+2025,2,4,Website,Peretasan Akun,L,0,0
+2025,2,4,Website,Phishing,L,13,53640000
+2025,2,4,WhatsApp,Pencurian Data,L,0,0
+2025,2,4,WhatsApp,Phishing,P,4,6320000
+2025,3,1,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,3,1,E-Wallet,Peretasan Akun,L,5,12900000
+2025,3,1,E-Wallet,Phishing,L,0,0
+2025,3,1,Email,Penipuan Online,P,0,0
+2025,3,1,Email,Ransomware,Tidak_Berlaku,11,2190720000
+2025,3,1,Facebook,Penipuan Online,P,15,131140000
+2025,3,1,Facebook,Peretasan Akun,P,7,12660000
+2025,3,1,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2025,3,1,Instagram,Lainnya,P,4,10560000
+2025,3,1,Instagram,Penipuan Online,L,17,183370000
+2025,3,1,Instagram,Peretasan Akun,L,10,29620000
+2025,3,1,Instagram,Peretasan Akun,P,10,32460000
+2025,3,1,Jaringan Internal,Ransomware,Tidak_Berlaku,9,3148490000
+2025,3,1,SMS,Lainnya,L,0,0
+2025,3,1,SMS,Phishing,L,10,54210000
+2025,3,1,Telegram,Pencurian Data,P,2,31690000
+2025,3,1,TikTok,Lainnya,L,2,11850000
+2025,3,1,TikTok,Lainnya,P,4,14540000
+2025,3,1,Website,Pencurian Data,P,1,63940000
+2025,3,1,Website,Pencurian Data,Tidak_Berlaku,1,14370000
+2025,3,1,Website,Phishing,L,7,30610000
+2025,3,1,Website,Phishing,P,16,73790000
+2025,3,1,WhatsApp,Penipuan Online,L,16,194100000
+2025,3,1,WhatsApp,Penipuan Online,Tidak_Berlaku,3,16520000
+2025,3,1,WhatsApp,Peretasan Akun,L,5,27420000
+2025,3,1,WhatsApp,Phishing,L,9,30460000
+2025,3,1,WhatsApp,Phishing,P,6,24690000
+2025,3,1,WhatsApp,Phishing,Tidak_Berlaku,2,12130000
+2025,3,2,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,3,2,E-Wallet,Peretasan Akun,L,7,13930000
+2025,3,2,E-Wallet,Phishing,L,0,0
+2025,3,2,Email,Pencurian Data,L,0,0
+2025,3,2,Email,Penipuan Online,L,0,0
+2025,3,2,Email,Peretasan Akun,L,5,18250000
+2025,3,2,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,3,2,Facebook,Lainnya,L,2,5970000
+2025,3,2,Facebook,Lainnya,Tidak_Berlaku,0,0
+2025,3,2,Facebook,Penipuan Online,P,18,276890000
+2025,3,2,Facebook,Peretasan Akun,L,12,34070000
+2025,3,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,3,2,Instagram,Penipuan Online,Tidak_Berlaku,3,48240000
+2025,3,2,Marketplace,Pencurian Data,L,0,0
+2025,3,2,Telegram,Pencurian Data,L,5,119160000
+2025,3,2,Telegram,Penipuan Online,P,13,279290000
+2025,3,2,TikTok,Lainnya,P,3,18670000
+2025,3,2,Website,Lainnya,L,5,36670000
+2025,3,2,Website,Pencurian Data,Tidak_Berlaku,4,106180000
+2025,3,2,Website,Peretasan Akun,P,0,0
+2025,3,2,Website,Phishing,L,7,32840000
+2025,3,2,WhatsApp,Lainnya,P,0,0
+2025,3,2,WhatsApp,Penipuan Online,L,14,215060000
+2025,3,2,WhatsApp,Penipuan Online,P,9,72490000
+2025,3,2,WhatsApp,Peretasan Akun,L,4,24070000
+2025,3,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,890000
+2025,3,2,WhatsApp,Phishing,Tidak_Berlaku,2,2790000
+2025,3,2,X (Twitter),Lainnya,L,5,20690000
+2025,3,3,Aplikasi Mobile,Pencurian Data,P,2,104280000
+2025,3,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,172220000
+2025,3,3,Aplikasi Pinjaman,Penipuan Online,L,17,253050000
+2025,3,3,E-Wallet,Penipuan Online,L,0,0
+2025,3,3,E-Wallet,Peretasan Akun,L,7,23620000
+2025,3,3,E-Wallet,Phishing,L,0,0
+2025,3,3,Email,Penipuan Online,L,0,0
+2025,3,3,Email,Penipuan Online,P,0,0
+2025,3,3,Email,Phishing,L,14,109720000
+2025,3,3,Email,Ransomware,Tidak_Berlaku,6,1070550000
+2025,3,3,Facebook,Lainnya,Tidak_Berlaku,0,0
+2025,3,3,Facebook,Penipuan Online,L,8,51680000
+2025,3,3,Facebook,Peretasan Akun,L,14,33140000
+2025,3,3,Instagram,Penipuan Online,L,16,157250000
+2025,3,3,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2025,3,3,Instagram,Peretasan Akun,P,8,33320000
+2025,3,3,Marketplace,Penipuan Online,L,10,151620000
+2025,3,3,SMS,Phishing,Tidak_Berlaku,1,5330000
+2025,3,3,TikTok,Lainnya,L,1,4290000
+2025,3,3,TikTok,Lainnya,Tidak_Berlaku,1,3370000
+2025,3,3,Website,Lainnya,Tidak_Berlaku,1,3620000
+2025,3,3,Website,Pencurian Data,L,1,37640000
+2025,3,3,Website,Pencurian Data,Tidak_Berlaku,4,103640000
+2025,3,3,Website,Peretasan Akun,L,0,0
+2025,3,3,Website,Peretasan Akun,P,0,0
+2025,3,3,WhatsApp,Penipuan Online,L,11,84400000
+2025,3,3,WhatsApp,Penipuan Online,P,13,99930000
+2025,3,3,WhatsApp,Phishing,L,10,67540000
+2025,3,4,Aplikasi Mobile,Pencurian Data,P,6,178600000
+2025,3,4,E-Wallet,Phishing,L,0,0
+2025,3,4,Email,Pencurian Data,L,0,0
+2025,3,4,Email,Penipuan Online,L,0,0
+2025,3,4,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,3,4,Email,Ransomware,Tidak_Berlaku,14,2906740000
+2025,3,4,Facebook,Lainnya,L,10,37620000
+2025,3,4,Facebook,Penipuan Online,L,23,203280000
+2025,3,4,Facebook,Peretasan Akun,Tidak_Berlaku,2,14980000
+2025,3,4,Instagram,Lainnya,L,5,44960000
+2025,3,4,Jaringan Internal,Pencurian Data,L,5,73970000
+2025,3,4,Jaringan Internal,Ransomware,Tidak_Berlaku,19,4715310000
+2025,3,4,SMS,Phishing,L,25,149520000
+2025,3,4,Telegram,Penipuan Online,Tidak_Berlaku,4,57010000
+2025,3,4,Telegram,Phishing,P,0,0
+2025,3,4,TikTok,Lainnya,L,7,28070000
+2025,3,4,TikTok,Lainnya,P,11,59070000
+2025,3,4,Website,Lainnya,L,4,15680000
+2025,3,4,Website,Pencurian Data,P,3,49250000
+2025,3,4,Website,Penipuan Online,L,0,0
+2025,3,4,Website,Peretasan Akun,P,0,0
+2025,3,4,Website,Phishing,Tidak_Berlaku,2,8870000
+2025,3,4,WhatsApp,Lainnya,P,0,0
+2025,3,4,WhatsApp,Penipuan Online,P,23,242960000
+2025,3,4,WhatsApp,Penipuan Online,Tidak_Berlaku,1,4810000
+2025,3,4,WhatsApp,Phishing,L,11,33070000
+2025,3,4,WhatsApp,Phishing,Tidak_Berlaku,2,15280000
+2025,3,4,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2025,4,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,3,101040000
+2025,4,1,Aplikasi Pinjaman,Penipuan Online,P,22,284570000
+2025,4,1,E-Wallet,Penipuan Online,L,0,0
+2025,4,1,E-Wallet,Phishing,L,0,0
+2025,4,1,Email,Penipuan Online,L,0,0
+2025,4,1,Email,Phishing,P,18,79780000
+2025,4,1,Email,Phishing,Tidak_Berlaku,3,15170000
+2025,4,1,Email,Ransomware,Tidak_Berlaku,11,1836200000
+2025,4,1,Facebook,Peretasan Akun,L,5,7440000
+2025,4,1,Facebook,Peretasan Akun,P,4,3560000
+2025,4,1,Facebook,Peretasan Akun,Tidak_Berlaku,1,7770000
+2025,4,1,Instagram,Lainnya,L,3,10860000
+2025,4,1,Instagram,Lainnya,P,9,56360000
+2025,4,1,Marketplace,Phishing,P,0,0
+2025,4,1,SMS,Phishing,Tidak_Berlaku,1,10920000
+2025,4,1,Telegram,Pencurian Data,L,4,164670000
+2025,4,1,Telegram,Penipuan Online,P,14,95590000
+2025,4,1,Telegram,Phishing,P,0,0
+2025,4,1,Website,Lainnya,Tidak_Berlaku,1,9280000
+2025,4,1,Website,Pencurian Data,L,2,75690000
+2025,4,1,Website,Pencurian Data,P,0,0
+2025,4,1,Website,Peretasan Akun,L,0,0
+2025,4,1,WhatsApp,Penipuan Online,L,26,217690000
+2025,4,1,WhatsApp,Penipuan Online,Tidak_Berlaku,3,36200000
+2025,4,1,WhatsApp,Phishing,L,15,54700000
+2025,4,1,WhatsApp,Phishing,P,11,87350000
+2025,4,1,WhatsApp,Phishing,Tidak_Berlaku,2,16850000
+2025,4,1,X (Twitter),Lainnya,P,6,45520000
+2025,4,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,7,533440000
+2025,4,2,Aplikasi Pinjaman,Penipuan Online,L,19,208900000
+2025,4,2,Aplikasi Pinjaman,Penipuan Online,P,14,144560000
+2025,4,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,4,2,E-Wallet,Peretasan Akun,L,5,8680000
+2025,4,2,Email,Penipuan Online,L,0,0
+2025,4,2,Email,Ransomware,Tidak_Berlaku,7,733800000
+2025,4,2,Facebook,Penipuan Online,L,8,183250000
+2025,4,2,Facebook,Peretasan Akun,L,13,37560000
+2025,4,2,Facebook,Peretasan Akun,P,4,11790000
+2025,4,2,Instagram,Penipuan Online,L,14,140030000
+2025,4,2,Instagram,Penipuan Online,P,8,30360000
+2025,4,2,Instagram,Peretasan Akun,L,6,10650000
+2025,4,2,Instagram,Peretasan Akun,P,11,25020000
+2025,4,2,Jaringan Internal,Ransomware,Tidak_Berlaku,9,1305480000
+2025,4,2,Marketplace,Pencurian Data,L,0,0
+2025,4,2,Marketplace,Penipuan Online,L,14,111530000
+2025,4,2,Marketplace,Penipuan Online,Tidak_Berlaku,1,33200000
+2025,4,2,Marketplace,Phishing,P,0,0
+2025,4,2,SMS,Phishing,P,11,46580000
+2025,4,2,SMS,Phishing,Tidak_Berlaku,2,14510000
+2025,4,2,Website,Lainnya,L,9,31190000
+2025,4,2,Website,Pencurian Data,L,0,0
+2025,4,2,Website,Phishing,P,12,54320000
+2025,4,2,Website,Phishing,Tidak_Berlaku,1,5900000
+2025,4,2,WhatsApp,Penipuan Online,P,9,107900000
+2025,4,2,WhatsApp,Peretasan Akun,P,9,35620000
+2025,4,2,X (Twitter),Lainnya,L,2,6180000
+2025,4,3,Aplikasi Mobile,Pencurian Data,L,1,0
+2025,4,3,E-Wallet,Phishing,L,0,0
+2025,4,3,Email,Phishing,P,14,73540000
+2025,4,3,Facebook,Peretasan Akun,L,7,20660000
+2025,4,3,Facebook,Peretasan Akun,P,4,4140000
+2025,4,3,Facebook,Peretasan Akun,Tidak_Berlaku,1,690000
+2025,4,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,4,3,Instagram,Lainnya,Tidak_Berlaku,1,0
+2025,4,3,Instagram,Penipuan Online,L,17,186560000
+2025,4,3,Instagram,Penipuan Online,P,12,98610000
+2025,4,3,Instagram,Peretasan Akun,Tidak_Berlaku,1,1540000
+2025,4,3,Jaringan Internal,Ransomware,Tidak_Berlaku,10,1877020000
+2025,4,3,Marketplace,Pencurian Data,L,0,0
+2025,4,3,SMS,Phishing,P,11,53100000
+2025,4,3,Telegram,Pencurian Data,L,6,73860000
+2025,4,3,Telegram,Pencurian Data,Tidak_Berlaku,7,348320000
+2025,4,3,Telegram,Phishing,P,0,0
+2025,4,3,TikTok,Lainnya,L,5,32840000
+2025,4,3,Website,Lainnya,P,4,27070000
+2025,4,3,Website,Lainnya,Tidak_Berlaku,2,14490000
+2025,4,3,Website,Pencurian Data,L,2,79240000
+2025,4,3,Website,Peretasan Akun,L,0,0
+2025,4,3,Website,Phishing,L,17,91800000
+2025,4,3,Website,Phishing,P,12,73980000
+2025,4,3,WhatsApp,Penipuan Online,Tidak_Berlaku,1,5470000
+2025,4,3,WhatsApp,Peretasan Akun,P,4,12990000
+2025,4,3,X (Twitter),Lainnya,L,5,8860000
+2025,4,3,X (Twitter),Lainnya,P,2,5140000
+2025,4,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,4,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,25520000
+2025,4,4,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,1220000
+2025,4,4,Email,Peretasan Akun,L,13,58550000
+2025,4,4,Email,Phishing,Tidak_Berlaku,1,9920000
+2025,4,4,Facebook,Penipuan Online,L,20,201540000
+2025,4,4,Facebook,Peretasan Akun,L,9,29520000
+2025,4,4,Facebook,Peretasan Akun,P,10,33360000
+2025,4,4,Facebook,Peretasan Akun,Tidak_Berlaku,1,4270000
+2025,4,4,Instagram,Lainnya,Tidak_Berlaku,0,0
+2025,4,4,Instagram,Phishing,L,0,0
+2025,4,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,8,214280000
+2025,4,4,Marketplace,Penipuan Online,Tidak_Berlaku,1,13710000
+2025,4,4,Marketplace,Phishing,P,0,0
+2025,4,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,4,4,SMS,Lainnya,L,0,0
+2025,4,4,Telegram,Pencurian Data,L,4,50840000
+2025,4,4,Telegram,Penipuan Online,L,18,195050000
+2025,4,4,Website,Pencurian Data,P,8,268580000
+2025,4,4,Website,Penipuan Online,L,0,0
+2025,4,4,WhatsApp,Penipuan Online,P,15,201450000
+2025,4,4,WhatsApp,Penipuan Online,Tidak_Berlaku,2,26170000
+2025,4,4,WhatsApp,Peretasan Akun,L,11,29810000
+2025,4,4,WhatsApp,Peretasan Akun,P,12,27320000
+2025,4,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,2,3490000
+2025,4,4,WhatsApp,Phishing,P,15,80740000
+2025,4,4,WhatsApp,Phishing,Tidak_Berlaku,4,18330000
+2025,4,4,X (Twitter),Lainnya,P,9,20530000
+2025,5,1,Aplikasi Mobile,Pencurian Data,L,1,49190000
+2025,5,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,85280000
+2025,5,1,Aplikasi Pinjaman,Penipuan Online,P,22,293730000
+2025,5,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,5,1,Email,Peretasan Akun,L,7,17630000
+2025,5,1,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,5,1,Email,Phishing,P,12,81550000
+2025,5,1,Email,Ransomware,Tidak_Berlaku,14,2657590000
+2025,5,1,Instagram,Lainnya,Tidak_Berlaku,1,950000
+2025,5,1,Instagram,Penipuan Online,Tidak_Berlaku,1,3450000
+2025,5,1,Jaringan Internal,Pencurian Data,P,3,145040000
+2025,5,1,Jaringan Internal,Ransomware,Tidak_Berlaku,9,1400970000
+2025,5,1,Marketplace,Penipuan Online,L,10,135350000
+2025,5,1,Marketplace,Penipuan Online,P,27,384230000
+2025,5,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,5,1,SMS,Lainnya,L,0,0
+2025,5,1,SMS,Phishing,L,16,84780000
+2025,5,1,SMS,Phishing,Tidak_Berlaku,2,3410000
+2025,5,1,Telegram,Pencurian Data,L,8,144140000
+2025,5,1,Telegram,Pencurian Data,P,2,38920000
+2025,5,1,Website,Lainnya,L,2,6580000
+2025,5,1,Website,Lainnya,P,3,5720000
+2025,5,1,Website,Pencurian Data,Tidak_Berlaku,5,160960000
+2025,5,1,Website,Penipuan Online,L,0,0
+2025,5,1,Website,Phishing,P,9,51170000
+2025,5,1,WhatsApp,Lainnya,P,0,0
+2025,5,1,WhatsApp,Pencurian Data,L,0,0
+2025,5,1,WhatsApp,Phishing,L,12,73380000
+2025,5,2,E-Wallet,Peretasan Akun,L,14,27980000
+2025,5,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,5,2,Email,Pencurian Data,L,0,0
+2025,5,2,Email,Penipuan Online,P,0,0
+2025,5,2,Email,Peretasan Akun,Tidak_Berlaku,1,530000
+2025,5,2,Email,Phishing,Tidak_Berlaku,0,0
+2025,5,2,Facebook,Penipuan Online,Tidak_Berlaku,1,13380000
+2025,5,2,Facebook,Peretasan Akun,P,7,20360000
+2025,5,2,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,5,2,Instagram,Penipuan Online,Tidak_Berlaku,3,28100000
+2025,5,2,Instagram,Peretasan Akun,P,11,34470000
+2025,5,2,Jaringan Internal,Pencurian Data,L,4,447710000
+2025,5,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,12,281520000
+2025,5,2,Marketplace,Penipuan Online,L,15,219550000
+2025,5,2,Marketplace,Penipuan Online,Tidak_Berlaku,2,17830000
+2025,5,2,Marketplace,Phishing,P,0,0
+2025,5,2,SMS,Phishing,L,15,44240000
+2025,5,2,SMS,Phishing,Tidak_Berlaku,3,14720000
+2025,5,2,Telegram,Penipuan Online,L,10,120690000
+2025,5,2,TikTok,Lainnya,L,7,15370000
+2025,5,2,TikTok,Lainnya,Tidak_Berlaku,0,0
+2025,5,2,Website,Lainnya,P,4,15050000
+2025,5,2,Website,Lainnya,Tidak_Berlaku,2,6980000
+2025,5,2,Website,Pencurian Data,L,7,416000000
+2025,5,2,Website,Peretasan Akun,P,0,0
+2025,5,2,Website,Phishing,L,6,23800000
+2025,5,2,Website,Phishing,P,9,52560000
+2025,5,2,WhatsApp,Phishing,P,9,21230000
+2025,5,3,Aplikasi Mobile,Pencurian Data,P,4,118740000
+2025,5,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,231290000
+2025,5,3,E-Wallet,Penipuan Online,L,0,0
+2025,5,3,E-Wallet,Phishing,L,0,0
+2025,5,3,Email,Penipuan Online,P,0,0
+2025,5,3,Email,Peretasan Akun,L,2,2540000
+2025,5,3,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,5,3,Email,Phishing,L,9,52710000
+2025,5,3,Email,Phishing,P,10,36060000
+2025,5,3,Email,Phishing,Tidak_Berlaku,3,23280000
+2025,5,3,Facebook,Lainnya,L,3,11140000
+2025,5,3,Facebook,Lainnya,P,4,10350000
+2025,5,3,Facebook,Peretasan Akun,Tidak_Berlaku,2,13850000
+2025,5,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,5,3,Instagram,Penipuan Online,Tidak_Berlaku,3,30820000
+2025,5,3,Instagram,Peretasan Akun,Tidak_Berlaku,2,3890000
+2025,5,3,Jaringan Internal,Ransomware,Tidak_Berlaku,7,2423320000
+2025,5,3,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2025,5,3,Telegram,Phishing,P,0,0
+2025,5,3,Website,Pencurian Data,L,6,281440000
+2025,5,3,Website,Pencurian Data,P,3,107430000
+2025,5,3,Website,Pencurian Data,Tidak_Berlaku,3,186460000
+2025,5,3,Website,Peretasan Akun,L,0,0
+2025,5,3,Website,Phishing,P,16,120670000
+2025,5,3,WhatsApp,Penipuan Online,L,12,114310000
+2025,5,3,WhatsApp,Peretasan Akun,L,4,5190000
+2025,5,3,WhatsApp,Phishing,L,8,22640000
+2025,5,3,WhatsApp,Phishing,P,6,33030000
+2025,5,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,4,133010000
+2025,5,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,0,0
+2025,5,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,5,4,Email,Penipuan Online,P,0,0
+2025,5,4,Email,Peretasan Akun,P,14,748170000
+2025,5,4,Email,Phishing,Tidak_Berlaku,2,10610000
+2025,5,4,Facebook,Lainnya,P,9,54150000
+2025,5,4,Facebook,Peretasan Akun,Tidak_Berlaku,3,5580000
+2025,5,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,5,4,Instagram,Penipuan Online,P,14,108860000
+2025,5,4,Instagram,Peretasan Akun,L,11,33560000
+2025,5,4,Instagram,Peretasan Akun,P,8,13360000
+2025,5,4,Marketplace,Penipuan Online,L,26,243500000
+2025,5,4,Marketplace,Penipuan Online,P,17,141960000
+2025,5,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,5,4,SMS,Lainnya,L,0,0
+2025,5,4,SMS,Phishing,L,10,112350000
+2025,5,4,SMS,Phishing,Tidak_Berlaku,6,34910000
+2025,5,4,Telegram,Penipuan Online,L,20,187680000
+2025,5,4,Telegram,Penipuan Online,Tidak_Berlaku,3,16670000
+2025,5,4,TikTok,Lainnya,L,4,29340000
+2025,5,4,Website,Lainnya,P,3,13010000
+2025,5,4,Website,Penipuan Online,L,0,0
+2025,5,4,Website,Peretasan Akun,L,0,0
+2025,5,4,WhatsApp,Lainnya,P,0,0
+2025,5,4,WhatsApp,Penipuan Online,L,22,283890000
+2025,5,4,WhatsApp,Penipuan Online,P,23,213110000
+2025,5,4,X (Twitter),Lainnya,P,7,27570000
+2025,6,1,Aplikasi Mobile,Pencurian Data,L,3,96480000
+2025,6,1,Aplikasi Pinjaman,Penipuan Online,L,18,151330000
+2025,6,1,Aplikasi Pinjaman,Penipuan Online,P,16,203180000
+2025,6,1,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,24110000
+2025,6,1,E-Wallet,Peretasan Akun,L,4,9820000
+2025,6,1,Email,Penipuan Online,P,0,0
+2025,6,1,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,6,1,Facebook,Lainnya,Tidak_Berlaku,1,17930000
+2025,6,1,Facebook,Penipuan Online,Tidak_Berlaku,2,40740000
+2025,6,1,Facebook,Peretasan Akun,L,3,7470000
+2025,6,1,Facebook,Peretasan Akun,P,3,4680000
+2025,6,1,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2025,6,1,Instagram,Lainnya,Tidak_Berlaku,0,0
+2025,6,1,Instagram,Penipuan Online,L,10,118100000
+2025,6,1,Instagram,Peretasan Akun,P,9,24820000
+2025,6,1,Instagram,Phishing,L,0,0
+2025,6,1,Jaringan Internal,Ransomware,Tidak_Berlaku,5,1673480000
+2025,6,1,TikTok,Lainnya,P,9,55100000
+2025,6,1,Website,Lainnya,P,6,37150000
+2025,6,1,Website,Pencurian Data,P,2,44260000
+2025,6,1,Website,Pencurian Data,Tidak_Berlaku,3,70700000
+2025,6,1,Website,Phishing,L,9,50350000
+2025,6,1,WhatsApp,Lainnya,P,0,0
+2025,6,1,WhatsApp,Pencurian Data,L,0,0
+2025,6,1,WhatsApp,Penipuan Online,L,10,116490000
+2025,6,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,3,4090000
+2025,6,1,WhatsApp,Phishing,L,11,82920000
+2025,6,1,WhatsApp,Phishing,P,6,29060000
+2025,6,2,Aplikasi Mobile,Pencurian Data,L,4,117600000
+2025,6,2,Aplikasi Mobile,Pencurian Data,P,0,0
+2025,6,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,6,2,E-Wallet,Penipuan Online,L,0,0
+2025,6,2,Email,Pencurian Data,L,0,0
+2025,6,2,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,6,2,Email,Phishing,Tidak_Berlaku,0,0
+2025,6,2,Facebook,Lainnya,L,4,5260000
+2025,6,2,Facebook,Penipuan Online,P,13,123550000
+2025,6,2,Facebook,Peretasan Akun,Tidak_Berlaku,1,1070000
+2025,6,2,Instagram,Penipuan Online,P,16,240580000
+2025,6,2,Instagram,Peretasan Akun,L,7,15340000
+2025,6,2,Jaringan Internal,Pencurian Data,L,1,24350000
+2025,6,2,Marketplace,Pencurian Data,L,0,0
+2025,6,2,Marketplace,Penipuan Online,Tidak_Berlaku,2,15800000
+2025,6,2,SMS,Phishing,L,8,48880000
+2025,6,2,Telegram,Pencurian Data,P,2,31240000
+2025,6,2,Telegram,Pencurian Data,Tidak_Berlaku,6,172950000
+2025,6,2,TikTok,Lainnya,P,1,1100000
+2025,6,2,Website,Lainnya,L,5,12650000
+2025,6,2,Website,Lainnya,Tidak_Berlaku,1,25160000
+2025,6,2,Website,Pencurian Data,P,6,261560000
+2025,6,2,Website,Peretasan Akun,L,0,0
+2025,6,2,WhatsApp,Pencurian Data,L,0,0
+2025,6,2,WhatsApp,Penipuan Online,P,14,174360000
+2025,6,2,WhatsApp,Penipuan Online,Tidak_Berlaku,1,3970000
+2025,6,2,X (Twitter),Lainnya,L,7,59310000
+2025,6,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2025,6,3,Aplikasi Mobile,Pencurian Data,L,2,72100000
+2025,6,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,6,103400000
+2025,6,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,6,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,4,29850000
+2025,6,3,E-Wallet,Phishing,L,0,0
+2025,6,3,Email,Penipuan Online,P,0,0
+2025,6,3,Email,Peretasan Akun,Tidak_Berlaku,1,1430000
+2025,6,3,Email,Phishing,P,8,29860000
+2025,6,3,Email,Ransomware,Tidak_Berlaku,5,2066090000
+2025,6,3,Facebook,Lainnya,L,1,4660000
+2025,6,3,Facebook,Penipuan Online,P,11,134840000
+2025,6,3,Facebook,Peretasan Akun,P,7,8400000
+2025,6,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,6,3,Instagram,Peretasan Akun,L,10,21450000
+2025,6,3,Instagram,Peretasan Akun,P,5,7550000
+2025,6,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,9,450780000
+2025,6,3,Jaringan Internal,Ransomware,Tidak_Berlaku,16,4924950000
+2025,6,3,Marketplace,Phishing,P,0,0
+2025,6,3,SMS,Phishing,L,8,33660000
+2025,6,3,SMS,Phishing,Tidak_Berlaku,1,1120000
+2025,6,3,Telegram,Pencurian Data,Tidak_Berlaku,3,63600000
+2025,6,3,Website,Lainnya,P,4,17400000
+2025,6,3,Website,Lainnya,Tidak_Berlaku,2,4760000
+2025,6,3,Website,Peretasan Akun,L,0,0
+2025,6,3,WhatsApp,Penipuan Online,P,17,128450000
+2025,6,3,WhatsApp,Phishing,P,11,43530000
+2025,6,3,X (Twitter),Lainnya,P,4,22310000
+2025,6,3,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2025,6,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,6,182240000
+2025,6,4,Aplikasi Pinjaman,Penipuan Online,P,20,256640000
+2025,6,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,15960000
+2025,6,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,6,4,Email,Peretasan Akun,L,11,26350000
+2025,6,4,Email,Peretasan Akun,P,9,21780000
+2025,6,4,Email,Phishing,Tidak_Berlaku,3,16600000
+2025,6,4,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2025,6,4,Instagram,Penipuan Online,L,13,105920000
+2025,6,4,Instagram,Peretasan Akun,L,15,45450000
+2025,6,4,Instagram,Peretasan Akun,P,14,51220000
+2025,6,4,Jaringan Internal,Pencurian Data,L,2,25610000
+2025,6,4,Marketplace,Phishing,P,0,0
+2025,6,4,SMS,Phishing,L,12,46020000
+2025,6,4,SMS,Phishing,P,7,34370000
+2025,6,4,SMS,Phishing,Tidak_Berlaku,4,16630000
+2025,6,4,Telegram,Pencurian Data,Tidak_Berlaku,3,37560000
+2025,6,4,Telegram,Phishing,P,0,0
+2025,6,4,TikTok,Lainnya,P,3,5010000
+2025,6,4,Website,Lainnya,L,2,8700000
+2025,6,4,Website,Pencurian Data,Tidak_Berlaku,7,261380000
+2025,6,4,Website,Penipuan Online,L,0,0
+2025,6,4,Website,Peretasan Akun,P,0,0
+2025,6,4,Website,Phishing,L,15,92220000
+2025,6,4,WhatsApp,Lainnya,P,0,0
+2025,6,4,WhatsApp,Penipuan Online,P,9,110460000
+2025,6,4,WhatsApp,Phishing,P,10,94280000
+2025,6,4,X (Twitter),Lainnya,P,6,52330000
+2025,7,1,Aplikasi Mobile,Pencurian Data,L,3,15520000
+2025,7,1,Aplikasi Pinjaman,Penipuan Online,P,14,190320000
+2025,7,1,E-Wallet,Peretasan Akun,L,7,16860000
+2025,7,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,3,10430000
+2025,7,1,Email,Pencurian Data,L,0,0
+2025,7,1,Email,Peretasan Akun,L,2,5540000
+2025,7,1,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,7,1,Email,Phishing,L,9,55900000
+2025,7,1,Email,Ransomware,Tidak_Berlaku,6,810830000
+2025,7,1,Facebook,Lainnya,L,4,25090000
+2025,7,1,Facebook,Penipuan Online,L,24,285230000
+2025,7,1,Facebook,Penipuan Online,Tidak_Berlaku,2,3660000
+2025,7,1,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2025,7,1,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,7,1,Instagram,Lainnya,Tidak_Berlaku,1,3620000
+2025,7,1,Instagram,Peretasan Akun,L,3,12200000
+2025,7,1,Instagram,Peretasan Akun,P,4,6970000
+2025,7,1,Marketplace,Penipuan Online,L,10,53540000
+2025,7,1,Marketplace,Penipuan Online,Tidak_Berlaku,3,20120000
+2025,7,1,SMS,Lainnya,L,0,0
+2025,7,1,SMS,Phishing,L,12,92220000
+2025,7,1,SMS,Phishing,P,6,19440000
+2025,7,1,Telegram,Penipuan Online,L,12,58160000
+2025,7,1,TikTok,Lainnya,Tidak_Berlaku,0,0
+2025,7,1,Website,Lainnya,P,2,7050000
+2025,7,1,Website,Lainnya,Tidak_Berlaku,0,0
+2025,7,1,Website,Phishing,Tidak_Berlaku,2,14060000
+2025,7,1,WhatsApp,Pencurian Data,L,0,0
+2025,7,2,Aplikasi Mobile,Pencurian Data,P,2,102180000
+2025,7,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,7,256890000
+2025,7,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,7,2,E-Wallet,Peretasan Akun,P,5,13700000
+2025,7,2,Email,Peretasan Akun,L,7,33730000
+2025,7,2,Email,Phishing,L,17,101450000
+2025,7,2,Email,Phishing,P,11,55780000
+2025,7,2,Email,Ransomware,Tidak_Berlaku,8,1278970000
+2025,7,2,Facebook,Lainnya,P,3,10180000
+2025,7,2,Facebook,Lainnya,Tidak_Berlaku,0,0
+2025,7,2,Facebook,Penipuan Online,Tidak_Berlaku,2,6190000
+2025,7,2,Facebook,Peretasan Akun,L,6,11210000
+2025,7,2,Facebook,Peretasan Akun,P,3,5850000
+2025,7,2,Instagram,Peretasan Akun,P,5,14560000
+2025,7,2,Marketplace,Pencurian Data,L,0,0
+2025,7,2,Marketplace,Penipuan Online,P,12,147070000
+2025,7,2,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2025,7,2,Marketplace,Phishing,P,0,0
+2025,7,2,SMS,Phishing,P,10,44990000
+2025,7,2,TikTok,Lainnya,P,1,6430000
+2025,7,2,Website,Lainnya,L,8,33400000
+2025,7,2,Website,Peretasan Akun,P,0,0
+2025,7,2,WhatsApp,Lainnya,P,0,0
+2025,7,2,WhatsApp,Peretasan Akun,L,6,9770000
+2025,7,2,WhatsApp,Peretasan Akun,P,5,11250000
+2025,7,2,WhatsApp,Phishing,P,11,65890000
+2025,7,2,WhatsApp,Phishing,Tidak_Berlaku,1,2950000
+2025,7,2,X (Twitter),Lainnya,L,2,0
+2025,7,3,Aplikasi Mobile,Pencurian Data,L,3,28340000
+2025,7,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,7,3,Aplikasi Pinjaman,Penipuan Online,L,14,210620000
+2025,7,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,4,64770000
+2025,7,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,7,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,7,3,Email,Penipuan Online,P,0,0
+2025,7,3,Email,Peretasan Akun,L,6,11560000
+2025,7,3,Email,Phishing,P,12,69460000
+2025,7,3,Email,Ransomware,Tidak_Berlaku,7,2126090000
+2025,7,3,Facebook,Lainnya,P,2,9070000
+2025,7,3,Facebook,Peretasan Akun,Tidak_Berlaku,2,7150000
+2025,7,3,Instagram,Penipuan Online,Tidak_Berlaku,1,9440000
+2025,7,3,Jaringan Internal,Ransomware,Tidak_Berlaku,8,1363620000
+2025,7,3,Marketplace,Penipuan Online,L,28,200640000
+2025,7,3,Marketplace,Penipuan Online,Tidak_Berlaku,0,0
+2025,7,3,Marketplace,Phishing,P,0,0
+2025,7,3,SMS,Phishing,P,14,94300000
+2025,7,3,SMS,Phishing,Tidak_Berlaku,2,4340000
+2025,7,3,Telegram,Pencurian Data,P,1,65140000
+2025,7,3,Telegram,Penipuan Online,Tidak_Berlaku,2,4700000
+2025,7,3,TikTok,Lainnya,P,3,7490000
+2025,7,3,Website,Lainnya,L,5,27240000
+2025,7,3,Website,Lainnya,Tidak_Berlaku,0,0
+2025,7,3,Website,Phishing,L,13,76750000
+2025,7,3,WhatsApp,Pencurian Data,L,0,0
+2025,7,3,WhatsApp,Penipuan Online,P,15,140370000
+2025,7,3,WhatsApp,Phishing,P,4,15960000
+2025,7,4,Aplikasi Mobile,Pencurian Data,P,3,114590000
+2025,7,4,Aplikasi Pinjaman,Penipuan Online,L,15,184830000
+2025,7,4,E-Wallet,Penipuan Online,L,0,0
+2025,7,4,E-Wallet,Peretasan Akun,P,6,11290000
+2025,7,4,Email,Penipuan Online,P,0,0
+2025,7,4,Email,Peretasan Akun,P,10,22650000
+2025,7,4,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,7,4,Email,Phishing,Tidak_Berlaku,1,4320000
+2025,7,4,Email,Ransomware,Tidak_Berlaku,10,2221660000
+2025,7,4,Facebook,Lainnya,P,5,13600000
+2025,7,4,Facebook,Peretasan Akun,L,9,21630000
+2025,7,4,Instagram,Penipuan Online,Tidak_Berlaku,2,46450000
+2025,7,4,Jaringan Internal,Pencurian Data,P,1,36230000
+2025,7,4,Marketplace,Penipuan Online,Tidak_Berlaku,3,8340000
+2025,7,4,Marketplace,Phishing,P,0,0
+2025,7,4,SMS,Lainnya,L,0,0
+2025,7,4,Telegram,Pencurian Data,P,4,261750000
+2025,7,4,Telegram,Penipuan Online,L,19,159550000
+2025,7,4,Telegram,Penipuan Online,P,15,205650000
+2025,7,4,Telegram,Penipuan Online,Tidak_Berlaku,4,13140000
+2025,7,4,TikTok,Lainnya,P,8,47620000
+2025,7,4,Website,Lainnya,L,6,30890000
+2025,7,4,Website,Lainnya,Tidak_Berlaku,2,16600000
+2025,7,4,Website,Pencurian Data,Tidak_Berlaku,11,256800000
+2025,7,4,WhatsApp,Penipuan Online,Tidak_Berlaku,2,6320000
+2025,7,4,WhatsApp,Phishing,P,15,69900000
+2025,7,4,X (Twitter),Lainnya,L,7,73040000
+2025,7,4,X (Twitter),Lainnya,P,9,29600000
+2025,8,1,Aplikasi Mobile,Pencurian Data,L,2,32000000
+2025,8,1,Aplikasi Pinjaman,Penipuan Online,P,15,192490000
+2025,8,1,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,0,0
+2025,8,1,E-Wallet,Peretasan Akun,L,4,12170000
+2025,8,1,E-Wallet,Peretasan Akun,P,2,1540000
+2025,8,1,E-Wallet,Phishing,L,0,0
+2025,8,1,Email,Peretasan Akun,L,4,20800000
+2025,8,1,Email,Peretasan Akun,P,3,5280000
+2025,8,1,Facebook,Penipuan Online,Tidak_Berlaku,1,32240000
+2025,8,1,Facebook,Peretasan Akun,P,3,10750000
+2025,8,1,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2025,8,1,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,8,1,Instagram,Lainnya,L,5,15570000
+2025,8,1,Instagram,Lainnya,P,7,23330000
+2025,8,1,Instagram,Penipuan Online,L,11,150800000
+2025,8,1,Marketplace,Penipuan Online,P,15,144860000
+2025,8,1,SMS,Phishing,P,13,68260000
+2025,8,1,Telegram,Pencurian Data,Tidak_Berlaku,7,175740000
+2025,8,1,Telegram,Penipuan Online,P,14,208100000
+2025,8,1,Telegram,Penipuan Online,Tidak_Berlaku,1,14600000
+2025,8,1,Telegram,Phishing,P,0,0
+2025,8,1,Website,Lainnya,Tidak_Berlaku,0,0
+2025,8,1,Website,Pencurian Data,P,5,210570000
+2025,8,1,Website,Phishing,L,8,39520000
+2025,8,1,WhatsApp,Lainnya,P,0,0
+2025,8,1,WhatsApp,Penipuan Online,L,10,135160000
+2025,8,1,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2025,8,1,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2025,8,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,19230000
+2025,8,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,8,2,E-Wallet,Penipuan Online,L,0,0
+2025,8,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,2000000
+2025,8,2,Email,Peretasan Akun,L,6,20560000
+2025,8,2,Email,Phishing,L,16,55220000
+2025,8,2,Facebook,Penipuan Online,Tidak_Berlaku,1,8080000
+2025,8,2,Facebook,Peretasan Akun,P,8,14820000
+2025,8,2,Instagram,Lainnya,L,6,41750000
+2025,8,2,Instagram,Penipuan Online,Tidak_Berlaku,2,45280000
+2025,8,2,Instagram,Peretasan Akun,L,4,17250000
+2025,8,2,Marketplace,Pencurian Data,L,0,0
+2025,8,2,SMS,Lainnya,L,0,0
+2025,8,2,SMS,Phishing,P,11,141180000
+2025,8,2,SMS,Phishing,Tidak_Berlaku,3,6440000
+2025,8,2,Telegram,Pencurian Data,L,3,79400000
+2025,8,2,Telegram,Pencurian Data,P,2,117630000
+2025,8,2,Telegram,Penipuan Online,Tidak_Berlaku,0,0
+2025,8,2,Website,Pencurian Data,L,4,145160000
+2025,8,2,Website,Penipuan Online,L,0,0
+2025,8,2,Website,Peretasan Akun,L,0,0
+2025,8,2,Website,Peretasan Akun,P,0,0
+2025,8,2,Website,Phishing,Tidak_Berlaku,1,1620000
+2025,8,2,WhatsApp,Penipuan Online,L,14,151050000
+2025,8,2,WhatsApp,Peretasan Akun,P,8,28940000
+2025,8,2,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,5400000
+2025,8,2,X (Twitter),Lainnya,P,4,27220000
+2025,8,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2025,8,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,8,3,Aplikasi Pinjaman,Penipuan Online,P,16,125180000
+2025,8,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,8,3,Email,Pencurian Data,L,0,0
+2025,8,3,Email,Penipuan Online,P,0,0
+2025,8,3,Email,Peretasan Akun,L,7,21100000
+2025,8,3,Email,Peretasan Akun,Tidak_Berlaku,0,0
+2025,8,3,Facebook,Peretasan Akun,P,6,13880000
+2025,8,3,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,8,3,Instagram,Lainnya,L,6,28200000
+2025,8,3,Instagram,Peretasan Akun,P,11,31600000
+2025,8,3,Instagram,Peretasan Akun,Tidak_Berlaku,1,750000
+2025,8,3,Instagram,Phishing,L,0,0
+2025,8,3,Jaringan Internal,Pencurian Data,L,4,107890000
+2025,8,3,Jaringan Internal,Pencurian Data,P,2,0
+2025,8,3,Jaringan Internal,Ransomware,Tidak_Berlaku,9,1988150000
+2025,8,3,Marketplace,Pencurian Data,L,0,0
+2025,8,3,Marketplace,Penipuan Online,P,17,166250000
+2025,8,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,8,3,SMS,Phishing,Tidak_Berlaku,3,13150000
+2025,8,3,Telegram,Penipuan Online,L,13,127200000
+2025,8,3,Website,Pencurian Data,L,2,47110000
+2025,8,3,Website,Pencurian Data,P,2,30130000
+2025,8,3,Website,Peretasan Akun,L,0,0
+2025,8,3,WhatsApp,Lainnya,P,0,0
+2025,8,3,WhatsApp,Peretasan Akun,L,4,13360000
+2025,8,3,WhatsApp,Phishing,L,19,136790000
+2025,8,3,WhatsApp,Phishing,P,9,74390000
+2025,8,4,Aplikasi Mobile,Pencurian Data,L,3,31800000
+2025,8,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,6,331460000
+2025,8,4,Aplikasi Pinjaman,Penipuan Online,P,21,4171590000
+2025,8,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,3,29370000
+2025,8,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,8,4,Email,Pencurian Data,L,0,0
+2025,8,4,Email,Peretasan Akun,P,8,16380000
+2025,8,4,Facebook,Lainnya,Tidak_Berlaku,1,3620000
+2025,8,4,Facebook,Penipuan Online,Tidak_Berlaku,1,2170000
+2025,8,4,Instagram,Lainnya,P,7,25570000
+2025,8,4,Instagram,Penipuan Online,L,16,219850000
+2025,8,4,Instagram,Penipuan Online,P,14,93830000
+2025,8,4,Instagram,Peretasan Akun,L,14,28060000
+2025,8,4,Instagram,Peretasan Akun,P,13,36860000
+2025,8,4,Instagram,Peretasan Akun,Tidak_Berlaku,1,0
+2025,8,4,Jaringan Internal,Pencurian Data,L,7,277310000
+2025,8,4,Jaringan Internal,Pencurian Data,P,1,104850000
+2025,8,4,Jaringan Internal,Ransomware,Tidak_Berlaku,13,3730420000
+2025,8,4,Marketplace,Phishing,P,0,0
+2025,8,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,8,4,SMS,Lainnya,L,0,0
+2025,8,4,Telegram,Pencurian Data,L,7,290300000
+2025,8,4,Telegram,Pencurian Data,P,2,67170000
+2025,8,4,Telegram,Pencurian Data,Tidak_Berlaku,5,150090000
+2025,8,4,Website,Lainnya,L,6,30320000
+2025,8,4,Website,Lainnya,P,9,42250000
+2025,8,4,WhatsApp,Phishing,P,16,116260000
+2025,8,4,X (Twitter),Lainnya,Tidak_Berlaku,2,5050000
+2025,9,1,Aplikasi Mobile,Pencurian Data,L,9,258090000
+2025,9,1,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,5,93870000
+2025,9,1,E-Wallet,Penipuan Online,L,0,0
+2025,9,1,E-Wallet,Phishing,L,0,0
+2025,9,1,Email,Penipuan Online,L,0,0
+2025,9,1,Email,Phishing,P,9,30290000
+2025,9,1,Email,Phishing,Tidak_Berlaku,2,6310000
+2025,9,1,Facebook,Lainnya,L,4,6010000
+2025,9,1,Facebook,Penipuan Online,L,19,195950000
+2025,9,1,Facebook,Penipuan Online,Tidak_Berlaku,1,13660000
+2025,9,1,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,9,1,Instagram,Lainnya,L,4,11700000
+2025,9,1,Instagram,Lainnya,Tidak_Berlaku,1,3370000
+2025,9,1,Instagram,Peretasan Akun,L,2,5340000
+2025,9,1,Jaringan Internal,Pencurian Data,L,5,204950000
+2025,9,1,Jaringan Internal,Pencurian Data,P,4,72590000
+2025,9,1,Jaringan Internal,Ransomware,Tidak_Berlaku,10,632482200000
+2025,9,1,Telegram,Pencurian Data,P,1,10620000
+2025,9,1,Telegram,Penipuan Online,L,14,128370000
+2025,9,1,TikTok,Lainnya,L,1,2220000
+2025,9,1,Website,Lainnya,L,5,12210000
+2025,9,1,Website,Pencurian Data,L,3,80850000
+2025,9,1,Website,Pencurian Data,P,2,73150000
+2025,9,1,Website,Peretasan Akun,P,0,0
+2025,9,1,Website,Phishing,L,11,38020000
+2025,9,1,WhatsApp,Penipuan Online,L,15,167990000
+2025,9,1,WhatsApp,Peretasan Akun,P,4,5193620000
+2025,9,1,WhatsApp,Phishing,Tidak_Berlaku,2,18760000
+2025,9,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,3,17280000
+2025,9,2,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,1730000
+2025,9,2,Email,Pencurian Data,L,0,0
+2025,9,2,Email,Penipuan Online,L,0,0
+2025,9,2,Email,Phishing,P,15,130380000
+2025,9,2,Email,Ransomware,Tidak_Berlaku,10,2273440000
+2025,9,2,Facebook,Penipuan Online,L,16,210260000
+2025,9,2,Instagram,Lainnya,Tidak_Berlaku,0,0
+2025,9,2,Instagram,Penipuan Online,P,8,124500000
+2025,9,2,Instagram,Peretasan Akun,Tidak_Berlaku,1,620000
+2025,9,2,Instagram,Phishing,L,0,0
+2025,9,2,Jaringan Internal,Pencurian Data,L,1,57210000
+2025,9,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,7,154640000
+2025,9,2,Marketplace,Penipuan Online,L,15,107770000
+2025,9,2,Marketplace,Phishing,P,0,0
+2025,9,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,9,2,SMS,Phishing,Tidak_Berlaku,0,0
+2025,9,2,Telegram,Penipuan Online,Tidak_Berlaku,2,22140000
+2025,9,2,Website,Lainnya,L,5,19470000
+2025,9,2,Website,Pencurian Data,P,4,80080000
+2025,9,2,Website,Pencurian Data,Tidak_Berlaku,6,263600000
+2025,9,2,Website,Peretasan Akun,P,0,0
+2025,9,2,WhatsApp,Lainnya,P,0,0
+2025,9,2,WhatsApp,Penipuan Online,P,9,60110000
+2025,9,2,WhatsApp,Phishing,L,5,19090000
+2025,9,2,WhatsApp,Phishing,P,12,58040000
+2025,9,2,WhatsApp,Phishing,Tidak_Berlaku,2,7760000
+2025,9,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2025,9,3,Aplikasi Mobile,Pencurian Data,L,8,223040000
+2025,9,3,Aplikasi Mobile,Pencurian Data,P,1,13680000
+2025,9,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,12,516680000
+2025,9,3,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,9,3,Email,Penipuan Online,L,0,0
+2025,9,3,Email,Peretasan Akun,P,14,36180000
+2025,9,3,Email,Peretasan Akun,Tidak_Berlaku,1,4060000
+2025,9,3,Email,Phishing,L,7,33390000
+2025,9,3,Facebook,Lainnya,Tidak_Berlaku,0,0
+2025,9,3,Facebook,Penipuan Online,L,11,140070000
+2025,9,3,Facebook,Penipuan Online,Tidak_Berlaku,1,5400000
+2025,9,3,Instagram,Lainnya,L,2,7760000
+2025,9,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,144230000
+2025,9,3,Jaringan Internal,Ransomware,Tidak_Berlaku,8,1501570000
+2025,9,3,Marketplace,Phishing,P,0,0
+2025,9,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,9,3,SMS,Phishing,P,16,85720000
+2025,9,3,SMS,Phishing,Tidak_Berlaku,2,21630000
+2025,9,3,Telegram,Pencurian Data,L,1,0
+2025,9,3,Telegram,Pencurian Data,Tidak_Berlaku,1,27320000
+2025,9,3,Telegram,Penipuan Online,P,17,154110000
+2025,9,3,Website,Pencurian Data,P,6,166330000
+2025,9,3,Website,Penipuan Online,L,0,0
+2025,9,3,Website,Phishing,P,14,67660000
+2025,9,3,WhatsApp,Lainnya,P,0,0
+2025,9,3,WhatsApp,Peretasan Akun,P,5,5280000
+2025,9,3,WhatsApp,Peretasan Akun,Tidak_Berlaku,0,0
+2025,9,3,WhatsApp,Phishing,L,13,61260000
+2025,9,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,9,4,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,2,14630000
+2025,9,4,E-Wallet,Peretasan Akun,L,11,24030000
+2025,9,4,E-Wallet,Peretasan Akun,P,9,29580000
+2025,9,4,E-Wallet,Phishing,L,0,0
+2025,9,4,Email,Penipuan Online,L,0,0
+2025,9,4,Email,Peretasan Akun,L,5,13870000
+2025,9,4,Email,Peretasan Akun,Tidak_Berlaku,1,2300000
+2025,9,4,Email,Phishing,L,11,55930000
+2025,9,4,Email,Ransomware,Tidak_Berlaku,8,954290000
+2025,9,4,Facebook,Lainnya,Tidak_Berlaku,1,2640000
+2025,9,4,Facebook,Penipuan Online,P,19,5594730000
+2025,9,4,Facebook,Peretasan Akun,P,10,15150000
+2025,9,4,Instagram,Phishing,L,0,0
+2025,9,4,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,161920000
+2025,9,4,Jaringan Internal,Ransomware,Tidak_Berlaku,15,2323520000
+2025,9,4,Marketplace,Pencurian Data,L,0,0
+2025,9,4,SMS,Phishing,L,21,111260000
+2025,9,4,TikTok,Lainnya,P,6,29080000
+2025,9,4,TikTok,Lainnya,Tidak_Berlaku,2,12640000
+2025,9,4,Website,Penipuan Online,L,0,0
+2025,9,4,Website,Peretasan Akun,L,0,0
+2025,9,4,Website,Peretasan Akun,P,0,0
+2025,9,4,WhatsApp,Penipuan Online,L,12,201750000
+2025,9,4,WhatsApp,Penipuan Online,P,17,187790000
+2025,9,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,1,910000
+2025,9,4,WhatsApp,Phishing,L,14,1976480000
+2025,9,4,WhatsApp,Phishing,P,8,70900000
+2025,10,1,Aplikasi Mobile,Pencurian Data,P,3,80570000
+2025,10,1,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,10,1,E-Wallet,Peretasan Akun,P,2,3710000
+2025,10,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,10,1,E-Wallet,Phishing,L,0,0
+2025,10,1,Email,Phishing,L,16,120530000
+2025,10,1,Email,Phishing,P,9,48860000
+2025,10,1,Facebook,Lainnya,L,13,43030000
+2025,10,1,Facebook,Penipuan Online,P,7,78550000
+2025,10,1,Facebook,Peretasan Akun,L,5,7610000
+2025,10,1,Facebook,Peretasan Akun,P,6,11520000
+2025,10,1,Instagram,Phishing,L,0,0
+2025,10,1,Jaringan Internal,Pencurian Data,L,4,125860000
+2025,10,1,Marketplace,Penipuan Online,L,13,245710000
+2025,10,1,Marketplace,Penipuan Online,Tidak_Berlaku,3,48450000
+2025,10,1,Telegram,Pencurian Data,Tidak_Berlaku,3,82640000
+2025,10,1,Telegram,Phishing,P,0,0
+2025,10,1,Website,Pencurian Data,L,5,137450000
+2025,10,1,Website,Pencurian Data,P,4,157850000
+2025,10,1,Website,Penipuan Online,L,0,0
+2025,10,1,Website,Peretasan Akun,L,0,0
+2025,10,1,Website,Peretasan Akun,P,0,0
+2025,10,1,Website,Phishing,L,12,77400000
+2025,10,1,Website,Phishing,P,10,48290000
+2025,10,1,WhatsApp,Pencurian Data,L,0,0
+2025,10,1,WhatsApp,Penipuan Online,L,11,97770000
+2025,10,1,WhatsApp,Phishing,L,9,19390000
+2025,10,1,WhatsApp,Phishing,Tidak_Berlaku,1,1980000
+2025,10,2,Aplikasi Mobile,Pencurian Data,L,4,123900000
+2025,10,2,Aplikasi Pinjaman,Penipuan Online,L,16,187650000
+2025,10,2,Aplikasi Pinjaman,Penipuan Online,P,15,137370000
+2025,10,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,10,2,Email,Pencurian Data,L,0,0
+2025,10,2,Email,Penipuan Online,P,0,0
+2025,10,2,Email,Peretasan Akun,L,5,21730000
+2025,10,2,Email,Peretasan Akun,Tidak_Berlaku,1,1250000
+2025,10,2,Email,Phishing,L,11,39280000
+2025,10,2,Email,Ransomware,Tidak_Berlaku,13,2748720000
+2025,10,2,Facebook,Lainnya,Tidak_Berlaku,0,0
+2025,10,2,Facebook,Penipuan Online,Tidak_Berlaku,3,40770000
+2025,10,2,Facebook,Peretasan Akun,Tidak_Berlaku,2,24950000
+2025,10,2,Instagram,Lainnya,P,6,40640000
+2025,10,2,Instagram,Peretasan Akun,L,4,11540000
+2025,10,2,Instagram,Peretasan Akun,P,9,16500000
+2025,10,2,Jaringan Internal,Pencurian Data,L,3,152600000
+2025,10,2,Jaringan Internal,Ransomware,Tidak_Berlaku,19,3538730000
+2025,10,2,Marketplace,Penipuan Online,P,8,29500000
+2025,10,2,Marketplace,Phishing,P,0,0
+2025,10,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,10,2,Telegram,Pencurian Data,L,10,349400000
+2025,10,2,TikTok,Lainnya,P,3,18940000
+2025,10,2,Website,Phishing,L,17,107180000
+2025,10,2,WhatsApp,Penipuan Online,L,16,134900000
+2025,10,2,WhatsApp,Penipuan Online,P,12,124270000
+2025,10,2,X (Twitter),Lainnya,L,3,22070000
+2025,10,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2025,10,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,127400000
+2025,10,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,10,3,E-Wallet,Penipuan Online,L,0,0
+2025,10,3,E-Wallet,Peretasan Akun,L,9,30230000
+2025,10,3,E-Wallet,Phishing,L,0,0
+2025,10,3,Email,Pencurian Data,L,0,0
+2025,10,3,Email,Peretasan Akun,L,5,8130000
+2025,10,3,Email,Peretasan Akun,P,5,16460000
+2025,10,3,Email,Peretasan Akun,Tidak_Berlaku,1,1040000
+2025,10,3,Email,Phishing,P,13,84350000
+2025,10,3,Facebook,Lainnya,Tidak_Berlaku,1,14090000
+2025,10,3,Facebook,Penipuan Online,P,10,72280000
+2025,10,3,Facebook,Penipuan Online,Tidak_Berlaku,1,7230000
+2025,10,3,Instagram,Lainnya,P,6,17020000
+2025,10,3,Instagram,Penipuan Online,L,8,87940000
+2025,10,3,Jaringan Internal,Pencurian Data,L,2,60210000
+2025,10,3,Jaringan Internal,Pencurian Data,Tidak_Berlaku,4,57550000
+2025,10,3,Marketplace,Penipuan Online,L,7,60200000
+2025,10,3,SMS,Phishing,L,14,82830000
+2025,10,3,Telegram,Penipuan Online,Tidak_Berlaku,4,46340000
+2025,10,3,Website,Pencurian Data,L,4,101820000
+2025,10,3,Website,Penipuan Online,L,0,0
+2025,10,3,Website,Phishing,L,14,94710000
+2025,10,3,Website,Phishing,P,16,71960000
+2025,10,3,WhatsApp,Penipuan Online,L,15,195810000
+2025,10,3,WhatsApp,Penipuan Online,P,10,137020000
+2025,10,3,WhatsApp,Peretasan Akun,P,7,14490000
+2025,10,3,X (Twitter),Lainnya,L,6,50270000
+2025,10,4,Aplikasi Pinjaman,Penipuan Online,P,15,177140000
+2025,10,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,10,4,E-Wallet,Peretasan Akun,Tidak_Berlaku,1,1520000
+2025,10,4,E-Wallet,Phishing,L,0,0
+2025,10,4,Email,Pencurian Data,L,0,0
+2025,10,4,Email,Penipuan Online,P,0,0
+2025,10,4,Email,Peretasan Akun,Tidak_Berlaku,1,5840000
+2025,10,4,Email,Ransomware,Tidak_Berlaku,12,2762270000
+2025,10,4,Facebook,Lainnya,P,5,23150000
+2025,10,4,Instagram,Penipuan Online,L,20,256170000
+2025,10,4,Instagram,Penipuan Online,P,24,195080000
+2025,10,4,Instagram,Peretasan Akun,L,13,29720000
+2025,10,4,Instagram,Phishing,L,0,0
+2025,10,4,Jaringan Internal,Pencurian Data,L,7,311390000
+2025,10,4,Marketplace,Penipuan Online,P,15,187350000
+2025,10,4,Marketplace,Phishing,P,0,0
+2025,10,4,Telegram,Pencurian Data,P,3,52220000
+2025,10,4,Telegram,Pencurian Data,Tidak_Berlaku,6,235240000
+2025,10,4,Telegram,Penipuan Online,L,14,128510000
+2025,10,4,Telegram,Penipuan Online,Tidak_Berlaku,1,3410000
+2025,10,4,Website,Lainnya,L,6,11170000
+2025,10,4,Website,Phishing,Tidak_Berlaku,3,16750000
+2025,10,4,WhatsApp,Pencurian Data,L,0,0
+2025,10,4,WhatsApp,Penipuan Online,L,23,192550000
+2025,10,4,WhatsApp,Phishing,P,15,65390000
+2025,10,4,WhatsApp,Phishing,Tidak_Berlaku,2,4110000
+2025,10,4,X (Twitter),Lainnya,L,5,37770000
+2025,10,4,X (Twitter),Lainnya,P,8,37930000
+2025,11,1,Aplikasi Mobile,Pencurian Data,L,5,269930000
+2025,11,1,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,11,1,E-Wallet,Peretasan Akun,P,6,5410000
+2025,11,1,E-Wallet,Peretasan Akun,Tidak_Berlaku,0,0
+2025,11,1,E-Wallet,Phishing,L,0,0
+2025,11,1,Email,Penipuan Online,P,0,0
+2025,11,1,Email,Peretasan Akun,L,8,21940000
+2025,11,1,Facebook,Penipuan Online,P,10,114740000
+2025,11,1,Facebook,Penipuan Online,Tidak_Berlaku,1,5970000
+2025,11,1,Facebook,Peretasan Akun,P,5,9460000
+2025,11,1,Instagram,Lainnya,P,3,6720000
+2025,11,1,Instagram,Penipuan Online,L,19,111650000
+2025,11,1,Instagram,Peretasan Akun,L,4,5860000
+2025,11,1,Jaringan Internal,Pencurian Data,L,1,28550000
+2025,11,1,Marketplace,Penipuan Online,P,25,338930000
+2025,11,1,Marketplace,Penipuan Online,Tidak_Berlaku,5,49550000
+2025,11,1,Marketplace,Phishing,P,0,0
+2025,11,1,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,11,1,Telegram,Pencurian Data,L,7,349760000
+2025,11,1,Telegram,Penipuan Online,L,20,335000000
+2025,11,1,Telegram,Penipuan Online,Tidak_Berlaku,2,27570000
+2025,11,1,Telegram,Phishing,P,0,0
+2025,11,1,Website,Penipuan Online,L,0,0
+2025,11,1,Website,Phishing,P,13,102880000
+2025,11,1,WhatsApp,Lainnya,P,0,0
+2025,11,1,WhatsApp,Penipuan Online,P,23,284260000
+2025,11,1,WhatsApp,Peretasan Akun,P,4,11080000
+2025,11,1,WhatsApp,Phishing,P,16,66130000
+2025,11,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,11,2,E-Wallet,Penipuan Online,L,0,0
+2025,11,2,E-Wallet,Peretasan Akun,L,6,20560000
+2025,11,2,E-Wallet,Phishing,L,0,0
+2025,11,2,Email,Penipuan Online,L,0,0
+2025,11,2,Email,Penipuan Online,P,0,0
+2025,11,2,Email,Peretasan Akun,P,8,11260000
+2025,11,2,Email,Ransomware,Tidak_Berlaku,9,2414740000
+2025,11,2,Facebook,Lainnya,Tidak_Berlaku,1,11090000
+2025,11,2,Instagram,Lainnya,L,5,17690000
+2025,11,2,Instagram,Penipuan Online,Tidak_Berlaku,4,15730000
+2025,11,2,Instagram,Peretasan Akun,L,14,37290000
+2025,11,2,Jaringan Internal,Pencurian Data,Tidak_Berlaku,3,30940000
+2025,11,2,Jaringan Internal,Ransomware,Tidak_Berlaku,10,1946030000
+2025,11,2,Marketplace,Pencurian Data,L,0,0
+2025,11,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,11,2,SMS,Lainnya,L,0,0
+2025,11,2,SMS,Phishing,L,14,79130000
+2025,11,2,Telegram,Penipuan Online,P,13,191730000
+2025,11,2,Telegram,Penipuan Online,Tidak_Berlaku,1,7310000
+2025,11,2,Telegram,Phishing,P,0,0
+2025,11,2,TikTok,Lainnya,P,2,8340000
+2025,11,2,Website,Lainnya,Tidak_Berlaku,0,0
+2025,11,2,Website,Phishing,P,13,95700000
+2025,11,2,WhatsApp,Pencurian Data,L,0,0
+2025,11,2,WhatsApp,Peretasan Akun,L,8,12530000
+2025,11,2,X (Twitter),Lainnya,P,8,39810000
+2025,11,2,X (Twitter),Lainnya,Tidak_Berlaku,1,1070000
+2025,11,3,Aplikasi Mobile,Pencurian Data,P,3,123600000
+2025,11,3,Aplikasi Pinjaman,Penipuan Online,L,24,159620000
+2025,11,3,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,11,3,E-Wallet,Peretasan Akun,L,5,14810000
+2025,11,3,E-Wallet,Peretasan Akun,P,10,20550000
+2025,11,3,Email,Peretasan Akun,L,7,15340000
+2025,11,3,Email,Peretasan Akun,Tidak_Berlaku,2,4660000
+2025,11,3,Email,Phishing,L,17,68150000
+2025,11,3,Email,Ransomware,Tidak_Berlaku,9,1756140000
+2025,11,3,Facebook,Penipuan Online,L,14,145680000
+2025,11,3,Facebook,Peretasan Akun,Tidak_Berlaku,0,0
+2025,11,3,Instagram,Penipuan Online,P,11,168350000
+2025,11,3,Instagram,Penipuan Online,Tidak_Berlaku,3,21770000
+2025,11,3,Jaringan Internal,Pencurian Data,L,7,194060000
+2025,11,3,Jaringan Internal,Pencurian Data,P,6,196300000
+2025,11,3,Jaringan Internal,Ransomware,Tidak_Berlaku,15,3166190000
+2025,11,3,Marketplace,Pencurian Data,L,0,0
+2025,11,3,SMS,Phishing,L,19,76000000
+2025,11,3,Telegram,Pencurian Data,P,4,193230000
+2025,11,3,Telegram,Pencurian Data,Tidak_Berlaku,5,165020000
+2025,11,3,Telegram,Penipuan Online,P,15,167090000
+2025,11,3,TikTok,Lainnya,L,4,4750000
+2025,11,3,TikTok,Lainnya,Tidak_Berlaku,0,0
+2025,11,3,Website,Lainnya,L,3,18040000
+2025,11,3,WhatsApp,Penipuan Online,P,15,133850000
+2025,11,3,WhatsApp,Peretasan Akun,L,6,13230000
+2025,11,3,WhatsApp,Phishing,L,15,102970000
+2025,11,3,X (Twitter),Lainnya,P,2,11700000
+2025,11,4,Aplikasi Mobile,Pencurian Data,L,7,204600000
+2025,11,4,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,7,143340000
+2025,11,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,11,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,11,4,E-Wallet,Penipuan Online,L,0,0
+2025,11,4,E-Wallet,Peretasan Akun,L,18,49890000
+2025,11,4,E-Wallet,Phishing,L,0,0
+2025,11,4,Email,Penipuan Online,L,0,0
+2025,11,4,Email,Peretasan Akun,L,13,22170000
+2025,11,4,Email,Phishing,L,13,71160000
+2025,11,4,Facebook,Lainnya,Tidak_Berlaku,4,16480000
+2025,11,4,Facebook,Peretasan Akun,P,12,38170000
+2025,11,4,Instagram,Lainnya,L,2,8800000
+2025,11,4,Instagram,Penipuan Online,L,23,145560000
+2025,11,4,Instagram,Peretasan Akun,P,9,23330000
+2025,11,4,Jaringan Internal,Ransomware,Tidak_Berlaku,10,3914610000
+2025,11,4,Marketplace,Pencurian Data,L,0,0
+2025,11,4,Marketplace,Penipuan Online,Tidak_Berlaku,2,2450000
+2025,11,4,Marketplace,Phishing,P,0,0
+2025,11,4,SMS,Phishing,P,17,126490000
+2025,11,4,Telegram,Penipuan Online,P,24,227040000
+2025,11,4,Telegram,Penipuan Online,Tidak_Berlaku,3,31070000
+2025,11,4,TikTok,Lainnya,L,7,51730000
+2025,11,4,Website,Lainnya,P,5,24200000
+2025,11,4,Website,Pencurian Data,Tidak_Berlaku,10,251710000
+2025,11,4,WhatsApp,Peretasan Akun,L,17,28690000
+2025,11,4,WhatsApp,Peretasan Akun,Tidak_Berlaku,3,1090000
+2025,11,4,X (Twitter),Lainnya,L,6,49800000
+2025,12,1,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,8,311920000
+2025,12,1,Aplikasi Pinjaman,Penipuan Online,P,27,266320000
+2025,12,1,E-Wallet,Peretasan Akun,L,9,38290000
+2025,12,1,E-Wallet,Peretasan Akun,P,5,14910000
+2025,12,1,E-Wallet,Phishing,L,0,0
+2025,12,1,Email,Pencurian Data,L,0,0
+2025,12,1,Email,Penipuan Online,L,0,0
+2025,12,1,Email,Peretasan Akun,P,5,8820000
+2025,12,1,Email,Phishing,L,14,87340000
+2025,12,1,Email,Phishing,P,19,72690000
+2025,12,1,Email,Ransomware,Tidak_Berlaku,6,1335770000
+2025,12,1,Facebook,Penipuan Online,L,17,239340000
+2025,12,1,Facebook,Penipuan Online,P,16,110170000
+2025,12,1,Facebook,Penipuan Online,Tidak_Berlaku,4,16870000
+2025,12,1,Facebook,Peretasan Akun,L,16,32340000
+2025,12,1,Facebook,Peretasan Akun,P,12,33050000
+2025,12,1,Instagram,Lainnya,P,3,10880000
+2025,12,1,Instagram,Penipuan Online,L,16,234950000
+2025,12,1,Instagram,Penipuan Online,P,15,163160000
+2025,12,1,Jaringan Internal,Ransomware,Tidak_Berlaku,15,2797050000
+2025,12,1,Telegram,Pencurian Data,P,3,62600000
+2025,12,1,Telegram,Pencurian Data,Tidak_Berlaku,5,108490000
+2025,12,1,WhatsApp,Lainnya,P,0,0
+2025,12,1,WhatsApp,Penipuan Online,P,22,258490000
+2025,12,1,WhatsApp,Peretasan Akun,L,11,21710000
+2025,12,1,WhatsApp,Peretasan Akun,P,5,12100000
+2025,12,1,WhatsApp,Phishing,P,13,53850000
+2025,12,1,WhatsApp,Phishing,Tidak_Berlaku,3,12660000
+2025,12,2,Aplikasi Mobile,Pencurian Data,L,3,63440000
+2025,12,2,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,10,301470000
+2025,12,2,Aplikasi Pinjaman,Penipuan Online,L,11,162610000
+2025,12,2,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,3,22560000
+2025,12,2,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,12,2,E-Wallet,Peretasan Akun,P,3,1540000
+2025,12,2,Email,Pencurian Data,L,0,0
+2025,12,2,Email,Penipuan Online,P,0,0
+2025,12,2,Email,Peretasan Akun,P,7,19680000
+2025,12,2,Facebook,Lainnya,L,7,30500000
+2025,12,2,Facebook,Lainnya,P,6,14860000
+2025,12,2,Facebook,Penipuan Online,L,15,113970000
+2025,12,2,Instagram,Penipuan Online,L,17,192900000
+2025,12,2,Instagram,Penipuan Online,P,11,111000000
+2025,12,2,Instagram,Peretasan Akun,Tidak_Berlaku,4,12980000
+2025,12,2,Jaringan Internal,Pencurian Data,P,3,59820000
+2025,12,2,Marketplace,Penipuan Online,P,18,240940000
+2025,12,2,Marketplace,Phishing,P,0,0
+2025,12,2,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,12,2,SMS,Phishing,P,13,67940000
+2025,12,2,Telegram,Pencurian Data,P,1,36900000
+2025,12,2,Telegram,Penipuan Online,Tidak_Berlaku,1,18760000
+2025,12,2,TikTok,Lainnya,P,2,8560000
+2025,12,2,Website,Lainnya,L,7,30090000
+2025,12,2,Website,Lainnya,Tidak_Berlaku,0,0
+2025,12,2,WhatsApp,Peretasan Akun,L,10,43500000
+2025,12,2,WhatsApp,Phishing,Tidak_Berlaku,3,5620000
+2025,12,2,X (Twitter),Lainnya,Tidak_Berlaku,0,0
+2025,12,3,Aplikasi Mobile,Pencurian Data,Tidak_Berlaku,5,101560000
+2025,12,3,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,12,3,Aplikasi Pinjaman,Penipuan Online,Tidak_Berlaku,1,3640000
+2025,12,3,E-Wallet,Penipuan Online,L,0,0
+2025,12,3,E-Wallet,Peretasan Akun,L,3,4670000
+2025,12,3,Email,Ransomware,Tidak_Berlaku,5,660050000
+2025,12,3,Facebook,Penipuan Online,L,14,132860000
+2025,12,3,Facebook,Penipuan Online,P,16,184010000
+2025,12,3,Instagram,Penipuan Online,Tidak_Berlaku,0,0
+2025,12,3,Instagram,Peretasan Akun,Tidak_Berlaku,1,5050000
+2025,12,3,Marketplace,Pencurian Data,L,0,0
+2025,12,3,Marketplace,Penipuan Online,L,14,180910000
+2025,12,3,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,12,3,SMS,Lainnya,L,0,0
+2025,12,3,SMS,Phishing,Tidak_Berlaku,3,80100000
+2025,12,3,Telegram,Penipuan Online,Tidak_Berlaku,3,13490000
+2025,12,3,TikTok,Lainnya,L,3,8420000
+2025,12,3,TikTok,Lainnya,Tidak_Berlaku,1,3370000
+2025,12,3,Website,Lainnya,P,12,60260000
+2025,12,3,Website,Pencurian Data,L,4,110420000
+2025,12,3,Website,Pencurian Data,P,0,0
+2025,12,3,WhatsApp,Lainnya,P,0,0
+2025,12,3,WhatsApp,Penipuan Online,L,15,157110000
+2025,12,3,WhatsApp,Penipuan Online,Tidak_Berlaku,3,81940000
+2025,12,3,WhatsApp,Peretasan Akun,L,4,11170000
+2025,12,3,WhatsApp,Phishing,P,9,47080000
+2025,12,3,X (Twitter),Lainnya,L,6,33980000
+2025,12,3,X (Twitter),Lainnya,Tidak_Berlaku,2,3810000
+2025,12,4,Aplikasi Pinjaman,Pencurian Data,L,0,0
+2025,12,4,E-Wallet,Pencurian Data,Tidak_Berlaku,0,0
+2025,12,4,E-Wallet,Penipuan Online,L,0,0
+2025,12,4,E-Wallet,Peretasan Akun,L,14,34310000
+2025,12,4,Email,Pencurian Data,L,0,0
+2025,12,4,Email,Penipuan Online,P,0,0
+2025,12,4,Email,Phishing,P,26,146070000
+2025,12,4,Email,Phishing,Tidak_Berlaku,5,25540000
+2025,12,4,Facebook,Lainnya,P,5,40860000
+2025,12,4,Facebook,Lainnya,Tidak_Berlaku,1,4680000
+2025,12,4,Facebook,Peretasan Akun,L,17,54180000
+2025,12,4,Facebook,Peretasan Akun,P,10,26350000
+2025,12,4,Facebook,Peretasan Akun,Tidak_Berlaku,2,4620000
+2025,12,4,Facebook,Phishing,Tidak_Berlaku,0,0
+2025,12,4,Instagram,Lainnya,Tidak_Berlaku,0,0
+2025,12,4,Instagram,Peretasan Akun,L,14,909630000
+2025,12,4,Jaringan Internal,Pencurian Data,P,6,205210000
+2025,12,4,Marketplace,Phishing,P,0,0
+2025,12,4,Marketplace,Ransomware,Tidak_Berlaku,0,0
+2025,12,4,Telegram,Pencurian Data,Tidak_Berlaku,7,185680000
+2025,12,4,TikTok,Lainnya,L,4,9840000
+2025,12,4,Website,Lainnya,L,13,54390000
+2025,12,4,Website,Lainnya,Tidak_Berlaku,1,8190000
+2025,12,4,Website,Pencurian Data,P,5,294560000
+2025,12,4,Website,Phishing,P,28,106510000
+2025,12,4,Website,Phishing,Tidak_Berlaku,3,9710000
+2025,12,4,WhatsApp,Penipuan Online,P,20,184570000
+2025,12,4,WhatsApp,Phishing,L,19,132460000

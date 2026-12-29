@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.leaflet-container {
+    font-family: inherit;
+    z-index: 10;
+}
+
+/* Global Dark Theme (Aktif saat html.theme-dark terpasang) */
+html.theme-dark body {
+    background-color: #020617 !important;
+    color: #e2e8f0 !important;
+}
+
+html.theme-dark header.bg-white {
+    background-color: #0f172a !important;
+    border-color: #1e293b !important;
+}
+
+html.theme-dark .bg-white {
+    background-color: #0f172a !important;
+}
+
+html.theme-dark .bg-slate-50,
+html.theme-dark .bg-slate-50\/70,
+html.theme-dark .bg-slate-50\/80,
+html.theme-dark .bg-slate-100 {
+    background-color: #1e293b !important;
+}
+
+html.theme-dark .hover\:bg-slate-50:hover,
+html.theme-dark .hover\:bg-slate-50\/70:hover,
+html.theme-dark .hover\:bg-slate-50\/80:hover,
+html.theme-dark .hover\:bg-slate-100:hover,
+html.theme-dark .hover\:bg-white:hover {
+    background-color: #334155 !important;
+}
+
+html.theme-dark .border-slate-100,
+html.theme-dark .border-slate-200,
+html.theme-dark .border-slate-300 {
+    border-color: #334155 !important;
+}
+
+html.theme-dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html.theme-dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1e293b !important;
+}
+
+html.theme-dark .text-slate-900 {
+    color: #f8fafc !important;
+}
+
+html.theme-dark .text-slate-800 {
+    color: #e2e8f0 !important;
+}
+
+html.theme-dark .text-slate-700 {
+    color: #cbd5e1 !important;
+}
+
+html.theme-dark .text-slate-600,
+html.theme-dark .text-slate-500 {
+    color: #94a3b8 !important;
+}
+
+html.theme-dark .text-slate-400 {
+    color: #94a3b8 !important;
+}
+
+html.theme-dark .text-indigo-600,
+html.theme-dark .text-indigo-700,
+html.theme-dark .text-indigo-800 {
+    color: #a5b4fc !important;
+}
+
+html.theme-dark .text-blue-700,
+html.theme-dark .text-blue-800 {
+    color: #93c5fd !important;
+}
+
+html.theme-dark .text-emerald-700,
+html.theme-dark .text-emerald-800 {
+    color: #6ee7b7 !important;
+}
+
+html.theme-dark .bg-indigo-50,
+html.theme-dark .bg-indigo-50\/30 {
+    background-color: rgba(79, 70, 229, 0.16) !important;
+}
+
+html.theme-dark .bg-indigo-100 {
+    background-color: rgba(79, 70, 229, 0.28) !important;
+}
+
+html.theme-dark .bg-emerald-50,
+html.theme-dark .bg-emerald-50\/30 {
+    background-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+html.theme-dark .bg-emerald-100 {
+    background-color: rgba(16, 185, 129, 0.26) !important;
+}
+
+html.theme-dark .bg-amber-50 {
+    background-color: rgba(245, 158, 11, 0.14) !important;
+}
+
+html.theme-dark .bg-amber-100 {
+    background-color: rgba(245, 158, 11, 0.26) !important;
+}
+
+html.theme-dark .text-amber-800,
+html.theme-dark .text-amber-900 {
+    color: #fde68a !important;
+}
+
+html.theme-dark .border-amber-200 {
+    border-color: rgba(245, 158, 11, 0.35) !important;
+}
+
+html.theme-dark .bg-rose-50 {
+    background-color: rgba(244, 63, 94, 0.15) !important;
+}
+
+html.theme-dark .bg-rose-100 {
+    background-color: rgba(244, 63, 94, 0.26) !important;
+}
+
+html.theme-dark .text-rose-700,
+html.theme-dark .text-rose-800 {
+    color: #fda4af !important;
+}
+
+html.theme-dark .border-rose-200,
+html.theme-dark .border-rose-300 {
+    border-color: rgba(244, 63, 94, 0.35) !important;
+}
+
+html.theme-dark .bg-blue-50 {
+    background-color: rgba(59, 130, 246, 0.15) !important;
+}
+
+html.theme-dark .bg-blue-100 {
+    background-color: rgba(59, 130, 246, 0.26) !important;
+}
+
+html.theme-dark input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+html.theme-dark select,
+html.theme-dark textarea {
+    background-color: #020617 !important;
+    color: #f1f5f9 !important;
+    border-color: #334155 !important;
+}
+
+html.theme-dark code {
+    background-color: rgba(30, 41, 59, 0.9);
+    color: #93c5fd;
+    padding: 0.1rem 0.3rem;
+    border-radius: 0.25rem;
+}
+
+html.theme-dark .theme-toggle-btn {
+    background-color: #1e293b !important;
+    border-color: #334155 !important;
+    color: #f8fafc !important;
+}

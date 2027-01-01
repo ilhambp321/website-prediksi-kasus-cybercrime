@@ -647,6 +647,90 @@ class GroupedPipelineService
         });
     }
 
+    /**
+     * Daftar opsi dataset berdasarkan berkas CSV aktual di folder database/seeders/data_dummy/.
+     */
+    public function getDummyDatasetSplitOptions(): array
+    {
+        return Cache::remember('dummy_dataset_split_options_v1', 300, function () {
+            $dummyDir = database_path('seeders/data_dummy');
+            $files = is_dir($dummyDir) ? glob($dummyDir . DIRECTORY_SEPARATOR . '*.csv') : [];
+            $filesByName = [];
+            foreach ($files ?: [] as $fullPath) {
+                $name = basename($fullPath);
+                $filesByName[strtolower($name)] = [
+                    'name' => $name,
+                    'size' => @filesize($fullPath) ?: 0,
+                ];
+            }
+
+            $options = [];
+            foreach (self::DATASETS as $dsCode => $spec) {
+                $dimText = implode(' × ', $spec['dims']);
+
+                // Cari file training & testing yang sesuai di seeders/data_dummy
+                $trName = $spec['train_file'];
+                $teName = $spec['test_file'];
+                $trEntry = $filesByName[strtolower($trName)] ?? null;
+                $teEntry = $filesByName[strtolower($teName)] ?? null;
+
+                if (!$trEntry || !$teEntry) {
+                    foreach ($filesByName as $entry) {
+                        $lower = strtolower($entry['name']);
+                        if (!str_contains($lower, strtolower($dsCode))) {
+                            continue;
+                        }
+                        if (!$trEntry && str_contains($lower, 'train')) {
+                            $trEntry = $entry;
+                        } elseif (!$teEntry && str_contains($lower, 'test')) {
+                            $teEntry = $entry;
+                        }
+                    }
+                }
+
+                if ($trEntry) {
+                    $options["{$dsCode}_train"] = [
+                        'key' => "{$dsCode}_train",
+                        'dataset' => $dsCode,
+                        'split' => 'train',
+                        'filename' => $trEntry['name'],
+                        'label' => $trEntry['name'],
+                        'desc' => "{$dsCode} • Train 70% ({$dimText})",
+                    ];
+                }
+                if ($teEntry) {
+                    $options["{$dsCode}_test"] = [
+                        'key' => "{$dsCode}_test",
+                        'dataset' => $dsCode,
+                        'split' => 'test',
+                        'filename' => $teEntry['name'],
+                        'label' => $teEntry['name'],
+                        'desc' => "{$dsCode} • Test 30% ({$dimText})",
+                    ];
+                }
+                if ($trEntry || $teEntry) {
+                    $combinedName = trim(($trEntry['name'] ?? '') . ($trEntry && $teEntry ? ' + ' : '') . ($teEntry['name'] ?? ''));
+                    $options[$dsCode] = [
+                        'key' => $dsCode,
+                        'dataset' => $dsCode,
+                        'split' => 'all',
+                        'filename' => $combinedName,
+                        'label' => "Gabungan 100% {$dsCode} (Train + Test)",
+                        'desc' => "{$dsCode} • {$dimText}",
+                    ];
+                }
+            }
+
+            if (empty($options)) {
+                foreach (self::DATASET_SPLIT_OPTIONS as $k => $v) {
+                    $options[$k] = array_merge($v, ['key' => $k, 'filename' => $v['label']]);
+                }
+            }
+
+            return $options;
+        });
+    }
+
     public function getFilterOptions(string $datasetCode = 'V1'): array
     {
         $datasetCode = isset(self::DATASETS[$datasetCode]) ? $datasetCode : 'V1';

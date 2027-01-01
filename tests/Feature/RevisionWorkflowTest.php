@@ -361,4 +361,50 @@ class RevisionWorkflowTest extends TestCase
                 ->assertDontSee('name="jenis_kejahatan"', false);
         }
     }
+
+    public function test_pimpinan_historis_uses_seeders_data_dummy_dropdown_and_filters(): void
+    {
+        $pimpinan = $this->makeUser('Pimpinan');
+
+        $this->actingAs($pimpinan)
+            ->get(route('pimpinan.historis', ['dataset' => 'V1_train']))
+            ->assertOk()
+            ->assertSee('data training 70% cybercrime V1.csv')
+            ->assertSee('data testing 30% cybercrime V1.csv')
+            ->assertSee('data training 70% cybercrime V2.csv')
+            ->assertSee('data testing 30% cybercrime V2.csv')
+            ->assertSee('data training 70% cybercrime V3.csv')
+            ->assertSee('data testing 30% cybercrime V3.csv')
+            ->assertSee('22.608')
+            ->assertSee('name="wilayah"', false)
+            ->assertSee('name="jenis_kejahatan"', false)
+            ->assertSee('name="jenis_kelamin_korban"', false)
+            ->assertSee('Diagram Charts')
+            ->assertSee('Diagram Donuts')
+            ->assertSee('Google Maps Live')
+            ->assertSee('maps.google.com/maps')
+            ->assertSee('Distribusi: wilayah')
+            ->assertSee('Distribusi: jenis kejahatan')
+            ->assertSee('Distribusi: jenis kelamin korban');
+
+        $this->actingAs($pimpinan)
+            ->get(route('pimpinan.historis', ['dataset' => 'V1_test', 'tahun' => '2024']))
+            ->assertOk()
+            ->assertSee('data testing 30% cybercrime V1.csv')
+            ->assertSee('Testing 30%');
+
+        $this->actingAs($pimpinan)
+            ->get(route('pimpinan.historis', ['dataset' => 'V2_test']))
+            ->assertOk()
+            ->assertSee('4.032')
+            ->assertSee('name="platform"', false)
+            ->assertSee('name="jenis_kejahatan"', false);
+
+        $this->actingAs($pimpinan)
+            ->get(route('pimpinan.historis', ['dataset' => 'V3_train']))
+            ->assertOk()
+            ->assertSee('59.328')
+            ->assertSee('name="wilayah"', false)
+            ->assertSee('name="platform"', false);
+    }
 }

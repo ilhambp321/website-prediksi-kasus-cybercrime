@@ -53,10 +53,26 @@ class PimpinanDashboardController extends Controller
     public function historis(Request $request, GroupedPipelineService $pipeline)
     {
         $ctx = $this->pimpinanContext('historis');
-        $datasetCode = in_array($request->query('dataset'), ['V1', 'V2', 'V3'], true) ? $request->query('dataset') : 'V1';
+        $dummyDatasetOptions = $pipeline->getDummyDatasetSplitOptions();
+        $defaultSelection = isset($dummyDatasetOptions['V1_train'])
+            ? 'V1_train'
+            : (array_key_first($dummyDatasetOptions) ?? 'V1');
+
+        $rawSelection = (string) $request->query('dataset', $defaultSelection);
+        if (!isset($dummyDatasetOptions[$rawSelection])) {
+            $rawSelection = $defaultSelection;
+        }
+        $selectedOption = $dummyDatasetOptions[$rawSelection];
+        $datasetSelection = $rawSelection;
+        $datasetCode = $selectedOption['dataset'];
+        $splitType = $selectedOption['split'];
         $tahunHist = (string) $request->query('tahun', 'Semua');
+        if (!in_array($tahunHist, ['Semua', '2023', '2024', '2025'], true)) {
+            $tahunHist = 'Semua';
+        }
 
         $filters = [
+            'split_type' => $splitType === 'all' ? null : $splitType,
             'tahun' => $tahunHist,
             'wilayah' => (string) $request->query('wilayah', 'Semua'),
             'platform' => (string) $request->query('platform', 'Semua'),
@@ -67,8 +83,35 @@ class PimpinanDashboardController extends Controller
         $filterOptions = $pipeline->getFilterOptions($datasetCode);
         $stats = $pipeline->getHistoricalStats($datasetCode, $filters);
 
+        $mapDatasetCode = in_array('Wilayah', GroupedPipelineService::DATASETS[$datasetCode]['dims'], true)
+            ? $datasetCode
+            : 'V1';
+        $mapPoints = !empty($stats['map_points'])
+            ? $stats['map_points']
+            : ($pipeline->getHistoricalStats($mapDatasetCode, [
+                'split_type' => $splitType === 'all' ? null : $splitType,
+                'tahun' => $tahunHist,
+                'jenis_kejahatan' => $filters['jenis_kejahatan'],
+                'jenis_kelamin_korban' => $filters['jenis_kelamin_korban'],
+            ])['map_points'] ?? []);
+
+        $selectedProvince = $filters['wilayah'] !== 'Semua'
+            ? $filters['wilayah']
+            : ($mapPoints[0]['wilayah'] ?? 'DKI Jakarta');
+
         return view('pimpinan.pages.historis', array_merge($ctx, compact(
-            'datasetCode', 'tahunHist', 'filters', 'filterOptions', 'stats'
+            'datasetSelection',
+            'datasetCode',
+            'splitType',
+            'selectedOption',
+            'dummyDatasetOptions',
+            'tahunHist',
+            'filters',
+            'filterOptions',
+            'stats',
+            'mapDatasetCode',
+            'mapPoints',
+            'selectedProvince'
         ) + ['datasetSpecs' => GroupedPipelineService::DATASETS]));
     }
 

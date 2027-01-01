@@ -11,6 +11,7 @@ use App\Models\SystemSetting;
 use App\Models\User;
 use App\Services\GroupedPipelineService;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 
@@ -22,10 +23,19 @@ class AdminDashboardController extends Controller
     {
         $ctx = $this->adminContext('dashboard');
 
+        $activeVersionsByCode = Cache::remember('admin_active_versions_by_code_v1', 300, function () {
+            return DatasetVersion::select(['id', 'kode', 'dataset_code', 'versi', 'status', 'aktif', 'train_rows', 'test_rows'])
+                ->whereIn('dataset_code', array_keys(GroupedPipelineService::DATASETS))
+                ->where('aktif', true)
+                ->orderByDesc('id')
+                ->get()
+                ->keyBy('dataset_code');
+        });
+
         $datasetSummaries = [];
         foreach (GroupedPipelineService::DATASETS as $dsCode => $spec) {
-            $activeVersion = DatasetVersion::where('dataset_code', $dsCode)->where('aktif', true)->orderByDesc('id')->first();
-            $stats = $pipeline->getHistoricalStats($dsCode);
+            $activeVersion = $activeVersionsByCode->get($dsCode);
+            $stats = $pipeline->getDatasetSummaryStats($dsCode);
             $datasetSummaries[$dsCode] = [
                 'code' => $dsCode,
                 'label' => $spec['label'],
@@ -38,14 +48,22 @@ class AdminDashboardController extends Controller
             ];
         }
 
-        $allUsers = User::all();
+        $uAgg = User::selectRaw("
+            COUNT(*) as total,
+            SUM(CASE WHEN peran = 'Admin' THEN 1 ELSE 0 END) as admin_cnt,
+            SUM(CASE WHEN peran = 'Analis' THEN 1 ELSE 0 END) as analis_cnt,
+            SUM(CASE WHEN peran = 'Pimpinan' THEN 1 ELSE 0 END) as pimpinan_cnt,
+            SUM(CASE WHEN status = 'Aktif' THEN 1 ELSE 0 END) as aktif_cnt
+        ")->first();
+        $totalUsers = (int) ($uAgg->total ?? 0);
+        $aktifUsers = (int) ($uAgg->aktif_cnt ?? 0);
         $userStats = [
-            'total' => $allUsers->count(),
-            'admin' => $allUsers->where('peran', 'Admin')->count(),
-            'analis' => $allUsers->where('peran', 'Analis')->count(),
-            'pimpinan' => $allUsers->where('peran', 'Pimpinan')->count(),
-            'aktif' => $allUsers->where('status', 'Aktif')->count(),
-            'nonaktif' => $allUsers->where('status', '!=', 'Aktif')->count(),
+            'total' => $totalUsers,
+            'admin' => (int) ($uAgg->admin_cnt ?? 0),
+            'analis' => (int) ($uAgg->analis_cnt ?? 0),
+            'pimpinan' => (int) ($uAgg->pimpinan_cnt ?? 0),
+            'aktif' => $aktifUsers,
+            'nonaktif' => max(0, $totalUsers - $aktifUsers),
         ];
 
         $dbOk = true;
@@ -66,8 +84,11 @@ class AdminDashboardController extends Controller
             ['nama' => 'Artefak 12 Model', 'status' => $modelStorageWritable ? 'Siap' : 'Read-Only', 'detail' => 'storage/app/ml_models', 'ok' => $modelStorageWritable],
         ];
 
-        $recentAudits = AuditLog::orderByDesc('id')->limit(8)->get();
-        $modelsCount = AnalystModel::where('status', 'AKTIF')->count();
+        $recentAudits = AuditLog::select(['id', 'waktu', 'pengguna', 'peran', 'aksi', 'objek', 'sesudah'])
+            ->orderByDesc('id')
+            ->limit(8)
+            ->get();
+        $modelsCount = $ctx['activeModelsCount'];
 
         return view('admin.pages.dashboard', array_merge($ctx, compact(
             'datasetSummaries', 'userStats', 'serviceStatuses', 'recentAudits', 'modelsCount'

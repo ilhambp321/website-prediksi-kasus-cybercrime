@@ -89,21 +89,28 @@
 @endsection
 
 @push('scripts')
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
 <script>
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
+    const Chart = window.ensureChartJs ? await window.ensureChartJs() : window.Chart;
+    if (!Chart) return;
     const monthly = @json($stats['monthly']);
     const labels = monthly.map(m => `${m.tahun}-${String(m.bulan).padStart(2, '0')}`);
-    new Chart(document.getElementById('chartEdaKasus'), {
-        type: 'line',
-        data: { labels, datasets: [{ label: 'Total Kasus', data: monthly.map(m => m.kasus), borderColor: '#4f46e5', backgroundColor: 'rgba(79,70,229,0.12)', fill: true, tension: 0.25 }] },
-        options: { responsive: true, maintainAspectRatio: false }
-    });
-    new Chart(document.getElementById('chartEdaLoss'), {
-        type: 'bar',
-        data: { labels, datasets: [{ label: 'Kerugian (Miliar Rp)', data: monthly.map(m => (m.kerugian / 1e9).toFixed(2)), backgroundColor: '#10b981' }] },
-        options: { responsive: true, maintainAspectRatio: false }
-    });
+    const kasusEl = document.getElementById('chartEdaKasus');
+    const lossEl = document.getElementById('chartEdaLoss');
+    if (kasusEl) {
+        new Chart(kasusEl, {
+            type: 'line',
+            data: { labels, datasets: [{ label: 'Total Kasus', data: monthly.map(m => m.kasus), borderColor: '#4f46e5', backgroundColor: 'rgba(79,70,229,0.12)', fill: true, tension: 0.25 }] },
+            options: { responsive: true, maintainAspectRatio: false }
+        });
+    }
+    if (lossEl) {
+        new Chart(lossEl, {
+            type: 'bar',
+            data: { labels, datasets: [{ label: 'Kerugian (Miliar Rp)', data: monthly.map(m => (m.kerugian / 1e9).toFixed(2)), backgroundColor: '#10b981' }] },
+            options: { responsive: true, maintainAspectRatio: false }
+        });
+    }
 });
 </script>
 @endpush

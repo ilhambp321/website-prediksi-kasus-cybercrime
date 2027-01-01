@@ -6,13 +6,16 @@
     .pw-tilt-3d {
         transform-style: preserve-3d;
         transition: transform 0.22s ease-out;
-        will-change: transform;
     }
 
     .pw-card-3d {
         transform-style: preserve-3d;
-        will-change: transform, box-shadow;
         transition: box-shadow 0.3s ease;
+    }
+
+    .pw-anim-active .pw-tilt-3d,
+    .pw-anim-active .pw-card-3d {
+        will-change: transform;
     }
 
     .pw-anim-active .pw-card-3d {

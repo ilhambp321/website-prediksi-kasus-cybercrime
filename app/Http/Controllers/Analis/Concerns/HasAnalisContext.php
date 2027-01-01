@@ -6,18 +6,48 @@ use App\Models\AnalystModel;
 use App\Models\AuditLog;
 use App\Models\DatasetVersion;
 use App\Models\PredictionBatch;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Schema;
 
 trait HasAnalisContext
 {
     protected function analisContext(string $activeMenu): array
     {
-        $activeDataset = DatasetVersion::where('aktif', true)->orderByDesc('id')->first() ?? DatasetVersion::orderByDesc('id')->first();
-        $activeModels = AnalystModel::where('status', 'AKTIF')->orderBy('dataset_code')->orderBy('target_metric')->orderBy('jenis')->get();
-        $activeModel = $activeModels->first() ?? AnalystModel::orderByDesc('id')->first();
-        $latestBatch = Schema::hasTable('prediction_batches')
-            ? (PredictionBatch::where('batch_id', 'like', 'BATCH-WOM-%')->orderByDesc('id')->first() ?? PredictionBatch::orderByDesc('id')->first())
-            : null;
+        $shared = Cache::remember('ctx_analis_shared_v1', 300, function () {
+            $activeDataset = DatasetVersion::select(['id', 'kode', 'dataset_code', 'versi', 'status', 'aktif'])
+                ->where('aktif', true)
+                ->orderByDesc('id')
+                ->first()
+                ?? DatasetVersion::select(['id', 'kode', 'dataset_code', 'versi', 'status', 'aktif'])
+                    ->orderByDesc('id')
+                    ->first();
+
+            $activeModels = AnalystModel::select([
+                'id', 'kode', 'jenis', 'versi', 'dataset_code', 'target_metric',
+                'use_log1p', 'status', 'smape', 'naive_smape', 'r2', 'lampu',
+            ])
+                ->where('status', 'AKTIF')
+                ->orderBy('dataset_code')
+                ->orderBy('target_metric')
+                ->orderBy('jenis')
+                ->get();
+
+            $activeModel = $activeModels->first() ?? AnalystModel::select([
+                'id', 'kode', 'jenis', 'versi', 'dataset_code', 'target_metric', 'status',
+            ])->orderByDesc('id')->first();
+
+            $latestBatch = Schema::hasTable('prediction_batches')
+                ? (PredictionBatch::select(['id', 'batch_id', 'dataset_kode', 'publication_status', 'start_year', 'yearly_horizon', 'created_at'])
+                    ->where('batch_id', 'like', 'BATCH-WOM-%')
+                    ->orderByDesc('id')
+                    ->first()
+                    ?? PredictionBatch::select(['id', 'batch_id', 'dataset_kode', 'publication_status', 'start_year', 'yearly_horizon', 'created_at'])
+                        ->orderByDesc('id')
+                        ->first())
+                : null;
+
+            return compact('activeDataset', 'activeModels', 'activeModel', 'latestBatch');
+        });
 
         $menuMeta = [
             'beranda' => ['code' => 'ANL-01', 'label' => 'Beranda Kerja Analis', 'group' => 'Utama'],
@@ -34,20 +64,16 @@ trait HasAnalisContext
             'review-publikasi' => ['code' => 'ANL-12', 'label' => 'Review & Publikasi ke Pimpinan', 'group' => 'Publikasi'],
         ];
 
-        $userLoginHistory = auth()->check()
-            ? AuditLog::where('pengguna', auth()->user()->username ?? auth()->user()->email)->orderByDesc('id')->limit(5)->get()
-            : collect();
-
         return [
             'activeMenu' => $activeMenu,
             'currentMenuMeta' => $menuMeta[$activeMenu] ?? $menuMeta['beranda'],
-            'activeDataset' => $activeDataset,
-            'activeModel' => $activeModel,
-            'activeModels' => $activeModels,
-            'activeModelsCount' => $activeModels->count(),
-            'latestBatch' => $latestBatch,
+            'activeDataset' => $shared['activeDataset'],
+            'activeModel' => $shared['activeModel'],
+            'activeModels' => $shared['activeModels'],
+            'activeModelsCount' => $shared['activeModels']->count(),
+            'latestBatch' => $shared['latestBatch'],
             'lastActualFormatted' => '2023–2025 (Minggu 1–4)',
-            'userLoginHistory' => $userLoginHistory,
+            'userLoginHistory' => collect(),
         ];
     }
 

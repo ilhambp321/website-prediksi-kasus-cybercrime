@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Analis;
 
 use App\Http\Controllers\Analis\Concerns\HasAnalisContext;
 use App\Http\Controllers\Controller;
+use App\Models\DatasetVersion;
 use App\Models\PredictionBatch;
 use App\Services\GroupedPipelineService;
 use App\Services\WorkbookExportService;
@@ -20,8 +21,42 @@ class AnalisBatchController extends Controller
         $selectedBatchId = $request->query('batch', $batches->first()?->batch_id);
         $selectedBatch = $batches->firstWhere('batch_id', $selectedBatchId) ?? $batches->first();
 
+        $allVersions = DatasetVersion::whereIn('dataset_code', array_keys(GroupedPipelineService::DATASETS))
+            ->orderByDesc('aktif')
+            ->orderByDesc('id')
+            ->get();
+
+        $uploadedDatasetsByCode = [];
+        $defaultVersionIds = [];
+        foreach (GroupedPipelineService::DATASETS as $code => $spec) {
+            $versions = $allVersions->where('dataset_code', $code)->values();
+            $uploadedDatasetsByCode[$code] = $versions->map(function (DatasetVersion $dsv) use ($spec) {
+                return [
+                    'id' => $dsv->id,
+                    'versi' => $dsv->versi,
+                    'kode' => $dsv->kode,
+                    'train_filename' => $dsv->train_filename ?: $spec['train_file'],
+                    'test_filename' => $dsv->test_filename ?: $spec['test_file'],
+                    'train_rows' => (int) ($dsv->train_rows ?? 0),
+                    'test_rows' => (int) ($dsv->test_rows ?? 0),
+                    'overlap_count' => (int) ($dsv->overlap_count ?? 0),
+                    'pengunggah' => $dsv->pengunggah ?: '-',
+                    'waktu_unggah' => $dsv->waktu_unggah
+                        ? $dsv->waktu_unggah->timezone('Asia/Jakarta')->format('d M Y, H:i') . ' WIB'
+                        : '-',
+                    'aktif' => (bool) $dsv->aktif,
+                    'status' => $dsv->aktif ? 'AKTIF' : ($dsv->status ?: 'Arsip'),
+                ];
+            })->all();
+
+            $preferred = $versions->firstWhere('aktif', true) ?? $versions->first();
+            $defaultVersionIds[$code] = $preferred?->id;
+        }
+
         return view('analis.pages.jalankan-prediksi', array_merge($ctx, [
             'datasetSpecs' => GroupedPipelineService::DATASETS,
+            'uploadedDatasetsByCode' => $uploadedDatasetsByCode,
+            'defaultVersionIds' => $defaultVersionIds,
             'batches' => $batches,
             'selectedBatch' => $selectedBatch,
         ]));
@@ -36,9 +71,27 @@ class AnalisBatchController extends Controller
         $data = $request->validate([
             'datasets' => ['required', 'array', 'min:1'],
             'datasets.*' => ['in:V1,V2,V3'],
+            'dataset_versions' => ['nullable', 'array'],
+            'dataset_versions.*' => ['nullable', 'integer', 'exists:dataset_versions,id'],
             'split_mode' => ['required', 'in:csv,chronological'],
             'end_year' => ['required', 'integer', 'min:2026', 'max:2035'],
         ]);
+
+        $selectedVersionIds = [];
+        foreach ($data['datasets'] as $dsCode) {
+            $verId = $data['dataset_versions'][$dsCode] ?? null;
+            if ($verId) {
+                $valid = DatasetVersion::where('id', (int) $verId)
+                    ->where('dataset_code', $dsCode)
+                    ->exists();
+                if (!$valid) {
+                    return back()->withErrors([
+                        'dataset_versions' => "Versi dataset yang dipilih tidak sesuai dengan kategori {$dsCode}.",
+                    ])->withInput();
+                }
+                $selectedVersionIds[$dsCode] = (int) $verId;
+            }
+        }
 
         $publishNow = $request->boolean('publish_immediately', false);
         $res = $pipeline->trainAllModels(
@@ -47,7 +100,8 @@ class AnalisBatchController extends Controller
             2026,
             (int) $data['end_year'],
             $request->user()->username ?? 'rina.analis',
-            $publishNow
+            $publishNow,
+            $selectedVersionIds
         );
 
         if (empty($res['ok'])) {

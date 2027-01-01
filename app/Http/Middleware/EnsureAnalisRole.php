@@ -23,7 +23,7 @@ class EnsureAnalisRole
             ]);
         }
 
-        if (!$user->hasRole('Analis') && $user->peran !== 'Analis') {
+        if ($user->peran !== 'Analis' && !$user->hasRole('Analis')) {
             AuditLog::record(
                 $user->username ?? $user->email,
                 $user->peran ?? 'User',

@@ -23,7 +23,7 @@ class EnsureAdminRole
             ]);
         }
 
-        if (!$user->hasRole('Admin') && $user->peran !== 'Admin') {
+        if ($user->peran !== 'Admin' && !$user->hasRole('Admin')) {
             AuditLog::record(
                 $user->username ?? $user->email,
                 $user->peran ?? 'User',

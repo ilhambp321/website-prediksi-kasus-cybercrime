@@ -18,7 +18,8 @@ function forecastVisualSuite(payload) {
     let donutChart = null;
 
     return {
-        anim3dEnabled: true,
+        anim3dEnabled: false,
+        mapLoaded: false,
         barTab: scopeMode === 'tahunan' ? 'tahunan' : 'bulanan',
         donutTab: payload.firstDimKey || 'model_share',
         donutLegend: [],
@@ -48,8 +49,10 @@ function forecastVisualSuite(payload) {
         },
 
         init() {
-            const boot = () => {
-                if (!window.Chart) {
+            const boot = async () => {
+                if (window.ensureChartJs) {
+                    await window.ensureChartJs();
+                } else if (!window.Chart) {
                     setTimeout(boot, 60);
                     return;
                 }
@@ -61,22 +64,49 @@ function forecastVisualSuite(payload) {
             this.$nextTick(() => {
                 boot();
                 this.bind3dTilt();
+                this.initMapObserver();
+                let resizeTimer = null;
                 window.addEventListener('resize', () => {
-                    if (lineChart) lineChart.resize();
-                    if (barChart) barChart.resize();
-                    if (donutChart) donutChart.resize();
-                });
+                    clearTimeout(resizeTimer);
+                    resizeTimer = setTimeout(() => {
+                        if (lineChart) lineChart.resize();
+                        if (barChart) barChart.resize();
+                        if (donutChart) donutChart.resize();
+                    }, 100);
+                }, { passive: true });
             });
         },
 
+        initMapObserver() {
+            const el = this.$refs.gmapStage;
+            if (!el || !('IntersectionObserver' in window)) {
+                this.mapLoaded = true;
+                return;
+            }
+            const obs = new IntersectionObserver((entries) => {
+                if (entries.some((entry) => entry.isIntersecting)) {
+                    this.mapLoaded = true;
+                    obs.disconnect();
+                }
+            }, { rootMargin: '120px' });
+            obs.observe(el);
+        },
+
         bind3dTilt() {
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                return;
+            }
             document.querySelectorAll('[data-tilt-3d]').forEach((stage) => {
                 const tiltEl = stage.querySelector('.pw-tilt-3d');
                 if (!tiltEl) return;
 
+                let rafId = null;
+                let nextTransform = '';
                 const applyTilt = (clientX, clientY) => {
                     if (!this.anim3dEnabled) {
-                        tiltEl.style.transform = 'rotateX(0deg) rotateY(0deg)';
+                        if (tiltEl.style.transform) {
+                            tiltEl.style.transform = '';
+                        }
                         return;
                     }
                     const rect = stage.getBoundingClientRect();
@@ -84,12 +114,18 @@ function forecastVisualSuite(payload) {
                     const ny = ((clientY - rect.top) / Math.max(1, rect.height) - 0.5) * 2;
                     const rotY = Math.max(-4.5, Math.min(4.5, nx * 4.5));
                     const rotX = Math.max(-3.5, Math.min(3.5, -ny * 3.5));
-                    tiltEl.style.transform = `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+                    nextTransform = `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+                    if (!rafId) {
+                        rafId = requestAnimationFrame(() => {
+                            tiltEl.style.transform = nextTransform;
+                            rafId = null;
+                        });
+                    }
                 };
 
-                stage.addEventListener('mousemove', (e) => applyTilt(e.clientX, e.clientY));
+                stage.addEventListener('mousemove', (e) => applyTilt(e.clientX, e.clientY), { passive: true });
                 stage.addEventListener('mouseleave', () => {
-                    tiltEl.style.transform = 'rotateX(0deg) rotateY(0deg)';
+                    tiltEl.style.transform = '';
                 });
             });
         },
@@ -106,6 +142,7 @@ function forecastVisualSuite(payload) {
 
         focusProvince(reg) {
             this.selectedProvinceName = reg.wilayah;
+            this.mapLoaded = true;
         },
 
         renderLineChart() {

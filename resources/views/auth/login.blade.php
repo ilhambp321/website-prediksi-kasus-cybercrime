@@ -5,8 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>Masuk Sistem — Cybercrime</title>
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <link rel="preload" as="image" href="{{ asset('images/cybercrime-bg.webp') }}" type="image/webp">
+    @vite(['resources/css/app.css'])
     <style>
+        [x-cloak] { display: none !important; }
         .cyber-grid-bg {
             background-image:
                 linear-gradient(to right, rgba(56, 189, 248, 0.08) 1px, transparent 1px),
@@ -87,6 +89,13 @@
             85% { opacity: 0.85; }
             100% { transform: translateY(260%); opacity: 0; }
         }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cyber-bg-float-3d,
+            .cyber-scan-beam {
+                animation: none !important;
+            }
+        }
     </style>
 </head>
 <body class="font-sans antialiased bg-slate-950 text-slate-100 min-h-screen relative overflow-x-hidden flex items-center justify-center p-4 sm:p-6">
@@ -95,12 +104,16 @@
     <div class="fixed inset-0 z-0 overflow-hidden pointer-events-none cyber-bg-perspective">
         <div id="cyber-bg-tilt" class="cyber-bg-tilt w-full h-full relative">
             <div class="cyber-bg-float-3d absolute -inset-6 sm:-inset-10">
-                <img src="{{ asset('images/' . rawurlencode('Cybercrime_ Digital Threats and Security.png')) }}"
-                     alt="Cybercrime Digital Threats and Security"
-                     class="cyber-image-hd w-full h-full object-cover object-center select-none"
-                     loading="eager"
-                     decoding="sync"
-                     draggable="false">
+                <picture class="w-full h-full block">
+                    <source srcset="{{ asset('images/cybercrime-bg.webp') }}" type="image/webp">
+                    <img src="{{ asset('images/' . rawurlencode('Cybercrime_ Digital Threats and Security.png')) }}"
+                         alt="Cybercrime Digital Threats and Security"
+                         class="cyber-image-hd w-full h-full object-cover object-center select-none"
+                         loading="eager"
+                         decoding="async"
+                         fetchpriority="high"
+                         draggable="false">
+                </picture>
             </div>
         </div>
 
@@ -113,8 +126,7 @@
 
     {{-- Kartu Login Terpusat Responsif Desktop & Mobile --}}
     <main class="relative z-10 w-full max-w-md mx-auto">
-        <div class="w-full bg-slate-900/75 backdrop-blur-xl border border-cyan-400/25 hover:border-cyan-400/40 rounded-2xl shadow-[0_25px_80px_-15px_rgba(14,165,233,0.45)] p-6 sm:p-8 transition"
-             x-data="{ showPassword: false }">
+        <div class="w-full bg-slate-900/75 backdrop-blur-xl border border-cyan-400/25 hover:border-cyan-400/40 rounded-2xl shadow-[0_25px_80px_-15px_rgba(14,165,233,0.45)] p-6 sm:p-8 transition">
             <div class="flex items-center gap-3 mb-6">
                 <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-500 flex items-center justify-center shadow-lg shadow-cyan-500/30 shrink-0">
                     <svg class="w-6 h-6 sm:w-7 sm:h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -163,17 +175,17 @@
                 <div>
                     <label for="password" class="block text-xs font-medium text-slate-200 mb-1.5">Kata Sandi</label>
                     <div class="relative">
-                        <input id="password" name="password" :type="showPassword ? 'text' : 'password'" required
+                        <input id="password" name="password" type="password" required
                                class="w-full pl-3.5 pr-10 py-2.5 bg-slate-950/85 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-cyan-400 transition"
                                placeholder="Masukkan kata sandi">
-                        <button type="button" @click="showPassword = !showPassword"
+                        <button type="button" id="toggle-password-btn"
                                 class="absolute inset-y-0 right-0 px-3 flex items-center text-slate-400 hover:text-slate-200 text-xs"
-                                :title="showPassword ? 'Sembunyikan kata sandi' : 'Lihat kata sandi'">
-                            <svg x-show="!showPassword" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                title="Lihat kata sandi" aria-label="Lihat kata sandi">
+                            <svg id="eye-show-icon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
                             </svg>
-                            <svg x-show="showPassword" x-cloak class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <svg id="eye-hide-icon" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"/>
                             </svg>
                         </button>
@@ -207,9 +219,25 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            const bgTilt = document.getElementById('cyber-bg-tilt');
-            if (!bgTilt) return;
+            const pwdInput = document.getElementById('password');
+            const toggleBtn = document.getElementById('toggle-password-btn');
+            const eyeShow = document.getElementById('eye-show-icon');
+            const eyeHide = document.getElementById('eye-hide-icon');
+            if (pwdInput && toggleBtn && eyeShow && eyeHide) {
+                toggleBtn.addEventListener('click', () => {
+                    const isHidden = pwdInput.type === 'password';
+                    pwdInput.type = isHidden ? 'text' : 'password';
+                    eyeShow.classList.toggle('hidden', isHidden);
+                    eyeHide.classList.toggle('hidden', !isHidden);
+                    toggleBtn.title = isHidden ? 'Sembunyikan kata sandi' : 'Lihat kata sandi';
+                });
+            }
 
+            const bgTilt = document.getElementById('cyber-bg-tilt');
+            if (!bgTilt || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+            let rafId = null;
+            let nextTransform = '';
             const handleMove = (clientX, clientY) => {
                 const w = window.innerWidth || 1;
                 const h = window.innerHeight || 1;
@@ -217,10 +245,16 @@
                 const ny = (clientY / h - 0.5) * 2;
                 const rotY = Math.max(-5.5, Math.min(5.5, nx * 5.5));
                 const rotX = Math.max(-4.5, Math.min(4.5, -ny * 4.5));
-                bgTilt.style.transform = `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+                nextTransform = `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+                if (!rafId) {
+                    rafId = requestAnimationFrame(() => {
+                        bgTilt.style.transform = nextTransform;
+                        rafId = null;
+                    });
+                }
             };
 
-            window.addEventListener('mousemove', (e) => handleMove(e.clientX, e.clientY));
+            window.addEventListener('mousemove', (e) => handleMove(e.clientX, e.clientY), { passive: true });
             window.addEventListener('touchmove', (e) => {
                 if (e.touches && e.touches[0]) {
                     handleMove(e.touches[0].clientX, e.touches[0].clientY);

@@ -1164,14 +1164,18 @@ def add_grouped_time_features(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
-def load_grouped_dataset_frames(dataset_code: str, dataset_dir: str, split_mode: str = "csv"):
+def load_grouped_dataset_frames(dataset_code: str, dataset_dir: str, split_mode: str = "csv", custom_files: dict = None):
     spec = DATASET_SPECS[dataset_code]
     dim_cols = spec["dim_cols"]
     base = Path(dataset_dir)
-    tr_path = base / spec["train_file"]
-    te_path = base / spec["test_file"]
+    if custom_files and custom_files.get("train_path") and custom_files.get("test_path"):
+        tr_path = Path(custom_files["train_path"])
+        te_path = Path(custom_files["test_path"])
+    else:
+        tr_path = base / spec["train_file"]
+        te_path = base / spec["test_file"]
     if not tr_path.exists() or not te_path.exists():
-        raise FileNotFoundError(f"Berkas CSV untuk {dataset_code} tidak ditemukan di {dataset_dir}")
+        raise FileNotFoundError(f"Berkas CSV untuk {dataset_code} tidak ditemukan ({tr_path} / {te_path})")
 
     df_tr = pd.read_csv(tr_path)
     df_te = pd.read_csv(te_path)
@@ -1247,6 +1251,7 @@ def cmd_grouped_train_all(payload):
     from sklearn.pipeline import Pipeline
 
     dataset_dir = payload.get("dataset_dir")
+    dataset_files = payload.get("dataset_files", {}) or {}
     artifact_dir = Path(payload.get("artifact_dir", "storage/app/ml_models"))
     artifact_dir.mkdir(parents=True, exist_ok=True)
     datasets = payload.get("datasets", ["V1", "V2", "V3"])
@@ -1266,7 +1271,7 @@ def cmd_grouped_train_all(payload):
         if ds_code not in DATASET_SPECS:
             continue
         df_tr, df_te, df_all, dim_cols, overlap_count, split_desc = load_grouped_dataset_frames(
-            ds_code, dataset_dir, split_mode=split_mode
+            ds_code, dataset_dir, split_mode=split_mode, custom_files=dataset_files.get(ds_code)
         )
         feat_cols = ["Tahun", "Bulan", "Minggu_Ke", "time_index", "sin_bulan", "cos_bulan"] + dim_cols
         unique_dims = df_all[dim_cols].drop_duplicates().reset_index(drop=True)
@@ -1440,6 +1445,13 @@ def cmd_grouped_predict_slice(payload):
     end_year = int(payload.get("end_year", 2035))
 
     rows_by_key = {}
+    fut_grid = None
+    feat_cols = None
+    fut_tahun = None
+    fut_bulan = None
+    fut_minggu = None
+    fut_hari = None
+
     for algo_code in ["LR", "RF"]:
         for target_col in ["Total_Kasus", "Jumlah_Kerugian_Rp"]:
             art_path = artifact_dir / f"model_{ds_code}_{target_col}_{algo_code}.pkl"
@@ -1447,15 +1459,27 @@ def cmd_grouped_predict_slice(payload):
                 return {"ok": False, "error": f"Artefak model {art_path.name} belum dilatih."}
             with open(art_path, "rb") as fh:
                 bundle = pickle.load(fh)
-            dims_df = pd.DataFrame(bundle["unique_dims"])
-            for col, val in filters.items():
-                if val and val != "Semua" and col in dims_df.columns:
-                    dims_df = dims_df[dims_df[col] == val]
-            if dims_df.empty:
-                return {"ok": True, "rows": []}
 
-            fut_grid = build_future_grid(dims_df, start_year, end_year)
-            raw_pred = bundle["pipeline"].predict(fut_grid[bundle["feat_cols"]])
+            if fut_grid is None:
+                dims_df = pd.DataFrame(bundle["unique_dims"])
+                for col, val in filters.items():
+                    if val and val != "Semua" and col in dims_df.columns:
+                        dims_df = dims_df[dims_df[col] == val]
+                if dims_df.empty:
+                    return {"ok": True, "rows": []}
+                feat_cols = bundle["feat_cols"]
+                fut_grid = build_future_grid(dims_df, start_year, end_year)
+                fut_tahun = fut_grid["Tahun"].to_numpy(dtype=int)
+                fut_bulan = fut_grid["Bulan"].to_numpy(dtype=int)
+                fut_minggu = fut_grid["Minggu_Ke"].to_numpy(dtype=int)
+                fut_hari = fut_grid["jumlah_hari"].to_numpy(dtype=int)
+
+            pipe = bundle["pipeline"]
+            est = getattr(pipe, "named_steps", {}).get("est")
+            if est is not None and hasattr(est, "n_jobs"):
+                est.n_jobs = 1
+
+            raw_pred = pipe.predict(fut_grid[feat_cols])
             if bundle.get("use_log1p"):
                 smear = float(bundle.get("smear_factor", 1.0))
                 pred = np.maximum(0.0, np.expm1(np.clip(raw_pred, -20.0, 26.0))) * smear
@@ -1463,10 +1487,10 @@ def cmd_grouped_predict_slice(payload):
                 pred = np.maximum(0.0, raw_pred)
 
             tmp = pd.DataFrame({
-                "tahun": fut_grid["Tahun"].to_numpy(dtype=int),
-                "bulan": fut_grid["Bulan"].to_numpy(dtype=int),
-                "minggu_ke": fut_grid["Minggu_Ke"].to_numpy(dtype=int),
-                "jumlah_hari": fut_grid["jumlah_hari"].to_numpy(dtype=int),
+                "tahun": fut_tahun,
+                "bulan": fut_bulan,
+                "minggu_ke": fut_minggu,
+                "jumlah_hari": fut_hari,
                 "val": pred,
             }).groupby(["tahun", "bulan", "minggu_ke", "jumlah_hari"], as_index=False)["val"].sum()
 

@@ -39,11 +39,7 @@ class PimpinanDashboardController extends Controller
         $monthlySelectedYear = collect($fc['monthly'] ?? [])->where('tahun', $tahun)->values();
 
         // Kartu Keandalan Model (hasil gabungan Ringkasan, Pengujian TEST & Keandalan Model)
-        $datasetModels = AnalystModel::where('status', 'AKTIF')
-            ->where('dataset_code', $datasetCode)
-            ->orderBy('target_metric')
-            ->orderBy('jenis')
-            ->get();
+        $datasetModels = $ctx['activeModels']->where('dataset_code', $datasetCode)->values();
 
         // Konteks historis terpisah untuk peta/distribusi dimensi (2023–2025)
         $histStats = $pipeline->getHistoricalStats($datasetCode, $filters);

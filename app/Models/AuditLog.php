@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\Cache;
 
 class AuditLog extends Model
 {
@@ -14,10 +15,6 @@ class AuditLog extends Model
         $maxId = (int) (static::max('id') ?? 0);
         $nextNum = $maxId + 1042;
         $kode = 'AUD-' . $nextNum;
-        while (static::where('kode', $kode)->exists()) {
-            $nextNum++;
-            $kode = 'AUD-' . $nextNum;
-        }
 
         $payload = [
             'kode' => $kode,
@@ -32,13 +29,18 @@ class AuditLog extends Model
         ];
 
         try {
-            return static::create($payload);
+            $created = static::create($payload);
         } catch (\Illuminate\Database\QueryException $e) {
-            if (str_contains($e->getMessage(), '1062') || str_contains($e->getMessage(), 'Duplicate')) {
+            if (str_contains($e->getMessage(), '1062') || str_contains($e->getMessage(), 'Duplicate') || str_contains($e->getMessage(), 'UNIQUE')) {
                 $payload['kode'] = 'AUD-' . $nextNum . '-' . strtoupper(bin2hex(random_bytes(2)));
-                return static::create($payload);
+                $created = static::create($payload);
+            } else {
+                throw $e;
             }
-            throw $e;
         }
+
+        Cache::forget('audit_user_hist:' . $pengguna);
+        Cache::forget('admin_audit_filters');
+        return $created;
     }
 }

@@ -24,13 +24,13 @@ class AuthenticatedSessionController extends Controller
         $request->session()->regenerate();
 
         $user = $request->user();
-        if ($user && ($user->hasRole('Admin') || $user->peran === 'Admin')) {
+        if ($user && ($user->peran === 'Admin' || $user->hasRole('Admin'))) {
             return redirect()->intended(route('admin.dashboard', absolute: false));
         }
-        if ($user && ($user->hasRole('Analis') || $user->peran === 'Analis')) {
+        if ($user && ($user->peran === 'Analis' || $user->hasRole('Analis'))) {
             return redirect()->intended(route('analis.beranda', absolute: false));
         }
-        if ($user && ($user->hasRole('Pimpinan') || $user->peran === 'Pimpinan')) {
+        if ($user && ($user->peran === 'Pimpinan' || $user->hasRole('Pimpinan'))) {
             return redirect()->intended(route('pimpinan.dashboard', absolute: false));
         }
 

@@ -330,8 +330,88 @@ class GroupedPipelineService
             return $dsv;
         });
 
+        // Simpan salinan pasangan CSV per dataset_version_id agar versi mana pun dapat dipilih ulang oleh Analis
+        $versionDir = storage_path("app/dataset_versions/{$dsv->id}");
+        if (!is_dir($versionDir)) {
+            @mkdir($versionDir, 0775, true);
+        }
+        @copy($trainPath, $versionDir . DIRECTORY_SEPARATOR . 'train.csv');
+        @copy($testPath, $versionDir . DIRECTORY_SEPARATOR . 'test.csv');
+
         Cache::flush();
         return ['ok' => true, 'dataset' => $dsv];
+    }
+
+    /**
+     * Siapkan pasangan berkas CSV (train & test) untuk DatasetVersion tertentu yang diunggah Admin.
+     */
+    public function resolveDatasetPairFiles(DatasetVersion $dsv): array
+    {
+        $dsCode = $dsv->dataset_code;
+        if (!isset(self::DATASETS[$dsCode])) {
+            return ['ok' => false, 'error' => "Kode dataset tidak dikenal untuk versi {$dsv->versi}."];
+        }
+
+        $versionDir = storage_path("app/dataset_versions/{$dsv->id}");
+        $trFile = $versionDir . DIRECTORY_SEPARATOR . 'train.csv';
+        $teFile = $versionDir . DIRECTORY_SEPARATOR . 'test.csv';
+
+        if (is_file($trFile) && is_file($teFile)) {
+            return ['ok' => true, 'train_path' => $trFile, 'test_path' => $teFile];
+        }
+
+        $spec = self::DATASETS[$dsCode];
+        $hasDbRows = DB::table('cybercrime_grouped_records')
+            ->where('dataset_version_id', $dsv->id)
+            ->exists();
+
+        if ($hasDbRows) {
+            if (!is_dir($versionDir)) {
+                @mkdir($versionDir, 0775, true);
+            }
+            $cols = array_merge(['Tahun', 'Bulan', 'Minggu_Ke'], $spec['dims'], ['Total_Kasus', 'Jumlah_Kerugian_Rp']);
+            $colMap = [
+                'Tahun' => 'tahun',
+                'Bulan' => 'bulan',
+                'Minggu_Ke' => 'minggu_ke',
+                'Wilayah' => 'wilayah',
+                'Platform' => 'platform',
+                'Jenis_Kejahatan' => 'jenis_kejahatan',
+                'Jenis_Kelamin_Korban' => 'jenis_kelamin_korban',
+                'Total_Kasus' => 'total_kasus',
+                'Jumlah_Kerugian_Rp' => 'jumlah_kerugian_rp',
+            ];
+
+            foreach (['train' => $trFile, 'test' => $teFile] as $splitType => $destPath) {
+                $fh = fopen($destPath, 'w');
+                fputcsv($fh, $cols);
+                DB::table('cybercrime_grouped_records')
+                    ->where('dataset_version_id', $dsv->id)
+                    ->where('split_type', $splitType)
+                    ->orderBy('id')
+                    ->chunk(2000, function ($rows) use ($fh, $cols, $colMap) {
+                        foreach ($rows as $r) {
+                            $line = [];
+                            foreach ($cols as $c) {
+                                $dbCol = $colMap[$c];
+                                $line[] = $r->{$dbCol};
+                            }
+                            fputcsv($fh, $line);
+                        }
+                    });
+                fclose($fh);
+            }
+
+            return ['ok' => true, 'train_path' => $trFile, 'test_path' => $teFile];
+        }
+
+        $fallbackTr = database_path('seeders/data_dummy/' . $spec['train_file']);
+        $fallbackTe = database_path('seeders/data_dummy/' . $spec['test_file']);
+        if (is_file($fallbackTr) && is_file($fallbackTe)) {
+            return ['ok' => true, 'train_path' => $fallbackTr, 'test_path' => $fallbackTe];
+        }
+
+        return ['ok' => false, 'error' => "Berkas CSV untuk {$dsCode} ({$dsv->versi}) tidak ditemukan."];
     }
 
     /**
@@ -343,16 +423,43 @@ class GroupedPipelineService
         int $startYear = 2026,
         int $endYear = 2035,
         string $actor = 'rina.analis',
-        bool $publishImmediately = false
+        bool $publishImmediately = false,
+        array $datasetVersionIds = []
     ): array {
         $artifactDir = storage_path('app/ml_models');
         if (!is_dir($artifactDir)) {
             @mkdir($artifactDir, 0775, true);
         }
 
+        $selectedVersions = [];
+        $datasetFiles = [];
+        foreach ($datasets as $dsCode) {
+            if (!isset(self::DATASETS[$dsCode])) {
+                continue;
+            }
+            $requestedId = !empty($datasetVersionIds[$dsCode]) ? (int) $datasetVersionIds[$dsCode] : null;
+            $dsv = $requestedId
+                ? DatasetVersion::where('id', $requestedId)->where('dataset_code', $dsCode)->first()
+                : (DatasetVersion::where('dataset_code', $dsCode)->where('aktif', true)->orderByDesc('id')->first()
+                    ?? DatasetVersion::where('dataset_code', $dsCode)->orderByDesc('id')->first());
+
+            if ($dsv) {
+                $resolved = $this->resolveDatasetPairFiles($dsv);
+                if (empty($resolved['ok'])) {
+                    return $resolved;
+                }
+                $selectedVersions[$dsCode] = $dsv;
+                $datasetFiles[$dsCode] = [
+                    'train_path' => $resolved['train_path'],
+                    'test_path' => $resolved['test_path'],
+                ];
+            }
+        }
+
         $res = $this->runPythonCommand([
             'command' => 'grouped_train_all',
             'dataset_dir' => database_path('seeders/data_dummy'),
+            'dataset_files' => $datasetFiles,
             'artifact_dir' => $artifactDir,
             'datasets' => $datasets,
             'split_mode' => $splitMode,
@@ -369,9 +476,10 @@ class GroupedPipelineService
         }
 
         $batchId = 'BATCH-WOM-' . now()->format('YmdHis');
-        $activeDs = DatasetVersion::where('aktif', true)->orderByDesc('id')->first();
+        $activeDs = collect($selectedVersions)->first()
+            ?? DatasetVersion::where('aktif', true)->orderByDesc('id')->first();
 
-        DB::transaction(function () use ($res, $datasets, $splitMode, $startYear, $endYear, $actor, $publishImmediately, $batchId, $activeDs) {
+        DB::transaction(function () use ($res, $datasets, $splitMode, $startYear, $endYear, $actor, $publishImmediately, $batchId, $activeDs, $selectedVersions) {
             // Nonaktifkan model lama untuk dataset yang dilatih ulang
             AnalystModel::whereIn('dataset_code', $datasets)->update(['status' => 'DIARSIPKAN']);
 
@@ -388,13 +496,14 @@ class GroupedPipelineService
                 $smape = (float) ($te['smape'] ?? 0);
                 $r2 = (float) ($te['r2'] ?? 0);
                 $lampu = $smape <= 15.0 && $r2 >= 0.5 ? 'hijau' : ($smape <= 30.0 ? 'kuning' : 'merah');
+                $dsVer = $selectedVersions[$ds] ?? null;
 
                 AnalystModel::updateOrCreate(
                     ['kode' => $kode],
                     [
                         'jenis' => $m['algorithm_name'],
                         'versi' => 'v12-' . now()->format('Ymd'),
-                        'dataset_sumber' => self::DATASETS[$ds]['label'] ?? $ds,
+                        'dataset_sumber' => (self::DATASETS[$ds]['label'] ?? $ds) . ($dsVer ? " [{$dsVer->versi}]" : ''),
                         'dataset_code' => $ds,
                         'granularitas' => 'Mingguan (M1–M4)',
                         'target_metric' => $tgt,
@@ -427,6 +536,8 @@ class GroupedPipelineService
                             'n_train' => $m['n_train'] ?? 0,
                             'n_test' => $m['n_test'] ?? 0,
                             'split_mode' => $splitMode,
+                            'dataset_version_id' => $dsVer?->id,
+                            'dataset_versi' => $dsVer?->versi,
                         ],
                         'usia_hari' => 0,
                         'lampu' => $lampu,
@@ -438,11 +549,27 @@ class GroupedPipelineService
                 PredictionBatch::where('publication_status', 'Published')->update(['publication_status' => 'Archived']);
             }
 
+            $selectedVersionMeta = [];
+            foreach ($selectedVersions as $dsCode => $ver) {
+                $selectedVersionMeta[$dsCode] = [
+                    'id' => $ver->id,
+                    'versi' => $ver->versi,
+                    'train_filename' => $ver->train_filename,
+                    'test_filename' => $ver->test_filename,
+                    'train_rows' => $ver->train_rows,
+                    'test_rows' => $ver->test_rows,
+                    'pengunggah' => $ver->pengunggah,
+                ];
+            }
+            $datasetVersiSummary = !empty($selectedVersions)
+                ? collect($selectedVersions)->map(fn ($v, $k) => "{$k}: {$v->versi}")->implode(' | ')
+                : ($activeDs?->versi ?? 'v1.0-2023_2025');
+
             $batch = PredictionBatch::create([
                 'batch_id' => $batchId,
                 'dataset_version_id' => $activeDs?->id,
                 'dataset_kode' => implode('+', $datasets),
-                'dataset_versi' => $activeDs?->versi ?? 'v1.0-2023_2025',
+                'dataset_versi' => $datasetVersiSummary,
                 'feature_set_id' => 'FTR-GROUPED-V1V2V3',
                 'split_manifest_id' => $splitMode === 'chronological' ? 'SPLIT-CHRONO-70-30' : 'SPLIT-CSV-70-30',
                 'status' => 'completed',
@@ -458,6 +585,7 @@ class GroupedPipelineService
                 'published_at' => $publishImmediately ? now() : null,
                 'summary_json' => [
                     'datasets' => $datasets,
+                    'dataset_versions' => $selectedVersionMeta,
                     'split_mode' => $splitMode,
                     'model_count' => count($res['models']),
                     'dataset_summaries' => $res['dataset_summaries'] ?? [],
@@ -509,11 +637,14 @@ class GroupedPipelineService
 
     public function getLatestBatch(?string $statusFilter = null): ?PredictionBatch
     {
-        $q = PredictionBatch::where('batch_id', 'like', 'BATCH-WOM-%')->orderByDesc('id');
-        if ($statusFilter) {
-            $q->where('publication_status', $statusFilter);
-        }
-        return $q->first() ?? PredictionBatch::orderByDesc('id')->first();
+        $cacheKey = 'latest_batch_v1_' . ($statusFilter ?: 'any');
+        return Cache::remember($cacheKey, 300, function () use ($statusFilter) {
+            $q = PredictionBatch::where('batch_id', 'like', 'BATCH-WOM-%')->orderByDesc('id');
+            if ($statusFilter) {
+                $q->where('publication_status', $statusFilter);
+            }
+            return $q->first() ?? PredictionBatch::orderByDesc('id')->first();
+        });
     }
 
     public function getFilterOptions(string $datasetCode = 'V1'): array
@@ -548,52 +679,56 @@ class GroupedPipelineService
     {
         $datasetCode = isset(self::DATASETS[$datasetCode]) ? $datasetCode : 'V1';
         $splitType = in_array($splitType, ['train', 'test', 'all'], true) ? $splitType : 'all';
+        ksort($activeFilters);
+        $cacheKey = "split_ratio_v1_{$datasetCode}_{$splitType}_" . md5(json_encode($activeFilters));
 
-        $colMap = [
-            'Wilayah' => 'wilayah',
-            'Platform' => 'platform',
-            'Jenis_Kejahatan' => 'jenis_kejahatan',
-            'Jenis_Kelamin_Korban' => 'jenis_kelamin_korban',
-        ];
+        return Cache::remember($cacheKey, 600, function () use ($datasetCode, $splitType, $activeFilters) {
+            $colMap = [
+                'Wilayah' => 'wilayah',
+                'Platform' => 'platform',
+                'Jenis_Kejahatan' => 'jenis_kejahatan',
+                'Jenis_Kelamin_Korban' => 'jenis_kelamin_korban',
+            ];
 
-        $q = DB::table('cybercrime_grouped_records')->where('dataset_code', $datasetCode);
-        foreach ($activeFilters as $dimKey => $val) {
-            if (isset($colMap[$dimKey]) && $val && $val !== 'Semua') {
-                $q->where($colMap[$dimKey], $val);
+            $q = DB::table('cybercrime_grouped_records')->where('dataset_code', $datasetCode);
+            foreach ($activeFilters as $dimKey => $val) {
+                if (isset($colMap[$dimKey]) && $val && $val !== 'Semua') {
+                    $q->where($colMap[$dimKey], $val);
+                }
             }
-        }
-        $counts = $q->selectRaw('split_type, COUNT(*) as cnt')->groupBy('split_type')->pluck('cnt', 'split_type');
-        $trainRows = (int) ($counts['train'] ?? 0);
-        $testRows = (int) ($counts['test'] ?? 0);
-        $totalRows = $trainRows + $testRows;
-
-        if ($totalRows === 0 && !empty($activeFilters)) {
-            $counts = DB::table('cybercrime_grouped_records')
-                ->where('dataset_code', $datasetCode)
-                ->selectRaw('split_type, COUNT(*) as cnt')
-                ->groupBy('split_type')
-                ->pluck('cnt', 'split_type');
+            $counts = $q->selectRaw('split_type, COUNT(*) as cnt')->groupBy('split_type')->pluck('cnt', 'split_type');
             $trainRows = (int) ($counts['train'] ?? 0);
             $testRows = (int) ($counts['test'] ?? 0);
             $totalRows = $trainRows + $testRows;
-        }
 
-        if ($splitType === 'all') {
-            return ['split' => 'all', 'ratio' => 1.0, 'rows' => $totalRows, 'total_rows' => $totalRows];
-        }
+            if ($totalRows === 0 && !empty($activeFilters)) {
+                $counts = DB::table('cybercrime_grouped_records')
+                    ->where('dataset_code', $datasetCode)
+                    ->selectRaw('split_type, COUNT(*) as cnt')
+                    ->groupBy('split_type')
+                    ->pluck('cnt', 'split_type');
+                $trainRows = (int) ($counts['train'] ?? 0);
+                $testRows = (int) ($counts['test'] ?? 0);
+                $totalRows = $trainRows + $testRows;
+            }
 
-        if ($totalRows === 0) {
-            $ratio = $splitType === 'train' ? 0.70 : 0.30;
-            return ['split' => $splitType, 'ratio' => $ratio, 'rows' => 0, 'total_rows' => 0];
-        }
+            if ($splitType === 'all') {
+                return ['split' => 'all', 'ratio' => 1.0, 'rows' => $totalRows, 'total_rows' => $totalRows];
+            }
 
-        $selectedRows = $splitType === 'train' ? $trainRows : $testRows;
-        return [
-            'split' => $splitType,
-            'ratio' => $selectedRows / $totalRows,
-            'rows' => $selectedRows,
-            'total_rows' => $totalRows,
-        ];
+            if ($totalRows === 0) {
+                $ratio = $splitType === 'train' ? 0.70 : 0.30;
+                return ['split' => $splitType, 'ratio' => $ratio, 'rows' => 0, 'total_rows' => 0];
+            }
+
+            $selectedRows = $splitType === 'train' ? $trainRows : $testRows;
+            return [
+                'split' => $splitType,
+                'ratio' => $selectedRows / $totalRows,
+                'rows' => $selectedRows,
+                'total_rows' => $totalRows,
+            ];
+        });
     }
 
     /**
@@ -647,15 +782,19 @@ class GroupedPipelineService
         $rfRows = [];
 
         if (empty($activeFilters)) {
-            $rows = DB::table('grouped_forecasts')
-                ->where('batch_id', $batchId)
-                ->where('dataset_code', $datasetCode)
-                ->where('dimension_type', 'ALL')
-                ->whereBetween('tahun', [$startYear, $endYear])
-                ->orderBy('tahun')
-                ->orderBy('bulan')
-                ->orderBy('minggu_ke')
-                ->get();
+            $rows = Cache::remember(
+                "grouped_fc_all_{$batchId}_{$datasetCode}_{$startYear}_{$endYear}",
+                600,
+                fn () => DB::table('grouped_forecasts')
+                    ->where('batch_id', $batchId)
+                    ->where('dataset_code', $datasetCode)
+                    ->where('dimension_type', 'ALL')
+                    ->whereBetween('tahun', [$startYear, $endYear])
+                    ->orderBy('tahun')
+                    ->orderBy('bulan')
+                    ->orderBy('minggu_ke')
+                    ->get()
+            );
 
             foreach ($rows as $r) {
                 $k = sprintf('%04d-%02d-M%d', $r->tahun, $r->bulan, $r->minggu_ke);
@@ -676,22 +815,26 @@ class GroupedPipelineService
             }
         } else {
             ksort($activeFilters);
-            $cacheKey = 'slice_' . $batchId . '_' . $datasetCode . '_' . $startYear . '_' . $endYear . '_' . md5(json_encode($activeFilters));
-            $res = Cache::remember($cacheKey, 600, function () use ($datasetCode, $activeFilters, $startYear, $endYear) {
+            $cacheKey = 'slice_full_' . $batchId . '_' . $datasetCode . '_' . md5(json_encode($activeFilters));
+            $res = Cache::remember($cacheKey, 600, function () use ($datasetCode, $activeFilters) {
                 return $this->runPythonCommand([
                     'command' => 'grouped_predict_slice',
                     'artifact_dir' => storage_path('app/ml_models'),
                     'dataset_code' => $datasetCode,
                     'filters' => $activeFilters,
-                    'start_year' => $startYear,
-                    'end_year' => $endYear,
+                    'start_year' => 2026,
+                    'end_year' => 2035,
                 ], 120);
             });
 
             foreach ($res['rows'] ?? [] as $r) {
-                $k = sprintf('%04d-%02d-M%d', $r['tahun'], $r['bulan'], $r['minggu_ke']);
+                $yr = (int) $r['tahun'];
+                if ($yr < $startYear || $yr > $endYear) {
+                    continue;
+                }
+                $k = sprintf('%04d-%02d-M%d', $yr, $r['bulan'], $r['minggu_ke']);
                 $item = [
-                    'tahun' => (int) $r['tahun'],
+                    'tahun' => $yr,
                     'bulan' => (int) $r['bulan'],
                     'bulan_nama' => self::INDO_MONTHS[(int) $r['bulan']] ?? (string) $r['bulan'],
                     'minggu_ke' => (int) $r['minggu_ke'],
@@ -799,6 +942,31 @@ class GroupedPipelineService
     }
 
     /**
+     * Ringkasan cepat (jumlah baris train/test, total kasus & kerugian) untuk dashboard.
+     */
+    public function getDatasetSummaryStats(string $datasetCode = 'V1'): array
+    {
+        $datasetCode = isset(self::DATASETS[$datasetCode]) ? $datasetCode : 'V1';
+
+        return Cache::remember("grouped_summary_v1_{$datasetCode}", 600, function () use ($datasetCode) {
+            $splitStats = DB::table('cybercrime_grouped_records')
+                ->where('dataset_code', $datasetCode)
+                ->selectRaw('split_type, COUNT(*) as rows_cnt, COALESCE(SUM(total_kasus), 0) as kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as kerugian')
+                ->groupBy('split_type')
+                ->get()
+                ->keyBy('split_type');
+
+            return [
+                'dataset_code' => $datasetCode,
+                'split_stats' => $splitStats,
+                'total_rows' => (int) $splitStats->sum('rows_cnt'),
+                'total_kasus' => (int) $splitStats->sum('kasus'),
+                'total_kerugian' => (int) $splitStats->sum('kerugian'),
+            ];
+        });
+    }
+
+    /**
      * Ringkasan historis 2023–2025 untuk SATU dataset terpisah (TIDAK pernah menjumlahkan V1+V2+V3).
      */
     public function getHistoricalStats(string $datasetCode = 'V1', array $filters = []): array
@@ -806,81 +974,110 @@ class GroupedPipelineService
         $datasetCode = isset(self::DATASETS[$datasetCode]) ? $datasetCode : 'V1';
         $dims = self::DATASETS[$datasetCode]['db_dims'];
 
-        $baseQuery = function () use ($datasetCode, $dims, $filters) {
-            $q = DB::table('cybercrime_grouped_records')->where('dataset_code', $datasetCode);
-            if (!empty($filters['split_type']) && in_array($filters['split_type'], ['train', 'test'], true)) {
-                $q->where('split_type', $filters['split_type']);
+        $normFilters = [];
+        if (!empty($filters['split_type']) && in_array($filters['split_type'], ['train', 'test'], true)) {
+            $normFilters['split_type'] = $filters['split_type'];
+        }
+        if (!empty($filters['tahun']) && $filters['tahun'] !== 'Semua') {
+            $normFilters['tahun'] = (int) $filters['tahun'];
+        }
+        foreach ($dims as $col) {
+            if (!empty($filters[$col]) && $filters[$col] !== 'Semua') {
+                $normFilters[$col] = (string) $filters[$col];
             }
-            if (!empty($filters['tahun']) && $filters['tahun'] !== 'Semua') {
-                $q->where('tahun', (int) $filters['tahun']);
+        }
+        ksort($normFilters);
+        $cacheKey = "grouped_hist_v1_{$datasetCode}_" . md5(json_encode($normFilters));
+
+        return Cache::remember($cacheKey, 600, function () use ($datasetCode, $dims, $normFilters) {
+            $baseQuery = function () use ($datasetCode, $dims, $normFilters) {
+                $q = DB::table('cybercrime_grouped_records')->where('dataset_code', $datasetCode);
+                if (!empty($normFilters['split_type'])) {
+                    $q->where('split_type', $normFilters['split_type']);
+                }
+                if (!empty($normFilters['tahun'])) {
+                    $q->where('tahun', $normFilters['tahun']);
+                }
+                foreach ($dims as $col) {
+                    if (!empty($normFilters[$col])) {
+                        $q->where($col, $normFilters[$col]);
+                    }
+                }
+                return $q;
+            };
+
+            $splitStats = Cache::remember("grouped_split_stats_v1_{$datasetCode}", 600, function () use ($datasetCode) {
+                return DB::table('cybercrime_grouped_records')
+                    ->where('dataset_code', $datasetCode)
+                    ->selectRaw('split_type, COUNT(*) as rows_cnt, COALESCE(SUM(total_kasus), 0) as kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as kerugian')
+                    ->groupBy('split_type')
+                    ->get()
+                    ->keyBy('split_type');
+            });
+
+            $monthly = $baseQuery()
+                ->selectRaw('tahun, bulan, COUNT(*) as rows_cnt, COALESCE(SUM(total_kasus), 0) as kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as kerugian')
+                ->groupBy('tahun', 'bulan')
+                ->orderBy('tahun')
+                ->orderBy('bulan')
+                ->get();
+
+            $yearlyMap = [];
+            $totalRows = 0;
+            $totalKasus = 0;
+            $totalKerugian = 0;
+            foreach ($monthly as $m) {
+                $yr = (int) $m->tahun;
+                if (!isset($yearlyMap[$yr])) {
+                    $yearlyMap[$yr] = (object) ['tahun' => $yr, 'kasus' => 0, 'kerugian' => 0];
+                }
+                $yearlyMap[$yr]->kasus += (int) $m->kasus;
+                $yearlyMap[$yr]->kerugian += (int) $m->kerugian;
+                $totalRows += (int) $m->rows_cnt;
+                $totalKasus += (int) $m->kasus;
+                $totalKerugian += (int) $m->kerugian;
             }
+            $yearly = collect(array_values($yearlyMap));
+
+            $byDim = [];
             foreach ($dims as $col) {
-                if (!empty($filters[$col]) && $filters[$col] !== 'Semua') {
-                    $q->where($col, $filters[$col]);
+                $byDim[$col] = $baseQuery()
+                    ->selectRaw("{$col} as label, COALESCE(SUM(total_kasus), 0) as kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as kerugian")
+                    ->groupBy($col)
+                    ->orderByDesc('kasus')
+                    ->get();
+            }
+
+            $mapPoints = [];
+            if (in_array('wilayah', $dims, true)) {
+                $totalK = max(1, $totalKasus);
+                foreach ($byDim['wilayah'] ?? [] as $r) {
+                    [$lat, $lng] = self::PROVINCE_COORDS[$r->label] ?? [-2.5489, 118.0149];
+                    $pct = round(((int) $r->kasus / $totalK) * 100, 1);
+                    $mapPoints[] = [
+                        'wilayah' => $r->label,
+                        'total' => (int) $r->kasus,
+                        'pct' => $pct,
+                        'kerugian_rp' => (int) $r->kerugian,
+                        'kerugian_miliar' => round(((float) $r->kerugian) / 1e9, 2),
+                        'lat' => $lat,
+                        'lng' => $lng,
+                        'level' => $pct >= 10.0 ? 'Tinggi' : ($pct >= 5.0 ? 'Sedang' : 'Rendah'),
+                    ];
                 }
             }
-            return $q;
-        };
 
-        $totals = $baseQuery()->selectRaw('COUNT(*) as total_rows, COALESCE(SUM(total_kasus), 0) as sum_kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as sum_kerugian')->first();
-        $splitStats = DB::table('cybercrime_grouped_records')
-            ->where('dataset_code', $datasetCode)
-            ->selectRaw('split_type, COUNT(*) as rows_cnt, COALESCE(SUM(total_kasus), 0) as kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as kerugian')
-            ->groupBy('split_type')
-            ->get()
-            ->keyBy('split_type');
-
-        $yearly = $baseQuery()
-            ->selectRaw('tahun, COALESCE(SUM(total_kasus), 0) as kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as kerugian')
-            ->groupBy('tahun')
-            ->orderBy('tahun')
-            ->get();
-
-        $monthly = $baseQuery()
-            ->selectRaw('tahun, bulan, COALESCE(SUM(total_kasus), 0) as kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as kerugian')
-            ->groupBy('tahun', 'bulan')
-            ->orderBy('tahun')
-            ->orderBy('bulan')
-            ->get();
-
-        $byDim = [];
-        foreach ($dims as $col) {
-            $byDim[$col] = $baseQuery()
-                ->selectRaw("{$col} as label, COALESCE(SUM(total_kasus), 0) as kasus, COALESCE(SUM(jumlah_kerugian_rp), 0) as kerugian")
-                ->groupBy($col)
-                ->orderByDesc('kasus')
-                ->get();
-        }
-
-        $mapPoints = [];
-        if (in_array('wilayah', $dims, true)) {
-            $totalK = max(1, (int) ($totals->sum_kasus ?? 0));
-            foreach ($byDim['wilayah'] ?? [] as $r) {
-                [$lat, $lng] = self::PROVINCE_COORDS[$r->label] ?? [-2.5489, 118.0149];
-                $pct = round(((int) $r->kasus / $totalK) * 100, 1);
-                $mapPoints[] = [
-                    'wilayah' => $r->label,
-                    'total' => (int) $r->kasus,
-                    'pct' => $pct,
-                    'kerugian_rp' => (int) $r->kerugian,
-                    'kerugian_miliar' => round(((float) $r->kerugian) / 1e9, 2),
-                    'lat' => $lat,
-                    'lng' => $lng,
-                    'level' => $pct >= 10.0 ? 'Tinggi' : ($pct >= 5.0 ? 'Sedang' : 'Rendah'),
-                ];
-            }
-        }
-
-        return [
-            'dataset_code' => $datasetCode,
-            'total_rows' => (int) ($totals->total_rows ?? 0),
-            'total_kasus' => (int) ($totals->sum_kasus ?? 0),
-            'total_kerugian' => (int) ($totals->sum_kerugian ?? 0),
-            'split_stats' => $splitStats,
-            'yearly' => $yearly,
-            'monthly' => $monthly,
-            'by_dim' => $byDim,
-            'map_points' => $mapPoints,
-        ];
+            return [
+                'dataset_code' => $datasetCode,
+                'total_rows' => $totalRows,
+                'total_kasus' => $totalKasus,
+                'total_kerugian' => $totalKerugian,
+                'split_stats' => $splitStats,
+                'yearly' => $yearly,
+                'monthly' => $monthly,
+                'by_dim' => $byDim,
+                'map_points' => $mapPoints,
+            ];
+        });
     }
 }

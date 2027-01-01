@@ -185,7 +185,7 @@
                     <p class="text-xs text-slate-500">Pilih provinsi dari dropdown atau daftar wilayah di samping untuk memfokuskan peta Google Maps secara langsung.</p>
                 </div>
                 <div class="flex flex-wrap items-center gap-2 text-xs">
-                    <select x-model="selectedProvinceName"
+                    <select x-model="selectedProvinceName" @change="mapLoaded = true"
                             class="px-3 py-1.5 border border-slate-300 rounded-xl font-semibold bg-white text-slate-800 max-w-full">
                         <template x-for="r in mapPoints" :key="r.wilayah">
                             <option :value="r.wilayah" x-text="r.wilayah + ' (' + r.total.toLocaleString('id-ID') + ' kasus)'"></option>
@@ -198,15 +198,26 @@
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-                {{-- Frame Google Maps --}}
-                <div class="lg:col-span-8 rounded-xl overflow-hidden border border-slate-200 bg-slate-100 flex flex-col min-w-0">
-                    <iframe :src="googleMapsEmbedUrl"
-                            title="Peta Google Maps Sebaran Kasus Cybercrime"
-                            class="w-full h-72 sm:h-80 lg:h-[24rem] border-0"
-                            loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade"
-                            allowfullscreen></iframe>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch" x-ref="gmapStage">
+                {{-- Frame Google Maps (Lazy-loaded saat terlihat atau diklik) --}}
+                <div class="lg:col-span-8 rounded-xl overflow-hidden border border-slate-200 bg-slate-100 flex flex-col min-w-0 relative">
+                    <template x-if="!mapLoaded">
+                        <div class="w-full h-72 sm:h-80 lg:h-[24rem] flex flex-col items-center justify-center gap-3 p-6 text-center bg-slate-50">
+                            <div class="text-xs font-semibold text-slate-700">Peta Google Maps siap dimuat untuk <span class="text-indigo-700 font-bold" x-text="selectedProvinceName"></span></div>
+                            <button type="button" @click="mapLoaded = true"
+                                    class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm">
+                                Muat Peta Google Maps Sekarang
+                            </button>
+                        </div>
+                    </template>
+                    <template x-if="mapLoaded">
+                        <iframe :src="googleMapsEmbedUrl"
+                                title="Peta Google Maps Sebaran Kasus Cybercrime"
+                                class="w-full h-72 sm:h-80 lg:h-[24rem] border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen></iframe>
+                    </template>
                     <div class="px-3 py-2 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-600">
                         <span>Fokus Aktif: <strong class="text-indigo-700" x-text="selectedProvinceName + ', Indonesia'"></strong></span>
                         <span>14 Provinsi Terpetakan</span>

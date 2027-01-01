@@ -6,20 +6,50 @@ use App\Models\AnalystModel;
 use App\Models\AuditLog;
 use App\Models\DatasetVersion;
 use App\Models\PredictionBatch;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Schema;
 
 trait HasPimpinanContext
 {
     protected function pimpinanContext(string $activeMenu): array
     {
-        $activeDataset = DatasetVersion::where('aktif', true)->orderByDesc('id')->first() ?? DatasetVersion::orderByDesc('id')->first();
-        $activeModels = AnalystModel::where('status', 'AKTIF')->orderBy('dataset_code')->orderBy('target_metric')->orderBy('jenis')->get();
-        $activeModel = $activeModels->first() ?? AnalystModel::orderByDesc('id')->first();
+        $shared = Cache::remember('ctx_pimpinan_shared_v1', 300, function () {
+            $activeDataset = DatasetVersion::select(['id', 'kode', 'dataset_code', 'versi', 'status', 'aktif'])
+                ->where('aktif', true)
+                ->orderByDesc('id')
+                ->first()
+                ?? DatasetVersion::select(['id', 'kode', 'dataset_code', 'versi', 'status', 'aktif'])
+                    ->orderByDesc('id')
+                    ->first();
 
-        $publishedBatch = Schema::hasTable('prediction_batches')
-            ? (PredictionBatch::where('batch_id', 'like', 'BATCH-WOM-%')->where('publication_status', 'Published')->orderByDesc('id')->first()
-                ?? PredictionBatch::where('batch_id', 'like', 'BATCH-WOM-%')->orderByDesc('id')->first())
-            : null;
+            $activeModels = AnalystModel::select([
+                'id', 'kode', 'jenis', 'versi', 'dataset_code', 'target_metric',
+                'use_log1p', 'status', 'smape', 'naive_smape', 'r2', 'lampu',
+            ])
+                ->where('status', 'AKTIF')
+                ->orderBy('dataset_code')
+                ->orderBy('target_metric')
+                ->orderBy('jenis')
+                ->get();
+
+            $activeModel = $activeModels->first() ?? AnalystModel::select([
+                'id', 'kode', 'jenis', 'versi', 'dataset_code', 'target_metric', 'status',
+            ])->orderByDesc('id')->first();
+
+            $publishedBatch = Schema::hasTable('prediction_batches')
+                ? (PredictionBatch::select(['id', 'batch_id', 'dataset_kode', 'publication_status', 'start_year', 'yearly_horizon', 'published_at'])
+                    ->where('batch_id', 'like', 'BATCH-WOM-%')
+                    ->where('publication_status', 'Published')
+                    ->orderByDesc('id')
+                    ->first()
+                    ?? PredictionBatch::select(['id', 'batch_id', 'dataset_kode', 'publication_status', 'start_year', 'yearly_horizon', 'published_at'])
+                        ->where('batch_id', 'like', 'BATCH-WOM-%')
+                        ->orderByDesc('id')
+                        ->first())
+                : null;
+
+            return compact('activeDataset', 'activeModels', 'activeModel', 'publishedBatch');
+        });
 
         $menuMeta = [
             'dashboard' => ['code' => 'PMP-01', 'label' => 'Dashboard Eksekutif & Keandalan'],
@@ -30,20 +60,16 @@ trait HasPimpinanContext
             'laporan' => ['code' => 'PMP-06', 'label' => 'Laporan & Unduhan'],
         ];
 
-        $userLoginHistory = auth()->check()
-            ? AuditLog::where('pengguna', auth()->user()->username ?? auth()->user()->email)->orderByDesc('id')->limit(5)->get()
-            : collect();
-
         return [
             'activeMenu' => $activeMenu,
             'currentMenuMeta' => $menuMeta[$activeMenu] ?? $menuMeta['dashboard'],
-            'activeDataset' => $activeDataset,
-            'activeModel' => $activeModel,
-            'activeModels' => $activeModels,
-            'activeModelsCount' => $activeModels->count(),
-            'publishedBatch' => $publishedBatch,
+            'activeDataset' => $shared['activeDataset'],
+            'activeModel' => $shared['activeModel'],
+            'activeModels' => $shared['activeModels'],
+            'activeModelsCount' => $shared['activeModels']->count(),
+            'publishedBatch' => $shared['publishedBatch'],
             'lastActualFormatted' => '2023–2025 (Minggu 1–4)',
-            'userLoginHistory' => $userLoginHistory,
+            'userLoginHistory' => collect(),
         ];
     }
 

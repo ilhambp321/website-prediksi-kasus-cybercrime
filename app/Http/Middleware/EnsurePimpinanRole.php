@@ -23,7 +23,7 @@ class EnsurePimpinanRole
             ]);
         }
 
-        if (!$user->hasRole('Pimpinan') && $user->peran !== 'Pimpinan') {
+        if ($user->peran !== 'Pimpinan' && !$user->hasRole('Pimpinan')) {
             AuditLog::record(
                 $user->username ?? $user->email,
                 $user->peran ?? 'User',

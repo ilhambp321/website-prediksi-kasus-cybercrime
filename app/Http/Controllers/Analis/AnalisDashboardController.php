@@ -10,6 +10,7 @@ use App\Models\PredictionBatch;
 use App\Models\SystemSetting;
 use App\Services\GroupedPipelineService;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Hash;
 
 class AnalisDashboardController extends Controller
@@ -20,10 +21,18 @@ class AnalisDashboardController extends Controller
     {
         $ctx = $this->analisContext('beranda');
 
+        $versionsByCode = Cache::remember('analis_active_versions_by_code_v1', 300, function () {
+            return DatasetVersion::select(['id', 'dataset_code', 'versi', 'aktif'])
+                ->whereIn('dataset_code', array_keys(GroupedPipelineService::DATASETS))
+                ->where('aktif', true)
+                ->get()
+                ->keyBy('dataset_code');
+        });
+
         $datasetSummaries = [];
         foreach (GroupedPipelineService::DATASETS as $dsCode => $spec) {
-            $stats = $pipeline->getHistoricalStats($dsCode);
-            $dsv = DatasetVersion::where('dataset_code', $dsCode)->where('aktif', true)->first();
+            $stats = $pipeline->getDatasetSummaryStats($dsCode);
+            $dsv = $versionsByCode->get($dsCode);
             $datasetSummaries[$dsCode] = [
                 'code' => $dsCode,
                 'label' => $spec['label'],
@@ -36,11 +45,7 @@ class AnalisDashboardController extends Controller
             ];
         }
 
-        $models = AnalystModel::where('status', 'AKTIF')
-            ->orderBy('dataset_code')
-            ->orderBy('target_metric')
-            ->orderBy('jenis')
-            ->get();
+        $models = $ctx['activeModels'];
 
         $publishedBatch = $pipeline->getLatestBatch('Published');
         $latestForecastV1 = $pipeline->getForecastData('V1', [], $ctx['latestBatch']?->batch_id, 2026, 2026);

@@ -71,27 +71,27 @@
         <div><strong>Perilaku Linear Regression (Linier):</strong> Linear Regression mengekstrapolasi kecenderungan tren waktu secara linier untuk jangka panjang dan dibatasi minimum 0.</div>
     </div>
 
-    {{-- Filter Dataset, Horizon Akhir, Target, Wilayah, Platform --}}
-    <form method="GET" action="{{ route('analis.prediksi-tahunan') }}" class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 text-xs">
+    {{-- Filter Dataset, Horizon Akhir, Target, & Dimensi (Responsif Desktop & Mobile) --}}
+    <form method="GET" action="{{ route('analis.prediksi-tahunan') }}" class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-3 text-xs">
         @if (request()->filled('batch'))
             <input type="hidden" name="batch" value="{{ request()->query('batch') }}">
         @endif
         <div class="sm:col-span-2">
             <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Dataset &amp; Split (Train 70% / Test 30%)</label>
-            <select name="dataset" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg font-semibold">
+            <select name="dataset" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg font-semibold bg-white">
                 @include('analis.partials.dataset-split-options')
             </select>
         </div>
         <div>
             <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Horizon Akhir</label>
-            <select name="end_year" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg font-semibold">
+            <select name="end_year" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg font-semibold bg-white">
                 <option value="2035" @selected($endYear === 2035)>10 Tahun (2026–2035)</option>
                 <option value="2030" @selected($endYear === 2030)>5 Tahun (2026–2030)</option>
             </select>
         </div>
         <div>
             <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Target Grafik</label>
-            <select name="target" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg font-semibold">
+            <select name="target" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg font-semibold bg-white">
                 <option value="Total_Kasus" @selected($target === 'Total_Kasus')>Total_Kasus</option>
                 <option value="Jumlah_Kerugian_Rp" @selected($target === 'Jumlah_Kerugian_Rp')>Jumlah_Kerugian_Rp</option>
             </select>
@@ -99,8 +99,8 @@
         @if (!empty($filterOptions['wilayah']))
             <div>
                 <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Wilayah</label>
-                <select name="wilayah" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg">
-                    <option value="Semua">Semua</option>
+                <select name="wilayah" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg bg-white">
+                    <option value="Semua">Semua Wilayah</option>
                     @foreach ($filterOptions['wilayah'] as $opt)
                         <option value="{{ $opt }}" @selected($filters['wilayah'] === $opt)>{{ $opt }}</option>
                     @endforeach
@@ -110,10 +110,32 @@
         @if (!empty($filterOptions['platform']))
             <div>
                 <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Platform</label>
-                <select name="platform" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg">
-                    <option value="Semua">Semua</option>
+                <select name="platform" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg bg-white">
+                    <option value="Semua">Semua Platform</option>
                     @foreach ($filterOptions['platform'] as $opt)
                         <option value="{{ $opt }}" @selected($filters['platform'] === $opt)>{{ $opt }}</option>
+                    @endforeach
+                </select>
+            </div>
+        @endif
+        @if (!empty($filterOptions['jenis_kejahatan']))
+            <div>
+                <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Jenis Kejahatan</label>
+                <select name="jenis_kejahatan" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg bg-white">
+                    <option value="Semua">Semua Jenis</option>
+                    @foreach ($filterOptions['jenis_kejahatan'] as $opt)
+                        <option value="{{ $opt }}" @selected($filters['jenis_kejahatan'] === $opt)>{{ $opt }}</option>
+                    @endforeach
+                </select>
+            </div>
+        @endif
+        @if (!empty($filterOptions['jenis_kelamin_korban']))
+            <div>
+                <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Jenis Kelamin</label>
+                <select name="jenis_kelamin_korban" onchange="this.form.submit()" class="w-full px-2.5 py-2 border border-slate-300 rounded-lg bg-white">
+                    <option value="Semua">Semua</option>
+                    @foreach ($filterOptions['jenis_kelamin_korban'] as $opt)
+                        <option value="{{ $opt }}" @selected($filters['jenis_kelamin_korban'] === $opt)>{{ $opt }}</option>
                     @endforeach
                 </select>
             </div>

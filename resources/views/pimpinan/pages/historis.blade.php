@@ -85,11 +85,13 @@
 @endsection
 
 @push('scripts')
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
 <script>
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
+    const Chart = window.ensureChartJs ? await window.ensureChartJs() : window.Chart;
+    const canvas = document.getElementById('chartHist');
+    if (!Chart || !canvas) return;
     const monthly = @json($stats['monthly']);
-    new Chart(document.getElementById('chartHist'), {
+    new Chart(canvas, {
         type: 'line',
         data: {
             labels: monthly.map(m => `${m.tahun}-${String(m.bulan).padStart(2, '0')}`),

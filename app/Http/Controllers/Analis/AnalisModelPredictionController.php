@@ -10,6 +10,7 @@ use App\Models\PredictionBatch;
 use App\Models\SystemSetting;
 use App\Services\GroupedPipelineService;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 
 class AnalisModelPredictionController extends Controller
@@ -191,6 +192,7 @@ class AnalisModelPredictionController extends Controller
         $model = AnalystModel::findOrFail($data['model_id']);
         $newStatus = $data['action'] === 'activate' ? 'AKTIF' : 'DIARSIPKAN';
         $model->update(['status' => $newStatus]);
+        Cache::flush();
 
         $this->logAudit("Ubah Status Model ({$newStatus})", $model->kode, '-', $newStatus);
         return back()->with('toast', ['type' => 'success', 'msg' => "Model {$model->kode} diubah menjadi {$newStatus}."]);

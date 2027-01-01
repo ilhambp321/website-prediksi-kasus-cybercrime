@@ -284,4 +284,81 @@ class RevisionWorkflowTest extends TestCase
             ->assertSee('cyber-bg-tilt')
             ->assertDontSee('Platform analitik keamanan siber berbasis');
     }
+
+    public function test_analis_jalankan_prediksi_displays_and_validates_admin_uploaded_datasets(): void
+    {
+        $analis = $this->makeUser('Analis');
+        $v1 = DatasetVersion::where('dataset_code', 'V1')->where('aktif', true)->firstOrFail();
+        $v2 = DatasetVersion::where('dataset_code', 'V2')->where('aktif', true)->firstOrFail();
+
+        $this->actingAs($analis)
+            ->get(route('analis.jalankan-prediksi'))
+            ->assertOk()
+            ->assertSee('Hasil Upload Admin')
+            ->assertSee('dataset_versions[V1]')
+            ->assertSee($v1->versi)
+            ->assertSee($v1->train_filename);
+
+        $pipeline = app(GroupedPipelineService::class);
+        $resolved = $pipeline->resolveDatasetPairFiles($v1);
+        $this->assertTrue($resolved['ok']);
+        $this->assertFileExists($resolved['train_path']);
+        $this->assertFileExists($resolved['test_path']);
+
+        // Mismatched dataset version (V2 id submitted under V1) must be rejected
+        $this->actingAs($analis)
+            ->post(route('analis.jalankan-prediksi.run'), [
+                'datasets' => ['V1'],
+                'dataset_versions' => ['V1' => $v2->id],
+                'split_mode' => 'csv',
+                'end_year' => 2030,
+            ])
+            ->assertSessionHasErrors('dataset_versions');
+    }
+
+    public function test_analis_and_pimpinan_skenario_proyeksi_have_matching_crime_and_gender_dropdowns(): void
+    {
+        $analis = $this->makeUser('Analis');
+        $pimpinan = $this->makeUser('Pimpinan');
+        $pipeline = app(GroupedPipelineService::class);
+        $v1Opts = $pipeline->getFilterOptions('V1');
+        $crimeOpt = $v1Opts['jenis_kejahatan'][0] ?? null;
+        $genderOpt = $v1Opts['jenis_kelamin_korban'][0] ?? null;
+        $this->assertNotNull($crimeOpt);
+        $this->assertNotNull($genderOpt);
+
+        foreach (['analis.prediksi-tahunan', 'pimpinan.prediksi-tahunan'] as $routeName) {
+            $actor = str_starts_with($routeName, 'analis.') ? $analis : $pimpinan;
+
+            // V1: Wilayah + Jenis Kejahatan + Jenis Kelamin
+            $this->actingAs($actor)
+                ->get(route($routeName, [
+                    'dataset' => 'V1_train',
+                    'jenis_kejahatan' => $crimeOpt,
+                    'jenis_kelamin_korban' => $genderOpt,
+                ]))
+                ->assertOk()
+                ->assertSee('name="wilayah"', false)
+                ->assertSee('name="jenis_kejahatan"', false)
+                ->assertSee('name="jenis_kelamin_korban"', false)
+                ->assertSee('lg:grid-cols-7', false);
+
+            // V2: Platform + Jenis Kejahatan + Jenis Kelamin
+            $this->actingAs($actor)
+                ->get(route($routeName, ['dataset' => 'V2_train']))
+                ->assertOk()
+                ->assertSee('name="platform"', false)
+                ->assertSee('name="jenis_kejahatan"', false)
+                ->assertSee('name="jenis_kelamin_korban"', false);
+
+            // V3: Wilayah + Platform + Jenis Kelamin (tanpa Jenis Kejahatan karena V3 tidak memuat dimensi tersebut)
+            $this->actingAs($actor)
+                ->get(route($routeName, ['dataset' => 'V3_train']))
+                ->assertOk()
+                ->assertSee('name="wilayah"', false)
+                ->assertSee('name="platform"', false)
+                ->assertSee('name="jenis_kelamin_korban"', false)
+                ->assertDontSee('name="jenis_kejahatan"', false);
+        }
+    }
 }

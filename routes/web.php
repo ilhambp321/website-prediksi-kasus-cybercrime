@@ -18,13 +18,13 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     if (auth()->check()) {
         $user = auth()->user();
-        if ($user->hasRole('Admin') || $user->peran === 'Admin') {
+        if ($user->peran === 'Admin' || $user->hasRole('Admin')) {
             return redirect()->route('admin.dashboard');
         }
-        if ($user->hasRole('Analis') || $user->peran === 'Analis') {
+        if ($user->peran === 'Analis' || $user->hasRole('Analis')) {
             return redirect()->route('analis.beranda');
         }
-        if ($user->hasRole('Pimpinan') || $user->peran === 'Pimpinan') {
+        if ($user->peran === 'Pimpinan' || $user->hasRole('Pimpinan')) {
             return redirect()->route('pimpinan.dashboard');
         }
         return redirect()->route('dashboard');
@@ -34,13 +34,13 @@ Route::get('/', function () {
 
 Route::get('/dashboard', function () {
     $user = auth()->user();
-    if ($user && ($user->hasRole('Admin') || $user->peran === 'Admin')) {
+    if ($user && ($user->peran === 'Admin' || $user->hasRole('Admin'))) {
         return redirect()->route('admin.dashboard');
     }
-    if ($user && ($user->hasRole('Analis') || $user->peran === 'Analis')) {
+    if ($user && ($user->peran === 'Analis' || $user->hasRole('Analis'))) {
         return redirect()->route('analis.beranda');
     }
-    if ($user && ($user->hasRole('Pimpinan') || $user->peran === 'Pimpinan')) {
+    if ($user && ($user->peran === 'Pimpinan' || $user->hasRole('Pimpinan'))) {
         return redirect()->route('pimpinan.dashboard');
     }
     return view('dashboard');

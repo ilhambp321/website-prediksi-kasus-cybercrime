@@ -27,6 +27,7 @@ use App\Services\CybercrimeDatasetService;
 use Barryvdh\DomPDF\Facade\Pdf;
 use Carbon\Carbon;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
 
 class AdminMasterCalendarOpsController extends Controller
 {
@@ -804,8 +805,14 @@ class AdminMasterCalendarOpsController extends Controller
             ->paginate(15)
             ->withQueryString();
 
-        $actors = AuditLog::distinct()->pluck('pengguna');
-        $roles = AuditLog::distinct()->pluck('peran');
+        $auditFilterOpts = Cache::remember('admin_audit_filters', 300, function () {
+            return [
+                'actors' => AuditLog::distinct()->pluck('pengguna'),
+                'roles' => AuditLog::distinct()->pluck('peran'),
+            ];
+        });
+        $actors = $auditFilterOpts['actors'];
+        $roles = $auditFilterOpts['roles'];
         return view('admin.pages.audit-log', array_merge($ctx, compact('logs', 'q', 'pengguna', 'peran', 'objek', 'tanggalDari', 'tanggalSampai', 'actors', 'roles')));
     }
 

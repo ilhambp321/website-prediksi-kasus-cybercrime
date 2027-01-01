@@ -267,8 +267,10 @@ function analyticsVisualSuite(payload) {
         },
 
         init() {
-            const bootVisuals = () => {
-                if (!window.Chart || !window.L) {
+            const bootVisuals = async () => {
+                if (window.ensureChartJs && window.ensureLeaflet) {
+                    await Promise.all([window.ensureChartJs(), window.ensureLeaflet()]);
+                } else if (!window.Chart || !window.L) {
                     setTimeout(bootVisuals, 60);
                     return;
                 }

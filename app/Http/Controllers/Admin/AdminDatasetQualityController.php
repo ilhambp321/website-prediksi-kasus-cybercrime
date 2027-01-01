@@ -7,6 +7,7 @@ use App\Http\Controllers\Controller;
 use App\Models\DatasetVersion;
 use App\Services\GroupedPipelineService;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 
@@ -149,6 +150,7 @@ class AdminDatasetQualityController extends Controller
             'status_std' => 'Approved/Official',
         ]);
 
+        Cache::flush();
         $this->logAudit('Aktifkan Versi Dataset', "{$code} ({$dataset->versi})", 'Arsip', 'Aktif');
         return redirect()->route('admin.upload', ['dataset' => $code ?? 'V1'])
             ->with('toast', ['type' => 'success', 'msg' => "Versi {$dataset->versi} untuk {$code} diaktifkan."]);
@@ -160,6 +162,7 @@ class AdminDatasetQualityController extends Controller
             return back()->with('toast', ['type' => 'error', 'msg' => 'Versi aktif tidak dapat langsung diarsipkan. Aktifkan versi pengganti terlebih dahulu.']);
         }
         $dataset->update(['status' => 'Arsip', 'status_std' => 'Archived']);
+        Cache::flush();
         $this->logAudit('Arsipkan Versi Dataset', "{$dataset->dataset_code} ({$dataset->versi})", 'Disetujui', 'Arsip');
         return back()->with('toast', ['type' => 'success', 'msg' => "Versi {$dataset->versi} berhasil diarsipkan."]);
     }

@@ -7,6 +7,7 @@ use App\Http\Controllers\Controller;
 use App\Models\AnalystModel;
 use App\Models\PredictionBatch;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
 
 class AnalisPublicationMonitorController extends Controller
 {
@@ -49,6 +50,7 @@ class AnalisPublicationMonitorController extends Controller
         ]);
 
         $this->logAudit('Publikasikan Batch Proyeksi ke Pimpinan', $batch->batch_id, 'Draft', 'Published');
+        Cache::flush();
         return redirect()->route('analis.review-publikasi', ['batch' => $batch->batch_id])
             ->with('toast', ['type' => 'success', 'msg' => "Batch {$batch->batch_id} resmi dipublikasikan ke Portal Pimpinan."]);
     }
@@ -63,6 +65,7 @@ class AnalisPublicationMonitorController extends Controller
             'publication_status' => 'Withdrawn',
             'alasan_tarik' => $data['alasan_tarik'],
         ]);
+        Cache::flush();
 
         $this->logAudit('Tarik Publikasi dari Pimpinan', $batch->batch_id, 'Published', "Withdrawn ({$data['alasan_tarik']})");
         return redirect()->route('analis.review-publikasi', ['batch' => $batch->batch_id])
